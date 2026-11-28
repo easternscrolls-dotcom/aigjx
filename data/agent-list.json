@@ -22828,6 +22828,119 @@
       "is_violation": false,
       "id": "contral",
       "added": "2026-11-28"
+    },
+    {
+      "name": "GrayPass",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "智能权限验证，保障敏感操作安全",
+      "tags": [
+        "权限管理",
+        "自动化",
+        "安全"
+      ],
+      "scenarios": [
+        "企业内部权限控制",
+        "敏感操作审核",
+        "安全合规"
+      ],
+      "tutorial": "## GrayPass 使用教程\n\n### 1. 注册与登录\n\n1. 访问GrayPass官网，注册账号并登录。\n2. 阅读并同意服务条款。\n\n### 2. 创建权限规则\n\n1. 在GrayPass控制台中，点击创建新规则。\n2. 输入规则名称和描述。\n3. 选择需要验证的敏感操作类型。\n\n### 3. 配置验证方式\n\n1. 选择验证方式，如双因素认证、密码验证等。\n2. 配置验证参数，如验证码类型、密码复杂度等。\n\n### 4. 部署与监控\n\n1. 将GrayPass集成到您的系统中。\n2. 监控权限规则执行情况，确保敏感操作安全。\n\n### 5. 查看日志与报告\n\n1. 在GrayPass控制台中，查看操作日志和报告。\n2. 分析操作数据，优化权限管理策略。",
+      "url": "https://www.producthunt.com/products/graypass",
+      "status": "dead",
+      "is_violation": false,
+      "id": "graypass",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "airoom",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "开源 Claude Code 代理控制室",
+      "tags": [
+        "AI",
+        "自动化",
+        "控制室"
+      ],
+      "scenarios": [
+        "自动化网页操作",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## 使用 AIroom 进行自动化操作\n\n1. 下载并安装 AIroom\n\n2. 创建一个新的代理项目\n\n3. 在项目中配置 Claude Code 代理的参数\n\n4. 编写自动化脚本，使用 AIroom 提供的 API 进行网页操作\n\n5. 运行脚本，观察自动化过程",
+      "url": "https://www.producthunt.com/products/airoom",
+      "status": "dead",
+      "is_violation": false,
+      "id": "airoom",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "Tallhorn",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 驱动的 MongoDB 客户端，智能操作数据库",
+      "tags": [
+        "数据库",
+        "AI",
+        "MongoDB",
+        "自动化"
+      ],
+      "scenarios": [
+        "数据库管理",
+        "数据采集",
+        "自动化脚本"
+      ],
+      "tutorial": "## 使用 Tallhorn 进行 MongoDB 操作\n\n1. **安装 Tallhorn**\n   - 访问 [Tallhorn 官网](https://www.producthunt.com/products/tallhorn) 下载并安装 Tallhorn。\n\n2. **连接 MongoDB 数据库**\n   - 打开 Tallhorn，输入 MongoDB 数据库的连接信息，包括主机名、端口、用户名和密码。\n\n3. **创建 AI 代理**\n   - 在 Tallhorn 中创建一个新的 AI 代理，设置代理的行为和规则。\n\n4. **执行操作**\n   - 通过 AI 代理执行数据库操作，如查询、更新、删除等。\n\n5. **监控和调试**\n   - 监控 AI 代理的操作，如有需要，进行调试和优化。",
+      "url": "https://www.producthunt.com/products/tallhorn",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tallhorn",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "Stacktrace",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理实时引导与安全防护",
+      "tags": [
+        "AI 代理",
+        "实时监控",
+        "安全防护",
+        "自动化"
+      ],
+      "scenarios": [
+        "自动化测试",
+        "AI 应用开发",
+        "数据安全"
+      ],
+      "tutorial": "## Stacktrace 使用教程\n\n### 1. 安装与配置\n1. 访问 [Stacktrace 官网](https://www.producthunt.com/products/stacktrace) 下载最新版本。\n2. 按照提示完成安装和配置。\n3. 配置好代理服务器和相应的权限。\n\n### 2. 创建代理\n1. 在 Stacktrace 中创建一个新的代理。\n2. 设置代理的名称、描述和目标网站。\n3. 配置代理的行为和触发条件。\n\n### 3. 监控与调整\n1. 监控代理的运行状态和日志。\n2. 根据需要调整代理的行为和配置。\n3. 查看代理的执行结果和反馈。\n\n### 4. 安全防护\n1. 设置安全规则，防止恶意操作。\n2. 监控异常行为，及时采取措施。\n3. 保证数据安全和代理的稳定运行。",
+      "url": "https://www.producthunt.com/products/stacktrace",
+      "status": "dead",
+      "is_violation": false,
+      "id": "stacktrace",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "OpenCrawl",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "多人协作的代码代理平台",
+      "tags": [
+        "代码代理",
+        "多人协作",
+        "自动化",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "代码测试",
+        "自动化测试",
+        "多人开发协作"
+      ],
+      "tutorial": "## OpenCrawl 使用教程\n\n### 1. 安装 OpenCrawl 扩展\n\n1. 访问 OpenCrawl 官网下载浏览器扩展。\n2. 在浏览器中安装扩展。\n\n### 2. 创建新代理\n\n1. 打开 OpenCrawl 扩展，点击创建新代理。\n2. 输入代理名称，选择代理类型。\n3. 点击创建。\n\n### 3. 配置代理\n\n1. 在代理详情页面，配置代理参数，如代理行为、触发条件等。\n2. 保存配置。\n\n### 4. 运行代理\n\n1. 在代理详情页面，点击运行按钮。\n2. 观察代理运行状态和日志。\n\n### 5. 多人协作\n\n1. 将代理分享给其他开发者。\n2. 其他开发者可以查看、编辑和运行代理。",
+      "url": "https://www.producthunt.com/products/opencrawl",
+      "status": "dead",
+      "is_violation": false,
+      "id": "opencrawl",
+      "added": "2026-11-29"
     }
   ],
   "changelog": [
@@ -24612,6 +24725,18 @@
         "Depost AI",
         "Ploid",
         "Contral"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-11-29",
+      "added": [
+        "GrayPass",
+        "airoom",
+        "Tallhorn",
+        "Stacktrace",
+        "OpenCrawl"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:51:34.598Z",
+  "generatedAt": "2026-11-28T23:07:55.694Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5156,6 +5156,31 @@
       "url": "https://aiagent.72tool.com/tools/contral.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/graypass.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/airoom.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tallhorn.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/stacktrace.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/opencrawl.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5186,7 +5211,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1024,
+    "totalAgents": 1029,
     "byCategory": [
       {
         "id": "local",
@@ -5196,7 +5221,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 868
+        "count": 873
       },
       {
         "id": "workflow",
@@ -5214,6 +5239,6 @@
         "count": 25
       }
     ],
-    "deadLinks": 704
+    "deadLinks": 709
   }
 }
