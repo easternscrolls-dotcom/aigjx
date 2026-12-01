@@ -22985,6 +22985,428 @@
       "is_violation": false,
       "id": "skillland",
       "added": "2026-11-30"
+    },
+    {
+      "name": "market-agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动操作网页，实现数据采集与自动化。",
+      "tags": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "电商数据分析",
+        "市场调研",
+        "自动化测试"
+      ],
+      "tutorial": "## 使用 Market-Agent 进行网页自动化\n\n1. 下载并安装 Market-Agent。\n2. 打开 Market-Agent，选择目标网页进行自动化操作。\n3. 使用拖拽方式配置自动化任务，如点击、填写表单等。\n4. 保存并运行自动化任务，Market-Agent 将自动执行任务。\n5. 查看任务执行结果，进行必要的调整。",
+      "url": "https://huggingface.co/spaces/sangam-8588/market-agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "market-agent",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "agent-playground",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，无需代码实现网页操作",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "RPA",
+        "Hugging Face"
+      ],
+      "scenarios": [
+        "数据采集",
+        "网页测试",
+        "自动化测试"
+      ],
+      "tutorial": "## agent-playground 使用教程\n\n### 1. 安装与启动\n\n1. 下载并安装 agent-playground。\n2. 打开应用，选择合适的浏览器环境。\n3. 启动应用，准备进行网页操作。\n\n### 2. 创建任务\n\n1. 在应用界面，点击创建新任务。\n2. 选择需要操作的网页和操作类型（如点击、输入等）。\n3. 设置操作参数，如点击位置、输入内容等。\n\n### 3. 运行任务\n\n1. 点击运行按钮，开始执行任务。\n2. 观察任务执行过程，确保操作正确。\n3. 任务完成后，查看结果。\n\n### 4. 保存与分享\n\n1. 任务执行成功后，可以保存任务。\n2. 保存的任务可以分享给他人或用于后续操作。",
+      "url": "https://huggingface.co/spaces/ejaz5454/agent-playground",
+      "status": "active",
+      "is_violation": false,
+      "id": "agent-playground",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Besydr",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动编码代理的自学习监督工具",
+      "tags": [
+        "自动编码",
+        "代理",
+        "监督学习"
+      ],
+      "scenarios": [
+        "代码生成",
+        "自动化测试",
+        "开发辅助"
+      ],
+      "tutorial": "## 使用Besydr进行自动编码代理的自学习\n\n1. 注册并登录Besydr平台\n\n2. 创建一个新的项目，选择合适的代理类型\n\n3. 上传或导入你的代码样本，设置学习参数\n\n4. 启动学习过程，Besydr将自动优化代理的编码能力\n\n5. 检查学习结果，根据需要调整参数或样本",
+      "url": "https://www.producthunt.com/products/besydr",
+      "status": "dead",
+      "is_violation": false,
+      "id": "besydr",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Hexby.ai",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "代码库内直接设计智能代理，团队协作更高效",
+      "tags": [
+        "代码智能",
+        "团队协作",
+        "自动化"
+      ],
+      "scenarios": [
+        "代码审查",
+        "自动化测试",
+        "团队协作"
+      ],
+      "tutorial": "## Hexby.ai 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Hexby.ai 官网，点击注册按钮，填写相关信息完成注册。\n2. 使用注册的邮箱和密码登录 Hexby.ai。\n\n### 2. 创建项目\n\n1. 登录后，点击创建新项目，填写项目名称和描述。\n2. 选择项目类型，如代码审查或自动化测试。\n\n### 3. 设计智能代理\n\n1. 在项目页面，点击创建智能代理，选择代理类型，如代码审查或自动化测试。\n2. 设计代理的行为，如检查代码风格、执行自动化测试等。\n\n### 4. 部署与监控\n\n1. 完成代理设计后，点击部署，Hexby.ai 将自动执行代理任务。\n2. 在监控页面查看代理执行结果，及时调整和优化代理行为。",
+      "url": "https://www.producthunt.com/products/hexby-ai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hexby-ai",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "KCAP Desktop App",
+      "category": "local",
+      "type": "open-source",
+      "summary": "本地共享内存，为编码代理提供支持",
+      "tags": [
+        "共享内存",
+        "编码代理",
+        "本地部署"
+      ],
+      "scenarios": [
+        "开发环境搭建",
+        "代理服务配置",
+        "内存优化"
+      ],
+      "tutorial": "## KCAP Desktop App 使用教程\n\n### 1. 安装与启动\n\n1. 下载 KCAP Desktop App 安装包。\n2. 双击安装包进行安装。\n3. 安装完成后，启动 KCAP Desktop App。\n\n### 2. 创建共享内存\n\n1. 在 KCAP Desktop App 中，点击 '创建共享内存' 按钮。\n2. 输入共享内存的名称和描述。\n3. 设置共享内存的访问权限。\n4. 点击 '创建' 按钮。\n\n### 3. 使用共享内存\n\n1. 在你的编码代理中，通过 API 调用获取共享内存的连接信息。\n2. 使用连接信息连接到共享内存。\n3. 在共享内存中读写数据。\n\n### 4. 管理共享内存\n\n1. 在 KCAP Desktop App 中，点击 '管理共享内存' 按钮。\n2. 选择需要管理的共享内存。\n3. 可以修改共享内存的名称、描述和访问权限。\n4. 点击 '保存' 按钮。",
+      "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents",
+      "status": "dead",
+      "is_violation": false,
+      "id": "kcap-desktop-app",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Inba",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理共享上下文群聊工具",
+      "tags": [
+        "AI 代理",
+        "群聊",
+        "上下文共享"
+      ],
+      "scenarios": [
+        "团队协作",
+        "项目管理",
+        "知识共享"
+      ],
+      "tutorial": "## Inba 使用教程\n\n### 1. 创建群聊\n\n1. 访问 Inba 官网并注册账号。\n2. 登录后，点击创建新群聊。\n3. 输入群聊名称和描述，邀请团队成员加入。\n\n### 2. 添加 AI 代理\n\n1. 在群聊设置中，找到 AI 代理选项。\n2. 选择要添加的 AI 代理，并设置权限。\n3. AI 代理将自动加入群聊。\n\n### 3. 开始交流\n\n1. 在群聊中发送消息，AI 代理将根据上下文进行回复。\n2. AI 代理可以共享知识，协助团队成员解决问题。\n3. 群聊成员可以随时查看历史消息和共享内容。",
+      "url": "https://www.producthunt.com/products/inba",
+      "status": "dead",
+      "is_violation": false,
+      "id": "inba",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "returnmd",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "监测网站访问的AI代理并为其提供Markdown服务",
+      "tags": [
+        "AI代理",
+        "网站监测",
+        "Markdown"
+      ],
+      "scenarios": [
+        "网站数据分析",
+        "用户体验优化",
+        "内容管理"
+      ],
+      "tutorial": "## 使用ReturnMD教程\n\n### 1. 注册与登录\n\n1. 访问ReturnMD官网，注册账号并登录。\n2. 选择合适的订阅计划。\n\n### 2. 配置网站\n\n1. 在ReturnMD控制面板中，添加您想要监测的网站。\n2. 设置监测规则和Markdown模板。\n\n### 3. 监测与分析\n\n1. ReturnMD会自动监测网站访问的AI代理。\n2. 您可以查看代理的访问行为和生成的Markdown内容。\n\n### 4. 数据导出\n\n1. 将监测数据导出为CSV或JSON格式。\n2. 用于进一步分析和报告。",
+      "url": "https://www.producthunt.com/products/returnmd",
+      "status": "dead",
+      "is_violation": false,
+      "id": "returnmd",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "QuickVOC",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "AI 客户关系管理助手，自动应答、跟进和电话联系",
+      "tags": [
+        "CRM",
+        "AI",
+        "自动化",
+        "客户服务"
+      ],
+      "scenarios": [
+        "客户服务自动化",
+        "销售跟进",
+        "客户关系维护"
+      ],
+      "tutorial": "## QuickVOC 使用教程\n\n### 1. 注册与登录\n\n1. 访问 QuickVOC 官网，点击注册按钮，填写相关信息完成注册。\n2. 使用注册的邮箱和密码登录 QuickVOC。\n\n### 2. 创建 AI 代理\n\n1. 登录后，进入 AI 代理管理页面。\n2. 点击创建新代理，填写代理名称和配置参数。\n3. 设置代理的响应规则和自动回复内容。\n\n### 3. 配置 CRM 集成\n\n1. 在 CRM 集成页面，选择要集成的 CRM 系统。\n2. 按照提示完成 CRM 集成配置，包括 API 密钥等。\n3. 测试集成是否成功。\n\n### 4. 使用 AI 代理\n\n1. 在 CRM 系统中，开启 AI 代理功能。\n2. AI 代理将自动应答客户咨询，并按照预设规则进行跟进和电话联系。\n3. 监控 AI 代理的表现，并根据需要进行调整。",
+      "url": "https://www.producthunt.com/products/quickvoc",
+      "status": "dead",
+      "is_violation": false,
+      "id": "quickvoc",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "RecPix",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "记录并编辑产品教程的AI代理",
+      "tags": [
+        "AI代理",
+        "产品教程",
+        "视频编辑"
+      ],
+      "scenarios": [
+        "产品演示",
+        "教程制作",
+        "在线教育"
+      ],
+      "tutorial": "## 使用RecPix制作产品教程\n1. 记录产品操作：启动RecPix，开始录制产品操作过程。\n2. 编辑视频内容：录制完成后，使用RecPix提供的编辑工具进行剪辑、添加注释和标注。\n3. 导出与分享：完成编辑后，导出视频并分享至社交媒体或产品页面。\n4. 优化与迭代：根据用户反馈，不断优化教程内容。",
+      "url": "https://www.producthunt.com/products/recpix",
+      "status": "dead",
+      "is_violation": false,
+      "id": "recpix",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Excellent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI代理错误检测工具",
+      "tags": [
+        "AI代理",
+        "错误检测",
+        "自动化"
+      ],
+      "scenarios": [
+        "AI代理开发",
+        "自动化测试",
+        "数据质量监控"
+      ],
+      "tutorial": "## 使用Excellent进行AI代理错误检测\n\n### 1. 安装Excellent\n从[Product Hunt](https://www.producthunt.com/products/excellent-for-mac?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed)下载并安装Excellent。\n\n### 2. 配置AI代理\n在您的AI代理设置中，启用错误检测功能，并将Excellent作为错误检测工具。\n\n### 3. 运行检测\n启动AI代理，Excellent将自动检测并报告任何错误。\n\n### 4. 分析报告\n查看Excellent生成的错误报告，了解错误详情并进行修复。",
+      "url": "https://www.producthunt.com/products/excellent-for-mac",
+      "status": "dead",
+      "is_violation": false,
+      "id": "excellent",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "RELAI Agent Eval Loop",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "提升代码代理性能的评估工具",
+      "tags": [
+        "代码评估",
+        "代理性能",
+        "开源"
+      ],
+      "scenarios": [
+        "代码质量监控",
+        "性能优化",
+        "自动化测试"
+      ],
+      "tutorial": "## RELAI Agent Eval Loop 使用教程\n\n### 1. 安装与配置\n\n1. 访问 [RELAI Agent Eval Loop 官网](https://www.producthunt.com/products/relai-agent-eval-loop) 下载安装包。\n2. 按照安装向导完成安装。\n3. 配置相关环境变量和依赖库。\n\n### 2. 创建评估任务\n\n1. 打开 RELAI Agent Eval Loop 软件。\n2. 点击 '新建任务' 按钮。\n3. 输入任务名称和描述。\n4. 选择评估指标和代码库。\n\n### 3. 运行评估\n\n1. 点击 '运行评估' 按钮。\n2. 观察评估进度和结果。\n3. 分析评估报告，优化代码。\n\n### 4. 保存与分享\n\n1. 评估完成后，点击 '保存报告' 按钮。\n2. 可以将报告导出为 PDF 或其他格式。\n3. 与团队成员分享评估结果。",
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "status": "dead",
+      "is_violation": false,
+      "id": "relai-agent-eval-loop",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "keypaste",
+      "category": "local",
+      "type": "open-source",
+      "summary": "本地密码管理器，AI 代理使用前需询问",
+      "tags": [
+        "密码管理",
+        "AI 代理",
+        "本地存储"
+      ],
+      "scenarios": [
+        "个人密码管理",
+        "企业内部代理管理"
+      ],
+      "tutorial": "## 使用 Keypaste 教程\n\n### 1. 安装 Keypaste\n\n- 下载 Keypaste 安装包。\n- 解压安装包并运行安装程序。\n- 按照提示完成安装。\n\n### 2. 创建新账户\n\n- 打开 Keypaste。\n- 点击 '添加账户'。\n- 输入账户信息，包括用户名、密码和网站地址。\n- 点击 '保存'。\n\n### 3. 使用 Keypaste\n\n- 打开 Keypaste。\n- 选择需要自动填充的账户。\n- 点击 '粘贴'。\n- Keypaste 将自动填充密码并打开网站。\n\n### 4. 安全设置\n\n- 在 Keypaste 中，可以设置密码复杂度要求、自动锁定时间等安全设置，以确保账户安全。",
+      "url": "https://www.producthunt.com/products/keypaste-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "keypaste",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Browser Layer",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理终端浏览器，自动化网页操作",
+      "tags": [
+        "AI",
+        "自动化",
+        "网页操作",
+        "浏览器"
+      ],
+      "scenarios": [
+        "数据采集",
+        "自动化测试",
+        "RPA"
+      ],
+      "tutorial": "## 使用 Browser Layer 进行网页自动化\n\n1. 下载并安装 Browser Layer\n\n2. 打开 Browser Layer 并创建一个新的项目\n\n3. 在项目中添加需要自动化的网页 URL\n\n4. 使用拖拽方式添加自动化步骤，如点击按钮、填写表单等\n\n5. 运行项目，观察自动化过程\n\n6. 保存并分享自动化流程",
+      "url": "https://www.producthunt.com/products/browser-layer",
+      "status": "dead",
+      "is_violation": false,
+      "id": "browser-layer",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "One",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理的信任层",
+      "tags": [
+        "AI",
+        "代理",
+        "信任"
+      ],
+      "scenarios": [
+        "自动化网页操作",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## One 使用教程\n\n1. 下载并安装 One\n   - 访问 One 官网下载最新版本，按照提示完成安装。\n\n2. 配置代理设置\n   - 打开 One，进入设置界面，配置代理服务器地址和端口。\n\n3. 创建代理任务\n   - 在 One 中创建新的任务，设置任务参数，如目标网页、数据采集规则等。\n\n4. 运行任务\n   - 点击运行按钮，One 将自动执行任务，采集数据并保存到本地。\n\n5. 查看结果\n   - 任务完成后，可以在 One 的结果界面查看采集到的数据。",
+      "url": "https://www.producthunt.com/products/one-11",
+      "status": "dead",
+      "is_violation": false,
+      "id": "one",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Nevermind",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于代理的知识库，网页自动化助手",
+      "tags": [
+        "知识库",
+        "自动化",
+        "网页操作",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "内容审核"
+      ],
+      "tutorial": "## 使用 Nevermind 进行网页自动化\n\n1. 下载并安装 Nevermind\n\n2. 打开 Nevermind，选择要操作的网页\n\n3. 使用拖拽方式添加操作步骤，如点击、输入等\n\n4. 预览并运行自动化流程\n\n5. 保存并分享自动化脚本",
+      "url": "https://www.producthunt.com/products/nevermind-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "nevermind",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Papaya",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "持续优化AI代理质量",
+      "tags": [
+        "AI代理",
+        "质量优化",
+        "自动化"
+      ],
+      "scenarios": [
+        "AI代理测试",
+        "自动化测试",
+        "性能监控"
+      ],
+      "tutorial": "## Papaya使用教程\n\n### 1. 注册与登录\n\n1. 访问Papaya官网，点击注册按钮，填写相关信息完成注册。\n2. 使用注册的邮箱和密码登录Papaya平台。\n\n### 2. 创建代理\n\n1. 在平台首页，点击创建代理按钮。\n2. 输入代理名称，选择代理类型，设置相关参数。\n3. 点击创建，等待代理生成。\n\n### 3. 运行代理\n\n1. 在代理列表中找到创建的代理。\n2. 点击运行按钮，开始运行代理。\n3. 观察代理运行状态，确保代理按照预期工作。\n\n### 4. 分析结果\n\n1. 代理运行完成后，查看运行结果。\n2. 分析代理的表现，根据需要调整代理设置。",
+      "url": "https://www.producthunt.com/products/papaya-5",
+      "status": "dead",
+      "is_violation": false,
+      "id": "papaya",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Jinko",
+      "category": "crossborder",
+      "type": "cloud-paid",
+      "summary": "AI 旅行搜索与预订基础设施",
+      "tags": [
+        "旅行",
+        "预订",
+        "AI",
+        "跨境"
+      ],
+      "scenarios": [
+        "旅行平台",
+        "旅游代理",
+        "在线预订系统"
+      ],
+      "tutorial": "## Jinko 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Jinko 官网，点击 '注册' 或使用已有账号登录。\n\n### 2. 创建项目\n\n1. 登录后，点击 '创建项目'，填写项目名称和描述。\n\n### 3. 配置搜索参数\n\n1. 在项目设置中，配置搜索参数，如目的地、日期、预算等。\n\n### 4. 集成预订功能\n\n1. 将预订功能集成到您的应用或网站中，实现一键预订。\n\n### 5. 测试与部署\n\n1. 在测试环境中测试预订流程，确保一切正常。\n\n2. 部署到生产环境，开始使用 Jinko 的旅行搜索与预订功能。",
+      "url": "https://www.producthunt.com/products/jinko",
+      "status": "dead",
+      "is_violation": false,
+      "id": "jinko",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Conviction",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "AI辅助市场策略测试与交易",
+      "tags": [
+        "AI交易",
+        "市场策略",
+        "自动化交易"
+      ],
+      "scenarios": [
+        "金融分析",
+        "量化交易",
+        "市场研究"
+      ],
+      "tutorial": "## 使用Conviction进行市场策略测试与交易\n1. 注册并登录Conviction平台。\n2. 创建一个新的策略，描述你的市场想法。\n3. 使用Conviction的AI工具对策略进行回测，分析其表现。\n4. 一旦满意，可以设置自动交易，让AI代理执行交易。\n5. 监控交易表现，并根据市场变化调整策略。",
+      "url": "https://www.producthunt.com/products/conviction-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "conviction",
+      "added": "2026-12-01"
+    },
+    {
+      "name": "Orthogonal",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "数据市场，为网页Agent提供数据支持",
+      "tags": [
+        "数据市场",
+        "网页Agent",
+        "数据支持"
+      ],
+      "scenarios": [
+        "数据采集",
+        "网页自动化",
+        "RPA"
+      ],
+      "tutorial": "## Orthogonal 使用教程\n\n1. 注册并登录Orthogonal平台\n\n2. 在平台中搜索所需的数据集\n\n3. 选择合适的数据集并导入到你的项目中\n\n4. 在你的网页Agent中调用数据集API进行数据操作\n\n5. 监控数据使用情况并优化数据集",
+      "url": "https://www.producthunt.com/products/orthogonal",
+      "status": "dead",
+      "is_violation": false,
+      "id": "orthogonal",
+      "added": "2026-12-01"
     }
   ],
   "changelog": [
@@ -24790,6 +25212,32 @@
       "added": [
         "ContentIn for Agents",
         "Skillland"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-01",
+      "added": [
+        "market-agent",
+        "agent-playground",
+        "Besydr",
+        "Hexby.ai",
+        "KCAP Desktop App",
+        "Inba",
+        "returnmd",
+        "QuickVOC",
+        "RecPix",
+        "Excellent",
+        "RELAI Agent Eval Loop",
+        "keypaste",
+        "Browser Layer",
+        "One",
+        "Nevermind",
+        "Papaya",
+        "Jinko",
+        "Conviction",
+        "Orthogonal"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
