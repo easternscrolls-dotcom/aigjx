@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:12:34.614Z",
+  "generatedAt": "2026-12-02T14:44:55.153Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5286,6 +5286,46 @@
       "url": "https://aiagent.72tool.com/tools/orthogonal.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tethered.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/landbase.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/keynod.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/atelier-social-mcp.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/software-factory-security.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/next-gen-zaps-by-zapier.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/squire.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/codesearch.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5316,7 +5356,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1050,
+    "totalAgents": 1058,
     "byCategory": [
       {
         "id": "local",
@@ -5326,12 +5366,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 891
+        "count": 897
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 82
+        "count": 83
       },
       {
         "id": "crossborder",
@@ -5341,9 +5381,9 @@
       {
         "id": "tools",
         "name": "Agent 配套辅助工具",
-        "count": 25
+        "count": 26
       }
     ],
-    "deadLinks": 728
+    "deadLinks": 736
   }
 }
