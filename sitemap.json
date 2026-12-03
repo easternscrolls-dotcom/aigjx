@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:44:55.153Z",
+  "generatedAt": "2026-12-03T19:12:04.550Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5326,6 +5326,61 @@
       "url": "https://aiagent.72tool.com/tools/codesearch.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/waku-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/altasec.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/createos-sandbox-oss.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/dark-studio.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/wiro-ai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/aera.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/rook-for-agent-assurance.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/orbit.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/socialtap.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/pagent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/firmable-for-developers.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5356,7 +5411,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1058,
+    "totalAgents": 1069,
     "byCategory": [
       {
         "id": "local",
@@ -5366,12 +5421,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 897
+        "count": 906
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 83
+        "count": 84
       },
       {
         "id": "crossborder",
@@ -5381,9 +5436,9 @@
       {
         "id": "tools",
         "name": "Agent 配套辅助工具",
-        "count": 26
+        "count": 27
       }
     ],
-    "deadLinks": 736
+    "deadLinks": 747
   }
 }
