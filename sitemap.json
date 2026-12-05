@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:25:18.824Z",
+  "generatedAt": "2026-12-05T23:37:44.728Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5441,6 +5441,31 @@
       "url": "https://aiagent.72tool.com/tools/loupe.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/wacrm.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/little-guard.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/cybedefend-open-source.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/excalideo.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/furl.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5471,7 +5496,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1081,
+    "totalAgents": 1086,
     "byCategory": [
       {
         "id": "local",
@@ -5481,7 +5506,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 918
+        "count": 923
       },
       {
         "id": "workflow",
@@ -5499,6 +5524,6 @@
         "count": 27
       }
     ],
-    "deadLinks": 758
+    "deadLinks": 762
   }
 }
