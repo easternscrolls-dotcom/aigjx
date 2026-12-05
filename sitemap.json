@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:12:04.550Z",
+  "generatedAt": "2026-12-05T00:25:18.824Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5381,6 +5381,66 @@
       "url": "https://aiagent.72tool.com/tools/firmable-for-developers.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/infisical.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agents-council.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/zeniscan.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/glen.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/otari-by-mozilla-ai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/capies.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/finerd-split.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/thren.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/1send.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/experiential-observability.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/trotta-mail.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/loupe.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5411,7 +5471,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1069,
+    "totalAgents": 1081,
     "byCategory": [
       {
         "id": "local",
@@ -5421,7 +5481,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 906
+        "count": 918
       },
       {
         "id": "workflow",
@@ -5439,6 +5499,6 @@
         "count": 27
       }
     ],
-    "deadLinks": 747
+    "deadLinks": 758
   }
 }
