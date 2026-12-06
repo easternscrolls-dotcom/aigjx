@@ -24210,6 +24210,117 @@
       "is_violation": false,
       "id": "furl",
       "added": "2026-12-06"
+    },
+    {
+      "name": "icm-architect",
+      "category": "workflow",
+      "type": "open-source",
+      "summary": "可视化设计流程架构，重构文件夹结构",
+      "tags": [
+        "流程设计",
+        "文件夹架构",
+        "工作流"
+      ],
+      "scenarios": [
+        "企业内部流程设计",
+        "项目管理",
+        "软件开发"
+      ],
+      "tutorial": "## ICM-Architect 使用教程\n\n### 1. 创建新项目\n\n1. 打开 ICM-Architect。\n2. 点击 '新建项目'，输入项目名称。\n3. 选择项目类型和模板。\n4. 点击 '创建'。\n\n### 2. 设计流程架构\n\n1. 在左侧菜单中选择 '流程'，然后拖拽到工作区。\n2. 双击流程节点，编辑流程名称和属性。\n3. 使用连接线连接流程节点，表示流程步骤。\n\n### 3. 重构文件夹结构\n\n1. 在左侧菜单中选择 '文件夹'，然后拖拽到工作区。\n2. 双击文件夹节点，编辑文件夹名称和属性。\n3. 使用连接线连接文件夹节点，表示文件夹层级。\n\n### 4. 保存和导出\n\n1. 完成设计后，点击 '文件' > '保存'。\n2. 可以导出为图片、PDF 或其他格式。",
+      "url": "https://github.com/RinDig/icm-architect",
+      "status": "active",
+      "is_violation": false,
+      "id": "icm-architect",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "PDF-Access-Agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页PDF访问与操作Agent",
+      "tags": [
+        "PDF",
+        "浏览器扩展",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页内容提取",
+        "PDF编辑",
+        "自动化流程"
+      ],
+      "tutorial": "## 使用PDF-Access-Agent教程\n\n### 1. 安装扩展\n1. 访问Chrome Web Store，搜索并安装PDF-Access-Agent扩展。\n2. 打开扩展页面，点击“添加到Chrome”进行安装。\n\n### 2. 配置扩展\n1. 安装完成后，在浏览器工具栏找到PDF-Access-Agent图标。\n2. 点击图标，进入扩展设置页面。\n3. 根据需要配置相关参数，如PDF文件路径、操作类型等。\n\n### 3. 使用扩展\n1. 在需要操作的PDF文件网页上，点击扩展图标。\n2. 选择相应的操作，如提取文本、编辑内容等。\n3. 观察扩展的实时操作结果。",
+      "url": "https://huggingface.co/spaces/Sathya77/PDF-Access-Agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "pdf-access-agent",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "Mira",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "为构建者打造的代理工作空间",
+      "tags": [
+        "自动化",
+        "构建",
+        "工作流"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "构建流程管理",
+        "团队协作"
+      ],
+      "tutorial": "## Mira 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Mira 官网并注册账号。\n2. 使用邮箱验证并登录。\n\n### 2. 创建新项目\n\n1. 在首页点击 '创建新项目'。\n2. 输入项目名称并选择项目类型。\n3. 点击 '创建'。\n\n### 3. 添加任务\n\n1. 在项目页面点击 '添加任务'。\n2. 选择任务类型（如：网页自动化、数据采集等）。\n3. 配置任务参数并保存。\n\n### 4. 运行与监控\n\n1. 点击 '运行' 按钮开始执行任务。\n2. 在监控页面查看任务执行状态。\n3. 如有异常，可查看日志进行调试。",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "status": "dead",
+      "is_violation": false,
+      "id": "mira",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "dl.new",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "为编码代理提供平价路由器",
+      "tags": [
+        "路由器",
+        "代理",
+        "编码"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## 使用 dl.new 进行网页自动化\n\n1. 下载并安装 dl.new 软件。\n2. 打开软件，配置你的代理设置。\n3. 输入目标网页的 URL，设置自动化任务。\n4. 点击 '开始' 按钮执行任务。\n5. 查看任务执行结果，根据需要调整设置。",
+      "url": "https://www.producthunt.com/products/dl-new",
+      "status": "dead",
+      "is_violation": false,
+      "id": "dl-new",
+      "added": "2026-12-07"
+    },
+    {
+      "name": "PandaProbe",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "辅助代理减少错误",
+      "tags": [
+        "自动化",
+        "错误检测",
+        "代理工具"
+      ],
+      "scenarios": [
+        "网页自动化测试",
+        "数据验证",
+        "用户体验优化"
+      ],
+      "tutorial": "## PandaProbe 使用教程\n\n### 1. 安装与启动\n\n1. 下载 PandaProbe 安装包。\n2. 解压安装包并运行 PandaProbe。\n3. 点击“新建项目”创建一个新的测试项目。\n\n### 2. 设置测试环境\n\n1. 在项目设置中配置测试环境参数，如浏览器类型、测试页面等。\n2. 设置测试代理，确保代理配置正确。\n\n### 3. 编写测试脚本\n\n1. 使用 PandaProbe 提供的脚本编辑器编写测试脚本。\n2. 脚本可以包含网页元素定位、数据验证、错误检测等操作。\n\n### 4. 运行测试\n\n1. 点击“运行测试”按钮开始执行测试脚本。\n2. 查看测试结果，分析错误原因。\n\n### 5. 生成报告\n\n1. 测试完成后，生成测试报告。\n2. 报告可以导出为 PDF 或其他格式。",
+      "url": "https://www.producthunt.com/products/pandaprobe",
+      "status": "dead",
+      "is_violation": false,
+      "id": "pandaprobe",
+      "added": "2026-12-07"
     }
   ],
   "changelog": [
@@ -26105,6 +26216,18 @@
         "CybeDefend Open Source",
         "Excalideo",
         "Furl"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-07",
+      "added": [
+        "icm-architect",
+        "PDF-Access-Agent",
+        "Mira",
+        "dl.new",
+        "PandaProbe"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

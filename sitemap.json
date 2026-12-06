@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:37:44.728Z",
+  "generatedAt": "2026-12-06T23:45:39.313Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5466,6 +5466,31 @@
       "url": "https://aiagent.72tool.com/tools/furl.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/icm-architect.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/pdf-access-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/mira.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/dl-new.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/pandaprobe.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5496,7 +5521,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1086,
+    "totalAgents": 1091,
     "byCategory": [
       {
         "id": "local",
@@ -5506,12 +5531,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 923
+        "count": 927
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 84
+        "count": 85
       },
       {
         "id": "crossborder",
@@ -5524,6 +5549,6 @@
         "count": 27
       }
     ],
-    "deadLinks": 762
+    "deadLinks": 765
   }
 }
