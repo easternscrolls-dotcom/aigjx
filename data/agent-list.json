@@ -24321,6 +24321,207 @@
       "is_violation": false,
       "id": "pandaprobe",
       "added": "2026-12-07"
+    },
+    {
+      "name": "OpenCLI",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "将网站转为命令行界面，通过AI代理使用登录浏览器。",
+      "tags": [
+        "网站命令行",
+        "AI代理",
+        "浏览器自动化"
+      ],
+      "scenarios": [
+        "网页自动化测试",
+        "数据采集",
+        "浏览器脚本编写"
+      ],
+      "tutorial": "## 使用OpenCLI教程\n\n### 1. 安装OpenCLI\n\n首先，您需要在您的计算机上安装OpenCLI。您可以通过以下命令从GitHub克隆仓库：\n\n```bash\ngit clone https://github.com/your-username/opencli\n```\n\n### 2. 运行OpenCLI\n\n进入OpenCLI的目录，然后运行以下命令启动：\n\n```bash\n./opencli\n```\n\n### 3. 创建命令行界面\n\n在OpenCLI中，您可以输入以下命令将任何网站转换为命令行界面：\n\n```bash\nopencli create https://www.example.com\n```\n\n### 4. 使用AI代理\n\n一旦网站被转换为命令行界面，您可以使用AI代理来执行操作，例如：\n\n```bash\nopencli agent login\n```\n\n这将使用AI代理登录到指定的网站。",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "status": "active",
+      "is_violation": false,
+      "id": "opencli",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Decepticon",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动黑客攻击Agent，适用于红队测试",
+      "tags": [
+        "自动化",
+        "黑客攻击",
+        "红队测试",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "网络安全测试",
+        "渗透测试",
+        "漏洞扫描"
+      ],
+      "tutorial": "## Decepticon 使用教程\n\n### 1. 安装Decepticon\n\n- 访问Decepticon的GitHub页面\n- 点击'Releases'标签\n- 下载最新版本的Decepticon\n- 解压下载的文件\n- 将Decepticon扩展添加到你的浏览器中\n\n### 2. 配置Decepticon\n\n- 打开Decepticon扩展\n- 在配置页面设置目标网站和测试参数\n- 点击'保存配置'\n\n### 3. 运行测试\n\n- 返回Decepticon扩展\n- 点击'开始测试'\n- 观察测试结果\n\n### 4. 分析结果\n\n- 测试完成后，查看结果页面\n- 分析测试结果，识别潜在漏洞",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "status": "active",
+      "is_violation": false,
+      "id": "decepticon",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "offerletter-prep",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动生成求职信模板，简化求职过程。",
+      "tags": [
+        "求职信",
+        "模板生成",
+        "自动化工具"
+      ],
+      "scenarios": [
+        "求职准备",
+        "简历优化",
+        "职业发展"
+      ],
+      "tutorial": "## 使用 OfferLetter-PREP 生成求职信\n\n1. 访问 [OfferLetter-PREP 网站](https://www.offerletterprep.com)\n2. 选择合适的求职信模板\n3. 填写个人信息和职位信息\n4. 点击生成求职信\n5. 下载或直接使用生成的求职信\n\n## 小节标题\n\n1. 选择模板\n   选择与您求职行业或职位相匹配的模板。\n2. 填写信息\n   填写您的个人信息和职位要求的相关信息。\n3. 生成求职信\n   系统将根据您提供的信息自动生成求职信。\n4. 下载或使用\n   下载生成的求职信，或直接在网站中使用。",
+      "url": "https://huggingface.co/spaces/magsterpattu/offerletter-prep",
+      "status": "active",
+      "is_violation": false,
+      "id": "offerletter-prep",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Postproxy Ads",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "通过API或代理提升帖子并运行广告活动",
+      "tags": [
+        "广告",
+        "API",
+        "代理",
+        "社交媒体"
+      ],
+      "scenarios": [
+        "社交媒体营销",
+        "广告投放",
+        "内容推广"
+      ],
+      "tutorial": "## 使用Postproxy Ads进行广告活动\n\n1. 注册并登录Postproxy Ads平台。\n2. 创建一个新的广告活动，填写相关信息，如目标受众、预算等。\n3. 使用API或代理设置广告投放细节，包括帖子内容和发布时间。\n4. 监控广告活动的效果，并根据数据调整策略。\n5. 持续优化广告内容，以提高转化率和点击率。",
+      "url": "https://www.producthunt.com/products/postproxy",
+      "status": "dead",
+      "is_violation": false,
+      "id": "postproxy-ads",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Morrow - Company Brain / Company OS",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "企业人员与AI代理的统一大脑",
+      "tags": [
+        "企业协作",
+        "AI代理",
+        "工作流管理"
+      ],
+      "scenarios": [
+        "企业内部协作",
+        "AI自动化管理",
+        "跨部门协作"
+      ],
+      "tutorial": "## 使用Morrow - Company Brain / Company OS教程\n\n1. 注册并登录\n\n   访问Morrow官网，注册账户并登录。\n\n2. 创建公司大脑\n\n   在个人账户中，点击创建新公司大脑，填写相关信息。\n\n3. 添加团队成员\n\n   将团队成员添加到公司大脑中，分配角色和权限。\n\n4. 配置AI代理\n\n   根据业务需求，配置AI代理的功能和权限。\n\n5. 开始协作\n\n   通过公司大脑，团队成员可以共享信息、协同工作，并利用AI代理自动化处理任务。",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "status": "dead",
+      "is_violation": false,
+      "id": "morrow-company-brain-company-os",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "OpenBase by Afterfault",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理浏览器基础设施",
+      "tags": [
+        "AI",
+        "浏览器",
+        "自动化"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## OpenBase by Afterfault 使用教程\n\n### 1. 安装 OpenBase\n\n1. 访问 OpenBase 官网下载最新版本。\n2. 根据操作系统选择合适的安装包进行安装。\n3. 安装完成后，启动 OpenBase。\n\n### 2. 创建代理\n\n1. 在 OpenBase 中点击 '创建代理' 按钮。\n2. 输入代理名称和描述，设置代理类型和配置参数。\n3. 点击 '创建' 按钮。\n\n### 3. 编写脚本\n\n1. 在代理编辑器中，使用 JavaScript 或 Python 编写自动化脚本。\n2. 脚本可以用于网页操作、数据采集等。\n3. 保存并运行脚本。\n\n### 4. 监控与调试\n\n1. 在 OpenBase 中查看代理运行状态。\n2. 如有错误，查看日志文件进行调试。\n3. 优化脚本，提高自动化效率。",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "status": "dead",
+      "is_violation": false,
+      "id": "openbase-by-afterfault",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "HippO",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "随身携带的AI编码助手",
+      "tags": [
+        "AI",
+        "编码",
+        "助手",
+        "浏览器"
+      ],
+      "scenarios": [
+        "代码审查",
+        "代码生成",
+        "代码优化"
+      ],
+      "tutorial": "## HippO 使用教程\n\n### 1. 安装 HippO\n\n1. 访问 [HippO 官网](https://www.producthunt.com/products/hippo-3) 下载 HippO 安装包。\n2. 按照提示完成安装。\n\n### 2. 配置 HippO\n\n1. 打开 HippO，进行账户登录。\n2. 根据提示完成配置，包括语言选择、插件安装等。\n\n### 3. 使用 HippO\n\n1. 在浏览器中打开需要编码的页面。\n2. 使用 HippO 的插件或功能进行代码的自动生成、审查或优化。\n3. 查看生成的代码或优化后的结果。",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hippo",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Alesia",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "设备端AI防火墙，保护代理和数据安全",
+      "tags": [
+        "AI防火墙",
+        "代理保护",
+        "数据安全"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "安全监控"
+      ],
+      "tutorial": "## Alesia 使用教程\n\n### 1. 安装Alesia\n\n1. 访问Alesia官网下载最新版本。\n2. 根据操作系统选择合适的安装包。\n3. 运行安装包完成安装。\n\n### 2. 配置Alesia\n\n1. 打开Alesia应用。\n2. 在设置中配置代理规则和过滤条件。\n3. 根据需要启用或禁用特定功能。\n\n### 3. 使用Alesia\n\n1. 在需要保护的数据传输过程中打开Alesia。\n2. Alesia将自动监控数据传输，并应用防火墙规则。\n3. 查看日志以了解防火墙的运行情况。",
+      "url": "https://www.producthunt.com/products/alesia",
+      "status": "dead",
+      "is_violation": false,
+      "id": "alesia",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "JetBrains Air in IDEs",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "在 IDE 中使用代理，保持您的 IDE。",
+      "tags": [
+        "IDE 代理",
+        "插件",
+        "自动化"
+      ],
+      "scenarios": [
+        "代码开发",
+        "团队协作",
+        "项目管理"
+      ],
+      "tutorial": "## 使用 JetBrains Air in IDEs 教程\n\n### 1. 安装插件\n\n1. 打开您的 JetBrains IDE。\n2. 在菜单栏选择 '插件' > '插件市场'。\n3. 搜索 'JetBrains Air' 并安装。\n\n### 2. 配置代理\n\n1. 安装完成后，重启 IDE。\n2. 在 IDE 设置中找到 'JetBrains Air' 配置项。\n3. 输入您的代理地址和端口。\n\n### 3. 测试连接\n\n1. 点击 '测试' 按钮检查代理连接是否成功。\n2. 如果连接成功，您就可以开始使用代理功能了。\n\n### 4. 使用代理\n\n1. 在 IDE 中使用代理功能，如代码搜索、版本控制等。\n2. 享受更快的速度和更好的体验。",
+      "url": "https://www.producthunt.com/products/jetbrains",
+      "status": "dead",
+      "is_violation": false,
+      "id": "jetbrains-air-in-ides",
+      "added": "2026-12-08"
     }
   ],
   "changelog": [
@@ -26228,6 +26429,22 @@
         "Mira",
         "dl.new",
         "PandaProbe"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-08",
+      "added": [
+        "OpenCLI",
+        "Decepticon",
+        "offerletter-prep",
+        "Postproxy Ads",
+        "Morrow - Company Brain / Company OS",
+        "OpenBase by Afterfault",
+        "HippO",
+        "Alesia",
+        "JetBrains Air in IDEs"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

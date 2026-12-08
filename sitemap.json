@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:45:39.313Z",
+  "generatedAt": "2026-12-08T05:56:17.466Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5491,6 +5491,51 @@
       "url": "https://aiagent.72tool.com/tools/pandaprobe.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/opencli.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/decepticon.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/offerletter-prep.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/postproxy-ads.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/morrow-company-brain-company-os.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/openbase-by-afterfault.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hippo.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/alesia.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/jetbrains-air-in-ides.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5521,7 +5566,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1091,
+    "totalAgents": 1100,
     "byCategory": [
       {
         "id": "local",
@@ -5531,12 +5576,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 927
+        "count": 935
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 85
+        "count": 86
       },
       {
         "id": "crossborder",
@@ -5549,6 +5594,6 @@
         "count": 27
       }
     ],
-    "deadLinks": 765
+    "deadLinks": 771
   }
 }
