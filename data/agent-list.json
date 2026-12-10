@@ -24968,6 +24968,274 @@
       "is_violation": false,
       "id": "loopback-inbox",
       "added": "2026-12-09"
+    },
+    {
+      "name": "locally-uncensored",
+      "category": "local",
+      "type": "open-source",
+      "summary": "一站式本地AI创作室，无需云服务。",
+      "tags": [
+        "AI创作",
+        "本地化",
+        "开源"
+      ],
+      "scenarios": [
+        "个人创作",
+        "教育研究",
+        "企业内部应用"
+      ],
+      "tutorial": "## 使用locally-uncensored进行AI创作\n1. 下载并安装locally-uncensored应用。\n2. 打开应用，选择你想要使用的AI功能（聊天、图像生成、视频生成等）。\n3. 根据提示输入你的需求，例如输入文本生成对话，或者描述生成图像。\n4. 点击生成按钮，等待AI处理并输出结果。\n5. 保存或分享你的创作成果。",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "status": "active",
+      "is_violation": false,
+      "id": "locally-uncensored",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "LangBot",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "构建多平台智能聊天机器人的生产级平台",
+      "tags": [
+        "聊天机器人",
+        "多平台",
+        "智能交互"
+      ],
+      "scenarios": [
+        "企业通讯",
+        "社交媒体",
+        "客服自动化"
+      ],
+      "tutorial": "## LangBot 使用教程\n\n### 1. 创建项目\n1. 访问 LangBot 官网并注册账号。\n2. 创建一个新的项目，选择合适的平台和框架。\n3. 配置项目的基本信息。\n\n### 2. 编排知识库\n1. 在项目中添加知识库，导入所需数据。\n2. 使用可视化工具编排知识库结构。\n3. 设置知识库的访问权限。\n\n### 3. 添加插件\n1. 在项目中添加插件，选择所需的插件类型。\n2. 配置插件参数，如API密钥等。\n3. 测试插件功能。\n\n### 4. 部署机器人\n1. 选择部署平台，如Discord、Slack等。\n2. 部署机器人，设置机器人权限。\n3. 测试机器人功能。",
+      "url": "https://github.com/langbot-app/LangBot",
+      "status": "active",
+      "is_violation": false,
+      "id": "langbot",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "trading-agents",
+      "category": "crossborder",
+      "type": "cloud-paid",
+      "summary": "跨境电商智能代理工具",
+      "tags": [
+        "跨境电商",
+        "智能代理",
+        "Listing 生成",
+        "多语言客服"
+      ],
+      "scenarios": [
+        "跨境电商平台运营",
+        "外贸业务自动化",
+        "多语言客户服务"
+      ],
+      "tutorial": "## 使用Trading Agents进行跨境电商自动化\n\n### 1. 注册与登录\n\n1. 访问Trading Agents官网，注册账号并登录。\n2. 在个人中心完成必要的设置，如绑定邮箱、设置密码等。\n\n### 2. 创建智能代理\n\n1. 进入智能代理管理页面，点击创建新代理。\n2. 选择代理类型，如Listing生成、邮件自动回复等。\n3. 配置代理参数，如目标语言、回复模板等。\n\n### 3. 部署与监控\n\n1. 完成配置后，点击部署，智能代理开始工作。\n2. 在监控页面查看代理运行状态和效果。\n\n### 4. 数据分析与优化\n\n1. 定期查看数据分析报告，了解代理效果。\n2. 根据分析结果调整代理参数，优化业务流程。",
+      "url": "https://huggingface.co/spaces/alyazidi/trading-agents",
+      "status": "active",
+      "is_violation": false,
+      "id": "trading-agents",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "Doan",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "代码前设计界面，提升开发效率",
+      "tags": [
+        "界面设计",
+        "代码生成",
+        "开发工具"
+      ],
+      "scenarios": [
+        "前端开发",
+        "UI/UX 设计",
+        "代码自动化"
+      ],
+      "tutorial": "## Doan 使用教程\n\n### 1. 创建项目\n\n- 打开 Doan，创建一个新的项目。\n- 选择项目类型和配置参数。\n\n### 2. 设计界面\n\n- 使用 Doan 的可视化界面设计工具，拖拽组件和元素。\n- 设置组件属性和样式。\n\n### 3. 生成代码\n\n- 点击生成代码按钮，Doan 会根据设计自动生成代码。\n- 检查生成的代码，进行必要的调整。\n\n### 4. 集成代码\n\n- 将生成的代码集成到你的项目中。\n- 运行项目，查看效果。",
+      "url": "https://www.producthunt.com/products/doan",
+      "status": "dead",
+      "is_violation": false,
+      "id": "doan",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "agent-bridge",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "跨设备AI编码代理",
+      "tags": [
+        "AI代理",
+        "跨设备",
+        "自动化编码"
+      ],
+      "scenarios": [
+        "多设备协同开发",
+        "远程编码任务",
+        "代码协作"
+      ],
+      "tutorial": "## 使用Agent-Bridge进行跨设备AI编码\n\n1. 下载并安装Agent-Bridge客户端到所有需要使用的设备上。\n2. 在主设备上启动Agent-Bridge服务器，并配置好网络共享设置。\n3. 在其他设备上连接到主设备的服务器地址，输入用户名和密码进行认证。\n4. 在任何设备上启动AI编码代理，选择需要执行的代码任务。\n5. 代理将自动分发任务到所有连接的设备上执行，并汇总结果。\n\n## 注意事项\n\n- 确保所有设备网络连接稳定。\n- 根据任务复杂度，合理分配设备资源。\n- 定期检查代理状态，确保任务执行无误。",
+      "url": "https://www.producthunt.com/products/agent-bridge-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agent-bridge",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "Amnify",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理发现并修复安全问题的浏览器工具",
+      "tags": [
+        "AI",
+        "安全",
+        "自动化",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "安全审计",
+        "代码审查",
+        "自动化测试"
+      ],
+      "tutorial": "## Amnify 使用教程\n\n### 1. 安装扩展\n1. 访问 [Amnify Product Hunt 页面](https://www.producthunt.com/products/amnify) 并点击 'Add to Chrome' 或 'Add to Firefox' 安装扩展。\n2. 重启浏览器以完成安装。\n\n### 2. 配置设置\n1. 打开浏览器扩展页面，点击 'Options' 配置 Amnify 的设置。\n2. 根据需要调整检测规则和修复选项。\n\n### 3. 开始检测\n1. 访问任何网页，Amnify 将自动开始检测潜在的安全问题。\n2. 检测完成后，查看扩展页面中的检测结果和建议的修复方案。\n\n### 4. 修复问题\n1. 根据检测结果和建议，手动修复网页中的安全问题。\n2. 可以使用 Amnify 提供的修复建议来简化修复过程。",
+      "url": "https://www.producthunt.com/products/amnify",
+      "status": "dead",
+      "is_violation": false,
+      "id": "amnify",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "hivemon",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "终端进程监控浏览器Agent",
+      "tags": [
+        "进程监控",
+        "终端",
+        "浏览器"
+      ],
+      "scenarios": [
+        "系统监控",
+        "性能分析",
+        "故障排查"
+      ],
+      "tutorial": "## 使用hivemon进行终端进程监控\n\n1. 下载并安装hivemon：\n   - 访问hivemon的GitHub页面（[链接](https://www.producthunt.com/products/hivemon?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)）下载最新版本。\n   - 解压下载的文件并运行安装脚本。\n\n2. 启动hivemon：\n   - 在终端中运行`hivemon`命令，开始监控进程。\n\n3. 查看监控结果：\n   - hivemon会实时显示终端中的进程信息，包括进程ID、名称、状态等。\n   - 可以通过命令行参数调整监控的详细程度和输出格式。\n\n4. 停止监控：\n   - 使用`Ctrl+C`命令停止hivemon的监控。",
+      "url": "https://www.producthunt.com/products/hivemon",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hivemon",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "Termi",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "专为编码代理设计的 macOS 终端",
+      "tags": [
+        "终端",
+        "编码",
+        "macOS",
+        "代理"
+      ],
+      "scenarios": [
+        "代码开发",
+        "代理管理",
+        "自动化脚本"
+      ],
+      "tutorial": "## Termi 使用教程\n\n### 1. 安装 Termi\n\n1. 访问 [Termi 官网](https://www.producthunt.com/products/termi-3)\n2. 下载并安装 Termi\n3. 打开 Termi 并配置环境\n\n### 2. 创建新代理\n\n1. 在 Termi 中点击 '新建代理'\n2. 输入代理名称和配置信息\n3. 点击 '创建'\n\n### 3. 运行代理\n\n1. 选择已创建的代理\n2. 点击 '运行'\n3. 观察代理运行状态\n\n### 4. 保存和导出\n\n1. 代理运行完成后，点击 '保存'\n2. 选择保存路径和文件格式\n3. 导出代理数据",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "termi",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "CloudSwap",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "自动在最适合的云平台上运行代理任务",
+      "tags": [
+        "云服务",
+        "代理",
+        "成本优化"
+      ],
+      "scenarios": [
+        "云资源管理",
+        "成本监控",
+        "自动化部署"
+      ],
+      "tutorial": "## CloudSwap 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [CloudSwap 官网](https://www.producthunt.com/products/cloudswap) 进行注册。\n2. 使用邮箱和密码完成注册流程。\n3. 登录账号，开始使用服务。\n\n### 2. 创建代理任务\n\n1. 在控制台选择创建新的代理任务。\n2. 输入任务名称和描述。\n3. 选择需要运行的代理脚本。\n4. 设置运行任务的云平台和资源类型。\n\n### 3. 查看任务状态\n\n1. 在任务列表中查看已创建的任务。\n2. 查看每个任务的运行状态和成本。\n3. 如有需要，可以暂停或终止任务。\n\n### 4. 成本优化\n\n1. CloudSwap 会自动选择成本最低的云平台来运行任务。\n2. 用户可以根据需要调整资源类型和配置，以进一步降低成本。\n3. 定期查看成本报告，优化资源使用。",
+      "url": "https://www.producthunt.com/products/cloudswap",
+      "status": "dead",
+      "is_violation": false,
+      "id": "cloudswap",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "Slatebox",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "免费开源的Miro替代品，适用于团队和代理",
+      "tags": [
+        "协作",
+        "绘图",
+        "项目管理"
+      ],
+      "scenarios": [
+        "团队协作",
+        "项目管理",
+        "知识共享"
+      ],
+      "tutorial": "## Slatebox 使用教程\n\n1. 下载与安装\n   - 访问Slatebox官网下载最新版本。\n   - 按照提示完成安装。\n\n2. 创建新项目\n   - 打开Slatebox，点击创建新项目。\n   - 输入项目名称，选择模板或从空白开始。\n\n3. 开始协作\n   - 邀请团队成员加入项目。\n   - 使用拖放功能添加各种元素，如卡片、列表等。\n\n4. 共享与编辑\n   - 成员可以实时编辑和评论。\n   - 导出项目为图片或PDF格式。",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "status": "dead",
+      "is_violation": false,
+      "id": "slatebox",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "Vevos",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "AI 代理剧本与执行验证工具",
+      "tags": [
+        "AI代理",
+        "剧本管理",
+        "执行验证"
+      ],
+      "scenarios": [
+        "自动化测试",
+        "流程监控",
+        "AI代理管理"
+      ],
+      "tutorial": "## Vevos 使用教程\n\n### 1. 创建剧本\n\n1. 登录 Vevos 平台。\n2. 点击 '创建剧本' 按钮。\n3. 输入剧本名称和描述。\n4. 添加剧本步骤，如点击、输入等。\n\n### 2. 配置代理\n\n1. 在剧本编辑页面，选择 '代理配置'。\n2. 选择或创建一个 AI 代理。\n3. 配置代理参数，如语言、行为等。\n\n### 3. 验证执行\n\n1. 点击 '运行剧本' 按钮。\n2. 观察代理执行剧本的过程。\n3. 检查代理是否按照剧本执行了所有步骤。\n\n### 4. 分析报告\n\n1. 剧本执行完成后，生成执行报告。\n2. 分析报告中的数据，优化剧本和代理配置。",
+      "url": "https://www.producthunt.com/products/vevos-ai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "vevos",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "Whalesync Workflows",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "构建自动化工作流，云端运行。",
+      "tags": [
+        "自动化",
+        "工作流",
+        "AI代理",
+        "云端"
+      ],
+      "scenarios": [
+        "企业内部流程自动化",
+        "跨平台工作流管理",
+        "日常任务自动化"
+      ],
+      "tutorial": "## Whalesync Workflows 使用教程\n\n### 1. 创建工作流\n\n1. 登录Whalesync平台。\n2. 点击“创建工作流”按钮。\n3. 选择工作流的类型和模板。\n4. 根据需求配置工作流的参数和步骤。\n\n### 2. 添加自动化任务\n\n1. 在工作流编辑器中，点击“添加任务”按钮。\n2. 选择要添加的任务类型，如邮件发送、数据抓取等。\n3. 配置任务的详细参数。\n4. 将任务添加到工作流中。\n\n### 3. 测试和部署\n\n1. 在编辑器中预览工作流。\n2. 点击“测试”按钮，确保工作流运行正常。\n3. 点击“部署”按钮，将工作流上线运行。\n\n### 4. 监控和优化\n\n1. 在监控中心查看工作流的运行状态。\n2. 根据运行情况优化工作流配置。\n3. 定期检查工作流性能，确保高效运行。",
+      "url": "https://www.producthunt.com/products/whalesync",
+      "status": "dead",
+      "is_violation": false,
+      "id": "whalesync-workflows",
+      "added": "2026-12-10"
     }
   ],
   "changelog": [
@@ -26918,6 +27186,25 @@
         "Concourse",
         "ProhostAI",
         "Loopback Inbox"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-10",
+      "added": [
+        "locally-uncensored",
+        "LangBot",
+        "trading-agents",
+        "Doan",
+        "agent-bridge",
+        "Amnify",
+        "hivemon",
+        "Termi",
+        "CloudSwap",
+        "Slatebox",
+        "Vevos",
+        "Whalesync Workflows"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
