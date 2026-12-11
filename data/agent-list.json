@@ -25236,6 +25236,252 @@
       "is_violation": false,
       "id": "whalesync-workflows",
       "added": "2026-12-10"
+    },
+    {
+      "name": "sf-skills",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "Salesforce技能库，优化AI工具兼容性",
+      "tags": [
+        "Salesforce",
+        "AI工具",
+        "技能库",
+        "兼容性"
+      ],
+      "scenarios": [
+        "Salesforce应用开发",
+        "AI工具集成",
+        "自动化流程"
+      ],
+      "tutorial": "## 使用sf-skills进行Salesforce应用开发\n1. 下载并安装sf-skills库\n2. 在Salesforce项目中引入sf-skills库\n3. 使用sf-skills提供的技能进行应用开发\n4. 集成AI工具以优化应用性能\n5. 测试并部署应用",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "status": "active",
+      "is_violation": false,
+      "id": "sf-skills",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "agent-rest-stop",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，简化网页操作。",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "RPA"
+      ],
+      "scenarios": [
+        "数据采集",
+        "表单填写",
+        "网页测试"
+      ],
+      "tutorial": "## agent-rest-stop 使用教程\n\n### 1. 安装与启动\n1. 下载并安装 agent-rest-stop。\n2. 运行程序，启动浏览器。\n\n### 2. 创建任务\n1. 在程序界面点击创建新任务。\n2. 选择需要自动化的网页和操作类型。\n\n### 3. 编排操作\n1. 使用拖拽方式编排操作步骤。\n2. 设置操作参数和条件。\n\n### 4. 运行与监控\n1. 点击运行任务。\n2. 监控任务执行状态。\n\n### 5. 保存与分享\n1. 完成任务后，保存任务脚本。\n2. 可分享给其他用户使用。",
+      "url": "https://huggingface.co/spaces/Chiron-Aiden/agent-rest-stop",
+      "status": "active",
+      "is_violation": false,
+      "id": "agent-rest-stop",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Agentic-Gateway",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，支持自动操作网页。",
+      "tags": [
+        "网页自动化",
+        "RPA",
+        "数据采集"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "在线表单填写"
+      ],
+      "tutorial": "## Agentic-Gateway 使用教程\n\n### 1. 安装与启动\n1. 下载 Agentic-Gateway 安装包。\n2. 解压安装包并运行 Agentic-Gateway。\n3. 确保浏览器已安装相应的插件或扩展。\n\n### 2. 创建任务\n1. 打开 Agentic-Gateway，选择创建新任务。\n2. 输入任务名称和描述。\n3. 选择目标网页，并设置操作步骤（如点击、输入等）。\n\n### 3. 运行与监控\n1. 点击运行任务，Agentic-Gateway 将自动执行操作。\n2. 监控任务执行状态，确保操作正确无误。\n3. 保存任务以供后续使用。",
+      "url": "https://huggingface.co/spaces/SFL046/Agentic-Gateway",
+      "status": "active",
+      "is_violation": false,
+      "id": "agentic-gateway",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Koyal TTS by Plivo",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "14种语言原生TTS，响应时间小于200ms",
+      "tags": [
+        "语音合成",
+        "多语言",
+        "快速响应"
+      ],
+      "scenarios": [
+        "智能客服",
+        "语音助手",
+        "自动语音服务"
+      ],
+      "tutorial": "## Koyal TTS by Plivo 使用教程\n\n### 1. 注册并登录Plivo平台\n\n- 访问Plivo官网，注册并登录您的账户。\n- 在控制台中找到Koyal TTS服务。\n\n### 2. 创建新的TTS任务\n\n- 在Koyal TTS页面，点击创建新的TTS任务。\n- 选择您需要的语言和文本内容。\n\n### 3. 配置TTS参数\n\n- 设置TTS的语速、音调等参数。\n- 选择输出格式，如MP3或WAV。\n\n### 4. 生成并下载TTS文件\n\n- 点击生成按钮，等待TTS文件生成。\n- 下载生成的TTS文件，用于您的应用中。",
+      "url": "https://www.producthunt.com/products/plivo",
+      "status": "dead",
+      "is_violation": false,
+      "id": "koyal-tts-by-plivo",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Altertable.ai",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "智能数据工作平台，让公司数据发挥价值",
+      "tags": [
+        "数据工作",
+        "智能平台",
+        "数据管理",
+        "自动化"
+      ],
+      "scenarios": [
+        "数据自动化处理",
+        "业务流程自动化",
+        "数据可视化"
+      ],
+      "tutorial": "## Altertable.ai 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [Altertable.ai 官网](https://www.altertable.ai) 并注册账号。\n2. 使用邮箱验证并登录。\n\n### 2. 创建项目\n\n1. 登录后，点击 '创建项目'。\n2. 输入项目名称，选择数据源类型，如数据库、CSV 文件等。\n3. 点击 '创建'。\n\n### 3. 数据连接\n\n1. 在项目页面，点击 '连接数据源'。\n2. 选择数据源类型，填写连接信息，如数据库地址、用户名、密码等。\n3. 点击 '测试连接'，确保连接成功。\n\n### 4. 数据操作\n\n1. 在数据源页面，选择需要操作的数据表。\n2. 使用可视化界面进行数据筛选、排序、转换等操作。\n3. 点击 '运行'，查看操作结果。\n\n### 5. 保存与分享\n\n1. 完成数据操作后，点击 '保存'。\n2. 可将项目分享给团队成员或导出为其他格式。",
+      "url": "https://www.producthunt.com/products/altertable",
+      "status": "dead",
+      "is_violation": false,
+      "id": "altertable-ai",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Solar Mini 4.5 by Upstage",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "轻量级AI编码与文档助手",
+      "tags": [
+        "AI编码",
+        "文档助手",
+        "自动化",
+        "浏览器插件"
+      ],
+      "scenarios": [
+        "代码辅助",
+        "文档处理",
+        "网页自动化"
+      ],
+      "tutorial": "## Solar Mini 4.5 使用教程\n\n### 1. 安装插件\n\n1. 访问 [Solar Mini 4.5](https://www.producthunt.com/products/solar-mini-4-5-by-upstage) 的Product Hunt页面。\n2. 点击页面上的链接，进入插件下载页面。\n3. 下载并安装Solar Mini 4.5插件到您的浏览器中。\n\n### 2. 配置插件\n\n1. 打开浏览器扩展程序页面。\n2. 找到Solar Mini 4.5插件，点击设置或配置按钮。\n3. 根据您的需求进行配置，例如选择语言、设置快捷键等。\n\n### 3. 使用插件\n\n1. 在浏览器中打开需要处理的代码或文档页面。\n2. 使用配置好的快捷键或点击插件图标，激活插件功能。\n3. 根据插件提供的功能，进行代码提示、文档编辑等操作。\n\n### 4. 插件更新\n\n1. 定期检查插件更新，以获取新功能和改进。\n2. 在扩展程序页面中，点击插件名称旁边的更新按钮，进行更新。",
+      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage",
+      "status": "dead",
+      "is_violation": false,
+      "id": "solar-mini-4-5-by-upstage",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Hronika",
+      "category": "workflow",
+      "type": "open-source",
+      "summary": "AI 代理版本控制工具，支持自动化工作流管理",
+      "tags": [
+        "版本控制",
+        "AI 代理",
+        "工作流"
+      ],
+      "scenarios": [
+        "AI 代理开发",
+        "自动化测试",
+        "工作流程管理"
+      ],
+      "tutorial": "## Hronika 使用教程\n\n### 1. 安装与配置\n1. 访问 [Hronika 官网](https://www.producthunt.com/products/hronika) 下载最新版本。\n2. 按照提示完成安装和配置。\n3. 配置好环境后，启动 Hronika 服务。\n\n### 2. 创建项目\n1. 在 Hronika 界面中点击 '创建项目'。\n2. 输入项目名称和描述，选择合适的版本控制方式。\n3. 点击 '创建'，进入项目设置页面。\n\n### 3. 添加代理\n1. 在项目设置页面，点击 '添加代理'。\n2. 选择代理类型，填写相关信息。\n3. 点击 '保存'，代理添加成功。\n\n### 4. 版本控制\n1. 在项目页面，点击 '版本控制'。\n2. 查看历史版本，进行回滚或对比。\n3. 点击 '提交变更'，保存当前版本。",
+      "url": "https://www.producthunt.com/products/hronika",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hronika",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "camelRun by camelAI",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "快速启动可靠的AI代理，支持任何模型，空闲时免费。",
+      "tags": [
+        "AI代理",
+        "自动化",
+        "模型支持"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## camelRun by camelAI 使用教程\n\n1. 注册并登录camelRun平台。\n2. 选择或上传你想要使用的AI模型。\n3. 设置自动化任务，包括触发条件和执行动作。\n4. 预览并保存自动化流程。\n5. 启动自动化任务，监控运行状态。",
+      "url": "https://www.producthunt.com/products/camelai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "camelrun-by-camelai",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Paranormal Activity Monitor",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "监控并终止Mac上遗留的代理进程",
+      "tags": [
+        "Mac",
+        "代理进程",
+        "监控",
+        "终止"
+      ],
+      "scenarios": [
+        "Mac系统维护",
+        "代理管理",
+        "系统安全"
+      ],
+      "tutorial": "## Paranormal Activity Monitor 使用教程\n\n### 1. 安装与启动\n\n1. 访问 [Paranormal Activity Monitor](https://www.producthunt.com/products/paranormal-activity-monitor) 下载并安装。\n2. 打开应用程序，开始监控你的Mac系统。\n\n### 2. 查看进程\n\n1. 在应用程序界面，你可以看到当前运行的所有代理进程。\n2. 点击进程名称，可以查看更多详细信息。\n\n### 3. 终止进程\n\n1. 选择一个或多个进程。\n2. 点击'终止'按钮，即可终止选中的进程。\n\n### 4. 设置\n\n1. 在设置菜单中，你可以配置应用程序的监控选项和通知设置。\n2. 根据需要调整设置，以适应你的使用习惯。",
+      "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
+      "status": "dead",
+      "is_violation": false,
+      "id": "paranormal-activity-monitor",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Encore",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "云端部署，让代理顺利上线",
+      "tags": [
+        "云部署",
+        "代理上线",
+        "自动化"
+      ],
+      "scenarios": [
+        "自动化测试",
+        "持续集成",
+        "云服务管理"
+      ],
+      "tutorial": "## Encore 使用教程\n\n### 1. 注册账户\n\n1. 访问Encore官网，注册一个账户。\n2. 完成注册流程，获取登录凭证。\n\n### 2. 创建项目\n\n1. 登录Encore平台，点击创建新项目。\n2. 输入项目名称，选择合适的配置模板。\n3. 点击创建，进入项目设置页面。\n\n### 3. 配置代理\n\n1. 在项目设置页面，选择代理配置选项。\n2. 根据需求配置代理参数，如代理类型、端口等。\n3. 保存配置。\n\n### 4. 部署到云\n\n1. 在项目设置页面，选择部署到云选项。\n2. 选择目标云平台，如AWS、Azure等。\n3. 输入云平台凭证，开始部署。\n4. 部署完成后，查看部署状态。\n\n### 5. 监控与维护\n\n1. 在项目设置页面，查看代理运行状态。\n2. 如有需要，进行参数调整或重启代理。\n3. 定期检查日志，确保代理稳定运行。",
+      "url": "https://www.producthunt.com/products/encore-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "encore",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Gemini Minis",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "隐私优先的团队协作网页代理",
+      "tags": [
+        "隐私",
+        "团队协作",
+        "网页代理"
+      ],
+      "scenarios": [
+        "团队协作",
+        "隐私保护",
+        "网页自动化"
+      ],
+      "tutorial": "## Gemini Minis 使用教程\n\n### 1. 安装与配置\n1. 访问 Gemini Minis 官网下载安装包。\n2. 按照提示完成安装。\n3. 配置浏览器插件，确保插件已启用。\n\n### 2. 创建代理任务\n1. 打开 Gemini Minis 插件界面。\n2. 点击 '新建任务'，选择任务类型。\n3. 输入任务参数，如目标网址、操作步骤等。\n\n### 3. 运行与监控\n1. 点击 '运行' 按钮开始执行任务。\n2. 在插件界面实时监控任务执行情况。\n3. 任务完成后，查看执行结果。\n\n### 4. 保存与分享\n1. 完成任务后，可以保存任务模板。\n2. 将任务模板分享给团队成员。",
+      "url": "https://www.producthunt.com/products/g-suite-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "gemini-minis",
+      "added": "2026-12-11"
     }
   ],
   "changelog": [
@@ -27205,6 +27451,24 @@
         "Slatebox",
         "Vevos",
         "Whalesync Workflows"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-11",
+      "added": [
+        "sf-skills",
+        "agent-rest-stop",
+        "Agentic-Gateway",
+        "Koyal TTS by Plivo",
+        "Altertable.ai",
+        "Solar Mini 4.5 by Upstage",
+        "Hronika",
+        "camelRun by camelAI",
+        "Paranormal Activity Monitor",
+        "Encore",
+        "Gemini Minis"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:17:39.135Z",
+  "generatedAt": "2026-12-11T08:47:43.573Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5696,6 +5696,61 @@
       "url": "https://aiagent.72tool.com/tools/whalesync-workflows.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/sf-skills.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agent-rest-stop.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agentic-gateway.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/koyal-tts-by-plivo.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/altertable-ai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/solar-mini-4-5-by-upstage.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hronika.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/camelrun-by-camelai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/paranormal-activity-monitor.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/encore.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/gemini-minis.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5726,7 +5781,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1132,
+    "totalAgents": 1143,
     "byCategory": [
       {
         "id": "local",
@@ -5736,12 +5791,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 958
+        "count": 968
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 91
+        "count": 92
       },
       {
         "id": "crossborder",
@@ -5754,6 +5809,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 798
+    "deadLinks": 806
   }
 }
