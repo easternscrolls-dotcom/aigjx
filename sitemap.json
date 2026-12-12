@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:47:43.573Z",
+  "generatedAt": "2026-12-12T09:01:02.970Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5751,6 +5751,36 @@
       "url": "https://aiagent.72tool.com/tools/gemini-minis.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/khazix-skills.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/praisonai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/roma.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/weaver.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/snapdraw-2-0.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/behavly.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5781,22 +5811,22 @@
     }
   ],
   "stats": {
-    "totalAgents": 1143,
+    "totalAgents": 1149,
     "byCategory": [
       {
         "id": "local",
         "name": "本地开源 Agent 框架",
-        "count": 40
+        "count": 41
       },
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 968
+        "count": 972
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 92
+        "count": 93
       },
       {
         "id": "crossborder",
@@ -5809,6 +5839,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 806
+    "deadLinks": 810
   }
 }

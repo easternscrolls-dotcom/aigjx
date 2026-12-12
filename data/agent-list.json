@@ -25482,6 +25482,141 @@
       "is_violation": false,
       "id": "gemini-minis",
       "added": "2026-12-11"
+    },
+    {
+      "name": "khazix-skills",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "集成多模型AI技能的浏览器网页Agent",
+      "tags": [
+        "AI技能",
+        "多模型协作",
+        "自动化"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## khazix-skills 使用教程\n\n### 1. 安装与配置\n1. 下载 khazix-skills 的最新版本。\n2. 解压文件并运行配置脚本，设置环境变量。\n3. 打开浏览器，访问 khazix-skills 的配置页面，完成初始化。\n\n### 2. 添加技能\n1. 在 khazix-skills 的配置页面，选择 '技能管理'。\n2. 点击 '添加新技能'，选择所需技能，如 Claude Code 或 Codex。\n3. 按照提示完成技能的配置。\n\n### 3. 使用技能\n1. 在浏览器中打开需要操作的网页。\n2. 使用 khazix-skills 的插件或扩展，选择相应的技能。\n3. 根据提示进行操作，如自动填写表单或采集数据。\n\n### 4. 调试与优化\n1. 如果技能运行不正常，检查配置设置。\n2. 可以通过调整技能参数来优化性能。\n3. 查看日志文件以获取错误信息和调试信息。",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "status": "active",
+      "is_violation": false,
+      "id": "khazix-skills",
+      "added": "2026-12-12"
+    },
+    {
+      "name": "PraisonAI",
+      "category": "local",
+      "type": "open-source",
+      "summary": "本地开源Python代理框架，完全离线运行。",
+      "tags": [
+        "AI代理",
+        "Python",
+        "离线运行",
+        "开源"
+      ],
+      "scenarios": [
+        "数据科学研究",
+        "AI模型开发",
+        "自动化任务"
+      ],
+      "tutorial": "## PraisonAI 使用教程\n\n### 1. 安装环境\n\n1. 确保你的计算机上安装了Python环境。\n2. 使用pip安装PraisonAI框架：\n    ```bash\n    pip install praisonai\n    ```\n\n### 2. 创建代理\n\n1. 导入PraisonAI库：\n    ```python\n    import praisonai\n    ```\n2. 创建一个新的代理实例：\n    ```python\n    agent = praisonai.Agent()\n    ```\n\n### 3. 配置代理\n\n1. 设置代理的参数，如名称、描述等：\n    ```python\n    agent.set_name('MyAgent')\n    agent.set_description('用于数据处理的代理')\n    ```\n\n### 4. 运行代理\n\n1. 运行代理以执行任务：\n    ```python\n    agent.run()\n    ```\n\n### 5. 查看结果\n\n1. 查看代理执行的结果：\n    ```python\n    print(agent.get_results())\n    ```",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "status": "active",
+      "is_violation": false,
+      "id": "praisonai",
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Roma",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI代理的待办事项清单",
+      "tags": [
+        "AI代理",
+        "待办事项",
+        "自动化"
+      ],
+      "scenarios": [
+        "任务管理",
+        "自动化流程",
+        "团队协作"
+      ],
+      "tutorial": "## Roma 使用教程\n\n### 1. 创建代理\n1. 在Roma中创建一个新的代理。\n2. 为代理命名并设置相关参数。\n3. 点击保存。\n\n### 2. 添加任务\n1. 在代理详情页，点击添加任务。\n2. 输入任务描述和设置优先级。\n3. 点击保存。\n\n### 3. 查看进度\n1. 在代理列表中，查看每个代理的待办事项进度。\n2. 可以通过状态和优先级筛选任务。\n3. 点击任务详情，查看任务详情和执行记录。",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "roma",
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Weaver",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "主动式AI邮件和消息代理",
+      "tags": [
+        "AI代理",
+        "邮件管理",
+        "消息处理"
+      ],
+      "scenarios": [
+        "邮件自动化",
+        "消息响应",
+        "客户服务"
+      ],
+      "tutorial": "## 使用Weaver进行邮件自动化\n\n1. 注册并登录Weaver平台。\n2. 创建一个新的自动化任务，选择邮件作为触发器。\n3. 设置邮件接收条件，如特定收件人、主题等。\n4. 配置自动化动作，如自动回复、转发或标记邮件。\n5. 测试自动化流程，确保一切按预期工作。\n6. 启用自动化任务。",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "status": "dead",
+      "is_violation": false,
+      "id": "weaver",
+      "added": "2026-12-12"
+    },
+    {
+      "name": "SnapDraw 2.0",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "截图粘贴路径至Agent，快速定位截图",
+      "tags": [
+        "截图",
+        "路径",
+        "粘贴",
+        "Agent"
+      ],
+      "scenarios": [
+        "网页元素定位",
+        "截图管理",
+        "自动化测试"
+      ],
+      "tutorial": "## SnapDraw 2.0 使用教程\n\n1. 截图并获取截图路径\n   - 在需要截图的页面进行截图操作。\n   - 复制截图的文件路径。\n\n2. 打开SnapDraw 2.0\n   - 在SnapDraw 2.0中粘贴截图路径。\n\n3. 使用截图路径\n   - SnapDraw 2.0会将截图显示在界面上，方便进行后续操作。\n\n4. 集成到Agent\n   - 将SnapDraw 2.0的截图路径输出到你的Agent中，实现自动化操作。",
+      "url": "https://www.producthunt.com/products/snapdraw",
+      "status": "dead",
+      "is_violation": false,
+      "id": "snapdraw-2-0",
+      "added": "2026-12-12"
+    },
+    {
+      "name": "Behavly",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "SaaS 行为分析与生命周期电子邮件工具",
+      "tags": [
+        "SaaS",
+        "行为分析",
+        "电子邮件营销",
+        "生命周期管理"
+      ],
+      "scenarios": [
+        "SaaS 产品运营",
+        "用户行为分析",
+        "客户关系管理"
+      ],
+      "tutorial": "## Behavly 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Behavly 官网，点击 '注册' 或使用已有账号登录。\n\n### 2. 创建项目\n\n1. 登录后，点击 '创建项目'，填写项目名称和描述。\n\n### 3. 配置行为分析\n\n1. 在项目设置中，选择要分析的行为类型，如登录、购买等。\n\n### 4. 设置生命周期电子邮件\n\n1. 根据分析结果，设置触发特定行为的电子邮件模板。\n\n### 5. 激活并监控\n\n1. 激活项目，并监控用户行为和电子邮件发送情况。",
+      "url": "https://www.producthunt.com/products/behavly-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "behavly",
+      "added": "2026-12-12"
     }
   ],
   "changelog": [
@@ -27469,6 +27604,19 @@
         "Paranormal Activity Monitor",
         "Encore",
         "Gemini Minis"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-12",
+      "added": [
+        "khazix-skills",
+        "PraisonAI",
+        "Roma",
+        "Weaver",
+        "SnapDraw 2.0",
+        "Behavly"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
