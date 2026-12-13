@@ -25617,6 +25617,97 @@
       "is_violation": false,
       "id": "behavly",
       "added": "2026-12-12"
+    },
+    {
+      "name": "ARTEX",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 自动化渗透测试系统，无需代码，支持自托管。",
+      "tags": [
+        "渗透测试",
+        "AI",
+        "自动化",
+        "开源"
+      ],
+      "scenarios": [
+        "安全测试",
+        "漏洞扫描",
+        "自动化测试"
+      ],
+      "tutorial": "## ARTEX 使用教程\n\n### 1. 安装环境\n1. 确保您的系统满足 ARTEX 运行要求。\n2. 下载并安装 ARTEX。\n3. 配置必要的依赖库。\n\n### 2. 初始化项目\n1. 运行 `artex init` 初始化新项目。\n2. 选择项目类型和配置参数。\n\n### 3. 执行渗透测试\n1. 使用 `artex scan` 命令开始渗透测试。\n2. 查看测试结果和分析报告。\n\n### 4. 查看报告\n1. 测试完成后，查看生成的报告文件。\n2. 分析报告中的漏洞和建议。",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "status": "active",
+      "is_violation": false,
+      "id": "artex",
+      "added": "2026-12-13"
+    },
+    {
+      "name": "glimmer-privacy-agent-writeup",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，支持隐私保护。",
+      "tags": [
+        "自动化",
+        "隐私保护",
+        "网页操作",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化表单填写",
+        "隐私数据保护"
+      ],
+      "tutorial": "## Glimmer-Privacy-Agent 使用教程\n\n### 1. 安装与启动\n\n1. 下载并安装 Glimmer-Privacy-Agent。\n2. 打开应用程序，启动浏览器。\n3. 输入目标网页地址，点击“前往”按钮。\n\n### 2. 自动化操作\n\n1. 在网页上选择需要自动化的元素。\n2. 使用工具栏中的功能按钮设置自动化操作，如点击、填写表单等。\n3. 保存自动化脚本。\n\n### 3. 运行与监控\n\n1. 点击“运行”按钮执行自动化脚本。\n2. 监控自动化过程，确保操作正确无误。\n3. 如有需要，可以暂停或停止自动化任务。\n\n### 4. 隐私设置\n\n1. 在设置中调整隐私保护相关设置，如禁用Cookies、隐藏IP等。\n2. 确保自动化操作符合隐私保护要求。",
+      "url": "https://huggingface.co/spaces/omnaidu23/glimmer-privacy-agent-writeup",
+      "status": "active",
+      "is_violation": false,
+      "id": "glimmer-privacy-agent-writeup",
+      "added": "2026-12-13"
+    },
+    {
+      "name": "SidePulse",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "MacBook SD卡槽中AI代理状态监控",
+      "tags": [
+        "AI代理",
+        "状态监控",
+        "MacBook",
+        "SD卡"
+      ],
+      "scenarios": [
+        "AI代理管理",
+        "状态监控",
+        "MacBook辅助工具"
+      ],
+      "tutorial": "## SidePulse 使用教程\n\n1. 下载并安装 SidePulse。\n2. 将 SidePulse 插入 MacBook 的 SD 卡槽中。\n3. 打开 SidePulse 应用程序，开始监控 AI 代理的状态。\n4. 查看状态信息，包括运行状态、资源使用情况等。\n5. 根据需要调整设置，如监控频率、报警阈值等。",
+      "url": "https://www.producthunt.com/products/sidepulse",
+      "status": "dead",
+      "is_violation": false,
+      "id": "sidepulse",
+      "added": "2026-12-13"
+    },
+    {
+      "name": "SoloRiff",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "智能销售代理，主动寻找线索，运行演示，赢得交易",
+      "tags": [
+        "AI销售",
+        "自动化演示",
+        "线索管理"
+      ],
+      "scenarios": [
+        "销售自动化",
+        "客户关系管理",
+        "销售流程优化"
+      ],
+      "tutorial": "## 使用 SoloRiff 进行销售自动化\n\n1. 注册并登录 SoloRiff\n2. 创建一个新的销售流程，设置目标市场和产品\n3. 配置自动化任务，如自动发送邮件、安排演示等\n4. 上传销售演示视频或文档\n5. 设置触发条件，如新线索生成或特定时间\n6. 监控流程效果，调整策略以提高转化率\n7. 定期审查和优化销售策略",
+      "url": "https://www.producthunt.com/products/soloriff",
+      "status": "dead",
+      "is_violation": false,
+      "id": "soloriff",
+      "added": "2026-12-13"
     }
   ],
   "changelog": [
@@ -27617,6 +27708,17 @@
         "Weaver",
         "SnapDraw 2.0",
         "Behavly"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-13",
+      "added": [
+        "ARTEX",
+        "glimmer-privacy-agent-writeup",
+        "SidePulse",
+        "SoloRiff"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

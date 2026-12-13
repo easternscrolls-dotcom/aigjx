@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:01:02.970Z",
+  "generatedAt": "2026-12-13T07:13:29.533Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5781,6 +5781,26 @@
       "url": "https://aiagent.72tool.com/tools/behavly.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/artex.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/glimmer-privacy-agent-writeup.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/sidepulse.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/soloriff.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5811,7 +5831,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1149,
+    "totalAgents": 1153,
     "byCategory": [
       {
         "id": "local",
@@ -5821,12 +5841,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 972
+        "count": 975
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 93
+        "count": 94
       },
       {
         "id": "crossborder",
@@ -5839,6 +5859,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 810
+    "deadLinks": 812
   }
 }
