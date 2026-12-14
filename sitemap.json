@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:13:29.533Z",
+  "generatedAt": "2026-12-14T07:18:22.947Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5801,6 +5801,41 @@
       "url": "https://aiagent.72tool.com/tools/soloriff.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/talent-market-scout-agent-using-langgraph.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/brewping.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/treehouse.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/artifactkit.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/aucert.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/satellite.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agent-by-tarrasmart.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5831,17 +5866,17 @@
     }
   ],
   "stats": {
-    "totalAgents": 1153,
+    "totalAgents": 1160,
     "byCategory": [
       {
         "id": "local",
         "name": "本地开源 Agent 框架",
-        "count": 41
+        "count": 42
       },
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 975
+        "count": 981
       },
       {
         "id": "workflow",
@@ -5859,6 +5894,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 812
+    "deadLinks": 818
   }
 }

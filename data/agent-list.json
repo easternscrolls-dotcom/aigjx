@@ -25708,6 +25708,161 @@
       "is_violation": false,
       "id": "soloriff",
       "added": "2026-12-13"
+    },
+    {
+      "name": "Talent_Market_Scout_Agent_using_Langgraph",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于Langgraph的招聘市场人才搜索浏览器Agent",
+      "tags": [
+        "招聘",
+        "人才搜索",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "招聘网站数据采集",
+        "人才库构建",
+        "简历筛选"
+      ],
+      "tutorial": "## Talent_Market_Scout_Agent_using_Langgraph 使用教程\n\n### 1. 安装扩展\n\n1. 访问 [Talent_Market_Scout_Agent_using_Langgraph](https://example.com/talent-agent) 扩展页面。\n2. 点击 '添加到浏览器' 安装扩展。\n\n### 2. 配置参数\n\n1. 安装后，在浏览器中打开招聘网站。\n2. 点击扩展图标，进入配置页面。\n3. 设置搜索关键词、筛选条件等参数。\n\n### 3. 开始搜索\n\n1. 点击 '搜索' 按钮，Agent 将自动在招聘网站上搜索相关人才。\n2. 查看搜索结果，并可选择下载简历。\n\n### 4. 数据管理\n\n1. 在扩展中查看和管理搜索结果。\n2. 可导出数据到本地文件。",
+      "url": "https://huggingface.co/spaces/Inzeera/Talent_Market_Scout_Agent_using_Langgraph",
+      "status": "active",
+      "is_violation": false,
+      "id": "talent-market-scout-agent-using-langgraph",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "BrewPing",
+      "category": "browser",
+      "type": "local-offline",
+      "summary": "手机远程控制局域网内编码代理",
+      "tags": [
+        "远程控制",
+        "局域网",
+        "代理",
+        "自动化"
+      ],
+      "scenarios": [
+        "局域网内自动化任务",
+        "远程设备管理",
+        "手机控制代理"
+      ],
+      "tutorial": "## 使用 BrewPing 进行局域网内代理控制\n\n1. 配置局域网环境\n   - 确保您的手机和代理设备连接到同一局域网。\n   - 在代理设备上安装 BrewPing 应用。\n\n2. 启动 BrewPing 应用\n   - 打开 BrewPing 应用，选择您的代理设备。\n   - 输入代理设备的访问密码（如有）。\n\n3. 控制代理\n   - 通过应用界面发送命令到代理设备。\n   - 观察代理设备执行任务。\n\n4. 监控状态\n   - 查看代理设备的实时状态和日志。\n   - 根据需要调整配置。",
+      "url": "https://www.producthunt.com/products/brewping",
+      "status": "dead",
+      "is_violation": false,
+      "id": "brewping",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Treehouse",
+      "category": "local",
+      "type": "open-source",
+      "summary": "团队共享文件夹，支持AI代理协作",
+      "tags": [
+        "团队协作",
+        "AI代理",
+        "共享文件夹"
+      ],
+      "scenarios": [
+        "团队协作",
+        "AI代理管理",
+        "数据共享"
+      ],
+      "tutorial": "## 使用Treehouse教程\n\n### 1. 创建共享文件夹\n- 登录Treehouse账户\n- 点击创建新文件夹\n- 输入文件夹名称和描述\n- 选择权限设置\n\n### 2. 邀请团队成员\n- 在文件夹设置中找到邀请选项\n- 输入团队成员的邮箱地址\n- 发送邀请\n\n### 3. 配置AI代理\n- 在文件夹设置中找到AI代理配置\n- 选择要配置的AI代理\n- 设置代理权限和操作\n\n### 4. 开始协作\n- 团队成员登录后可以访问共享文件夹\n- AI代理根据配置执行任务",
+      "url": "https://www.producthunt.com/products/treehouse-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "treehouse",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "ArtifactKit",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI代理生成物统一管理平台",
+      "tags": [
+        "AI代理",
+        "生成物管理",
+        "统一平台"
+      ],
+      "scenarios": [
+        "AI代理数据管理",
+        "多平台生成物整合",
+        "项目协作"
+      ],
+      "tutorial": "## 使用ArtifactKit进行AI代理生成物管理\n1. 注册并登录ArtifactKit平台。\n2. 创建一个新的项目，选择AI代理类型。\n3. 将AI代理生成的生成物上传至项目仓库。\n4. 使用平台提供的搜索和标签功能来管理和查找生成物。\n5. 与团队成员共享项目，协作管理生成物。",
+      "url": "https://www.producthunt.com/products/artifactkit",
+      "status": "dead",
+      "is_violation": false,
+      "id": "artifactkit",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Aucert",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动验证移动端应用的AI代理",
+      "tags": [
+        "AI代理",
+        "移动应用",
+        "自动化测试"
+      ],
+      "scenarios": [
+        "移动应用测试",
+        "软件质量保证",
+        "自动化流程"
+      ],
+      "tutorial": "## Aucert使用教程\n\n### 1. 安装Aucert\n\n从Aucert官网下载并安装最新版本的Aucert代理。\n\n### 2. 配置测试环境\n\n在Aucert中配置你的测试环境，包括目标设备和测试参数。\n\n### 3. 编写测试脚本\n\n使用Aucert提供的API或图形界面编写测试脚本，定义测试流程和验证逻辑。\n\n### 4. 运行测试\n\n执行测试脚本，Aucert将自动执行测试并报告结果。\n\n### 5. 分析报告\n\n查看测试报告，分析测试结果，并根据需要调整测试脚本。",
+      "url": "https://www.producthunt.com/products/aucert",
+      "status": "dead",
+      "is_violation": false,
+      "id": "aucert",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Satellite",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "智能代理开发环境",
+      "tags": [
+        "代理开发",
+        "代码环境",
+        "自动化"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## Satellite 使用教程\n\n### 1. 安装 Satellite\n\n1. 访问 Satellite 官网下载最新版本。\n2. 根据操作系统选择合适的安装包进行安装。\n3. 安装完成后，启动 Satellite。\n\n### 2. 创建新代理\n\n1. 在 Satellite 界面点击 '创建代理'。\n2. 输入代理名称，选择代理类型（如网页代理）。\n3. 点击 '创建'。\n\n### 3. 编写代理代码\n\n1. 在代理编辑器中编写代码，实现所需功能。\n2. 可以使用 JavaScript 或 Python 语言。\n3. 保存代码。\n\n### 4. 运行代理\n\n1. 在代理列表中找到刚刚创建的代理。\n2. 点击 '运行' 按钮。\n3. 观察代理运行状态，确保一切正常。",
+      "url": "https://www.producthunt.com/products/satellite-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "satellite",
+      "added": "2026-12-14"
+    },
+    {
+      "name": "Agent+ by Tarrasmart",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "集成聊天与销售工具，统一收件箱",
+      "tags": [
+        "聊天",
+        "销售",
+        "统一收件箱"
+      ],
+      "scenarios": [
+        "在线客服",
+        "销售管理",
+        "客户沟通"
+      ],
+      "tutorial": "## Agent+ by Tarrasmart 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [Agent+官网](https://www.producthunt.com/products/agent-by-tarrasmart) 进行注册。\n2. 使用邮箱或社交媒体账号登录。\n\n### 2. 配置收件箱\n\n1. 进入设置，选择收件箱配置。\n2. 添加你的邮箱账户，统一所有聊天到一个收件箱。\n\n### 3. 使用聊天工具\n\n1. 在收件箱中查看所有聊天记录。\n2. 使用聊天工具与客户进行沟通。\n\n### 4. 销售工具\n\n1. 在聊天界面使用销售工具，如发送报价、订单管理等。\n2. 跟踪销售进度，提高转化率。",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agent-by-tarrasmart",
+      "added": "2026-12-14"
     }
   ],
   "changelog": [
@@ -27719,6 +27874,20 @@
         "glimmer-privacy-agent-writeup",
         "SidePulse",
         "SoloRiff"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-14",
+      "added": [
+        "Talent_Market_Scout_Agent_using_Langgraph",
+        "BrewPing",
+        "Treehouse",
+        "ArtifactKit",
+        "Aucert",
+        "Satellite",
+        "Agent+ by Tarrasmart"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
