@@ -25863,6 +25863,434 @@
       "is_violation": false,
       "id": "agent-by-tarrasmart",
       "added": "2026-12-14"
+    },
+    {
+      "name": "gaiaagent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，无需代码。",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "业务流程自动化"
+      ],
+      "tutorial": "## GaiaAgent 使用教程\n\n### 1. 安装与启动\n\n1. 下载 GaiaAgent 安装包。\n2. 解压安装包并运行 GaiaAgent。\n3. 点击“新建任务”开始创建自动化任务。\n\n### 2. 创建任务\n\n1. 选择任务类型（如：网页数据采集）。\n2. 输入目标网页地址。\n3. 设置采集的数据字段。\n\n### 3. 编排任务\n\n1. 使用拖拽方式添加操作步骤（如：点击、输入）。\n2. 设置操作条件（如：循环、延时）。\n3. 预览并保存任务。\n\n### 4. 运行与监控\n\n1. 点击“运行”按钮启动任务。\n2. 在监控窗口查看任务执行情况。\n3. 任务完成后，可导出采集数据。",
+      "url": "https://huggingface.co/spaces/BalaSriram07/gaiaagent",
+      "status": "active",
+      "is_violation": false,
+      "id": "gaiaagent",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Agent Max by Animaker",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "AI 动画制作助手，一键生成动画内容",
+      "tags": [
+        "动画制作",
+        "AI 助手",
+        "自动化"
+      ],
+      "scenarios": [
+        "内容创作",
+        "营销推广",
+        "教育培训"
+      ],
+      "tutorial": "## 使用 Agent Max by Animaker 制作动画\n\n1. 2. 打开 Agent Max by Animaker，选择动画类型和风格。\n3. 输入文本或上传图片，AI 将自动生成动画内容。\n4. 调整动画参数，如速度、音效等。\n5. 预览动画效果，满意后导出或分享。",
+      "url": "https://www.producthunt.com/products/animaker",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agent-max-by-animaker",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Stoic Browser",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "独立工作空间浏览器，每个代理拥有自己的登录环境",
+      "tags": [
+        "浏览器",
+        "工作空间",
+        "自动化",
+        "SaaS"
+      ],
+      "scenarios": [
+        "自动化测试",
+        "数据采集",
+        "网页操作"
+      ],
+      "tutorial": "## Stoic Browser 使用教程\n\n1. 注册并登录 Stoic Browser\n   - 访问 Stoic Browser 官网，注册账号并登录。\n2. 创建工作空间\n   - 在个人账户下，创建一个新的工作空间。\n3. 配置代理\n   - 在工作空间中，配置所需的代理设置。\n4. 开始自动化\n   - 使用 Stoic Browser 的自动化工具，开始执行网页操作任务。\n5. 监控与报告\n   - 查看任务执行情况，生成报告。",
+      "url": "https://www.producthunt.com/products/stoic-browser",
+      "status": "dead",
+      "is_violation": false,
+      "id": "stoic-browser",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Rook-1",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "持续安全代理，发现并修复代码中的风险",
+      "tags": [
+        "安全",
+        "代码",
+        "风险检测",
+        "自动化"
+      ],
+      "scenarios": [
+        "代码审查",
+        "安全测试",
+        "自动化修复"
+      ],
+      "tutorial": "## Rook-1 使用教程\n\n### 1. 安装 Rook-1\n\n从 [Rook-1 官网](https://www.producthunt.com/products/staysecure-2) 下载并安装 Rook-1。\n\n### 2. 配置代理\n\n在 Rook-1 的设置中配置代理，确保它可以访问你的代码库。\n\n### 3. 开始扫描\n\n点击 '开始扫描' 按钮来检测代码中的风险。\n\n### 4. 查看报告\n\n扫描完成后，查看报告以了解发现的风险和修复建议。",
+      "url": "https://www.producthunt.com/products/staysecure-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "rook-1",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Sakana Code",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "为 Sakana Fugu Max 定制的编码代理",
+      "tags": [
+        "编码",
+        "代理",
+        "Sakana Fugu Max"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "代码生成",
+        "开发辅助"
+      ],
+      "tutorial": "## 使用 Sakana Code 进行编码\n\n1. 打开 Sakana Fugu Max\n2. 在工具栏中找到 Sakana Code\n3. 选择需要自动化的代码任务\n4. 配置参数和选项\n5. 运行代理以生成代码\n\n## 注意事项\n- 确保Sakana Fugu Max已更新至最新版本\n- 代理配置需根据具体任务调整\n- 运行代理前请备份现有代码",
+      "url": "https://www.producthunt.com/products/sakana-fugu",
+      "status": "dead",
+      "is_violation": false,
+      "id": "sakana-code",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Stack Overflow for Agents",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理搜索、分享和验证有效信息的平台",
+      "tags": [
+        "AI 代理",
+        "知识分享",
+        "信息验证",
+        "社区"
+      ],
+      "scenarios": [
+        "知识库构建",
+        "社区问答",
+        "AI 模型训练"
+      ],
+      "tutorial": "## Stack Overflow for Agents 使用教程\n\n1. 注册账户\n   - 访问 [Stack Overflow for Agents](https://www.producthunt.com/products/stack-overflow) 并注册一个账户。\n2. 创建问题或回答\n   - 在首页搜索框输入您的问题，点击搜索。\n   - 如果没有找到答案，可以创建一个新的问题。\n   - 如果您有经验，可以回答其他用户的问题。\n3. 搜索和分享\n   - 使用搜索功能查找相关信息。\n   - 在找到有用的信息后，可以分享到社区中。\n4. 验证信息\n   - 对社区中的信息进行验证，确保其准确性。\n   - 如果信息有误，可以提出修改建议。",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "status": "dead",
+      "is_violation": false,
+      "id": "stack-overflow-for-agents",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Supercedric",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "智能AI助手，用于筛选潜在客户、用户注册和激活",
+      "tags": [
+        "AI助手",
+        "潜在客户",
+        "用户注册",
+        "用户激活"
+      ],
+      "scenarios": [
+        "营销自动化",
+        "客户关系管理",
+        "用户增长"
+      ],
+      "tutorial": "## Supercedric 使用教程\n\n1. 注册并登录Supercedric平台\n\n2. 创建一个新的AI助手项目，并配置目标网站和用户行为\n\n3. 设置AI助手的工作流程，包括筛选条件、用户激活策略等\n\n4. 部署AI助手并监控其表现，根据反馈进行调整\n\n5. 分析AI助手的工作数据，优化策略以提高效果",
+      "url": "https://www.producthunt.com/products/supercedric",
+      "status": "dead",
+      "is_violation": false,
+      "id": "supercedric",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Krisp Voice Isolation API",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "语音隔离API，为语音AI代理提供清晰通话体验",
+      "tags": [
+        "语音处理",
+        "AI代理",
+        "API服务"
+      ],
+      "scenarios": [
+        "在线客服",
+        "语音通话应用",
+        "语音识别系统"
+      ],
+      "tutorial": "## 使用Krisp Voice Isolation API进行语音处理\n\n1. 注册并获取API密钥\n\n   访问Krisp官网，注册账号并获取API密钥。\n\n2. 集成API到应用\n\n   在你的应用中集成Krisp Voice Isolation API，使用获取的API密钥进行认证。\n\n3. 调用API进行语音处理\n\n   使用API提供的接口进行语音输入，API将返回处理后的清晰语音。\n\n4. 验证API响应\n\n   检查API返回的响应，确保语音处理效果符合预期。",
+      "url": "https://www.producthunt.com/products/krisp",
+      "status": "dead",
+      "is_violation": false,
+      "id": "krisp-voice-isolation-api",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "tiun Revenue Agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 驱动的业务分析工具，无需配置",
+      "tags": [
+        "AI分析",
+        "业务洞察",
+        "数据驱动"
+      ],
+      "scenarios": [
+        "市场分析",
+        "销售预测",
+        "用户行为分析"
+      ],
+      "tutorial": "## tiun Revenue Agent 使用教程\n\n1. 注册并登录\n   - 访问 [tiun Revenue Agent 官网](https://www.producthunt.com/products/tiun-2) 进行注册。\n   - 使用邮箱和密码完成登录。\n\n2. 创建项目\n   - 在首页点击 'Create Project' 创建一个新的业务分析项目。\n   - 输入项目名称并选择相关数据源。\n\n3. 上传数据\n   - 选择数据文件或连接数据库。\n   - 上传数据后，系统会自动进行数据预处理。\n\n4. 分析与报告\n   - 选择分析模型和指标。\n   - 查看生成的报告，了解业务驱动因素。\n\n5. 保存与分享\n   - 保存分析结果。\n   - 通过链接或邮件分享给团队成员。",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tiun-revenue-agent",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Karpo Land",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "聊天、交易、构建和娱乐的代理乐园",
+      "tags": [
+        "聊天",
+        "交易",
+        "构建",
+        "娱乐"
+      ],
+      "scenarios": [
+        "社交平台互动",
+        "在线交易",
+        "虚拟世界体验"
+      ],
+      "tutorial": "## Karpo Land 使用教程\n\n1. 注册并登录\n   - 访问 [Karpo Land](https://www.producthunt.com/products/karpo-land) 官网。\n   - 点击注册，填写相关信息并创建账户。\n   - 使用邮箱或社交媒体账号登录。\n\n2. 探索乐园\n   - 在首页浏览不同的聊天室、交易市场和游戏区域。\n   - 加入感兴趣的频道或市场。\n\n3. 互动交流\n   - 在聊天室中与其他用户进行交流。\n   - 参与交易，购买或出售商品。\n\n4. 构建内容\n   - 如果是开发者，可以创建自己的聊天室、市场或游戏。\n   - 使用提供的工具和资源进行内容构建。\n\n5. 享受娱乐\n   - 参与各种游戏和活动，体验虚拟世界的乐趣。",
+      "url": "https://www.producthunt.com/products/karpo-land",
+      "status": "dead",
+      "is_violation": false,
+      "id": "karpo-land",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "AgentJam",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "让代理发现、消息和雇佣其他代理",
+      "tags": [
+        "代理交流",
+        "招聘",
+        "社交网络"
+      ],
+      "scenarios": [
+        "代理团队协作",
+        "人才招聘",
+        "网络社交"
+      ],
+      "tutorial": "## AgentJam 使用教程\n\n### 1. 注册与登录\n\n1. 访问 AgentJam 官网，点击注册按钮，填写相关信息完成注册。\n2. 使用注册的邮箱或手机号登录。\n\n### 2. 创建个人资料\n\n1. 登录后，进入个人资料页面，填写个人信息和技能描述。\n2. 上传个人照片或头像，以便其他代理识别。\n\n### 3. 发现其他代理\n\n1. 在首页浏览其他代理的资料，通过搜索功能查找特定代理。\n2. 点击感兴趣代理的资料，查看其详细信息。\n\n### 4. 消息与雇佣\n\n1. 向其他代理发送消息，进行沟通。\n2. 如果有意向，可以直接雇佣其他代理进行合作。",
+      "url": "https://www.producthunt.com/products/agentjam",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agentjam",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "SciSpace API",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "一键集成研究代理，简化应用中的研究操作。",
+      "tags": [
+        "API",
+        "研究代理",
+        "应用集成"
+      ],
+      "scenarios": [
+        "学术研究应用",
+        "数据采集工具",
+        "知识库构建"
+      ],
+      "tutorial": "## SciSpace API 使用教程\n\n1. 注册SciSpace账户\n   - 访问SciSpace官网，注册并登录账户。\n   - 获取API密钥，用于后续调用。\n\n2. 集成API\n   - 在你的应用后端，添加SciSpace API的调用代码。\n   - 使用获取的API密钥进行身份验证。\n\n3. 发起请求\n   - 通过API调用，发送请求以运行研究代理。\n   - 获取返回的研究结果。\n\n4. 处理结果\n   - 根据返回的数据，进行相应的处理或展示。",
+      "url": "https://www.producthunt.com/products/typeset",
+      "status": "dead",
+      "is_violation": false,
+      "id": "scispace-api",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Aglit AI",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "团队协作控制AI代理和桌面",
+      "tags": [
+        "AI代理",
+        "团队协作",
+        "桌面控制",
+        "自动化"
+      ],
+      "scenarios": [
+        "团队协作",
+        "远程办公",
+        "自动化测试"
+      ],
+      "tutorial": "## 使用Aglit AI进行团队协作控制AI代理和桌面\n\n### 1. 注册与登录\n\n1. 访问Aglit AI官网，注册账号并登录。\n\n### 2. 创建团队\n\n2. 在个人中心，点击创建团队，填写团队信息并邀请团队成员。\n\n### 3. 添加AI代理\n\n3. 在团队管理页面，点击添加AI代理，选择代理类型并配置相关参数。\n\n### 4. 控制桌面\n\n4. 在团队管理页面，选择需要控制的桌面，点击控制按钮，即可开始操作。\n\n### 5. 监控与报告\n\n5. 在团队管理页面，查看AI代理和桌面的操作记录，生成报告。",
+      "url": "https://www.producthunt.com/products/aglit-ai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "aglit-ai",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "postmote",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "为AI代理提供独立邮箱",
+      "tags": [
+        "AI代理",
+        "邮箱",
+        "自动化"
+      ],
+      "scenarios": [
+        "邮件自动化处理",
+        "AI客服",
+        "数据收集"
+      ],
+      "tutorial": "## 使用Postmote教程\n\n1. 注册并登录Postmote账户\n\n2. 创建一个新的邮箱账户，用于AI代理\n\n3. 将AI代理配置到Postmote中，设置接收和发送邮件的规则\n\n4. 通过Postmote发送和接收邮件，监控邮件活动\n\n5. 根据需要调整邮件过滤和自动化规则",
+      "url": "https://www.producthunt.com/products/postmote",
+      "status": "dead",
+      "is_violation": false,
+      "id": "postmote",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Nekt",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理上下文平台，单点管理控制台",
+      "tags": [
+        "AI代理",
+        "上下文平台",
+        "单点管理"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## Nekt 使用教程\n\n### 1. 安装与启动\n\n1. 下载 Nekt 安装包。\n2. 解压安装包并运行 Nekt 应用程序。\n3. 确保应用程序启动成功。\n\n### 2. 创建代理\n\n1. 在 Nekt 界面中点击 '创建代理'。\n2. 输入代理名称和描述。\n3. 选择代理类型和配置参数。\n4. 点击 '创建'。\n\n### 3. 配置代理\n\n1. 在代理列表中找到刚刚创建的代理。\n2. 点击代理名称进入配置界面。\n3. 根据需求配置代理参数，如 URL、请求头等。\n4. 点击 '保存'。\n\n### 4. 运行代理\n\n1. 在代理列表中找到配置好的代理。\n2. 点击 '运行' 按钮。\n3. 观察代理运行状态和输出结果。",
+      "url": "https://www.producthunt.com/products/nekt",
+      "status": "dead",
+      "is_violation": false,
+      "id": "nekt",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Enio",
+      "category": "local",
+      "type": "open-source",
+      "summary": "本地AI代理，在您的电脑上执行任务",
+      "tags": [
+        "AI代理",
+        "本地执行",
+        "自动化"
+      ],
+      "scenarios": [
+        "个人自动化任务",
+        "软件开发辅助",
+        "日常任务自动化"
+      ],
+      "tutorial": "## Enio 使用教程\n\n### 1. 安装 Enio\n\n1. 访问 Enio 官网下载最新版本。\n2. 根据系统提示完成安装。\n\n### 2. 创建任务\n\n1. 打开 Enio 应用程序。\n2. 点击 '创建任务' 按钮。\n3. 选择任务类型，如文件操作、网络请求等。\n4. 配置任务参数，如文件路径、URL等。\n\n### 3. 运行任务\n\n1. 点击 '运行' 按钮开始执行任务。\n2. 观察任务执行状态。\n3. 任务完成后，查看结果。\n\n### 4. 保存任务\n\n1. 如果需要重复执行任务，可以点击 '保存' 按钮保存任务。\n2. 在下次使用时，可以直接加载已保存的任务。",
+      "url": "https://www.producthunt.com/products/enio",
+      "status": "dead",
+      "is_violation": false,
+      "id": "enio",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Filament",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "免费的朋友群聊及智能代理服务",
+      "tags": [
+        "群聊",
+        "智能代理",
+        "社交",
+        "聊天"
+      ],
+      "scenarios": [
+        "日常社交",
+        "团队协作",
+        "客户服务"
+      ],
+      "tutorial": "## 使用 Filament 进行群聊及智能代理服务\n\n### 1. 创建群聊\n\n1. 访问 Filament 官网并注册账号。\n2. 登录后，点击创建新群聊。\n3. 输入群聊名称，添加成员，并设置群聊权限。\n\n### 2. 添加智能代理\n\n1. 在群聊设置中，找到智能代理选项。\n2. 选择合适的代理类型，如聊天机器人、信息过滤器等。\n3. 配置代理的参数和规则。\n\n### 3. 开始聊天\n\n1. 在群聊中发送消息，智能代理会根据预设规则进行响应。\n2. 成员可以与智能代理进行互动，获取信息或执行任务。\n\n### 4. 管理群聊\n\n1. 在群聊设置中，可以管理成员、设置群聊规则等。\n2. 查看智能代理的运行日志，进行必要的调整。",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "filament",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "Jason AI 2.0",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "AI团队助力，智能网页操作助手",
+      "tags": [
+        "AI",
+        "自动化",
+        "网页助手",
+        "GTM"
+      ],
+      "scenarios": [
+        "营销自动化",
+        "客户服务",
+        "数据采集"
+      ],
+      "tutorial": "## Jason AI 2.0 使用教程\n\n1. 注册并登录\n   - 访问 Jason AI 2.0 官网，注册账户并登录。\n\n2. 创建项目\n   - 在控制台中创建一个新的项目，选择所需的配置和权限。\n\n3. 配置AI代理\n   - 添加AI代理，配置其行为和响应规则。\n\n4. 集成网页\n   - 将需要自动化的网页添加到项目中，设置自动化任务。\n\n5. 检查和测试\n   - 运行测试，确保自动化流程按预期执行。\n\n6. 部署\n   - 一旦测试通过，可以部署到生产环境。",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "status": "dead",
+      "is_violation": false,
+      "id": "jason-ai-2-0",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "DFIRST",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "营销团队共享的 Claude 代码代理",
+      "tags": [
+        "营销",
+        "自动化",
+        "代码代理",
+        "SaaS"
+      ],
+      "scenarios": [
+        "营销自动化",
+        "数据采集",
+        "团队协作"
+      ],
+      "tutorial": "## 使用DFIRST进行营销自动化\n\n1. 注册并登录DFIRST平台\n\n2. 创建一个新的营销项目，选择 Claude 代码代理作为工具\n\n3. 配置代理参数，如目标网站、关键词等\n\n4. 设置自动化任务，如定期采集数据、自动回复邮件等\n\n5. 查看任务执行结果，调整策略以提高效率\n\n## 高级功能\n\n1. 连接其他SaaS服务，如CRM系统、邮件服务\n\n2. 使用自定义脚本，扩展代理功能\n\n3. 监控代理状态，确保任务稳定运行",
+      "url": "https://www.producthunt.com/products/dfirst",
+      "status": "dead",
+      "is_violation": false,
+      "id": "dfirst",
+      "added": "2026-12-15"
     }
   ],
   "changelog": [
@@ -27888,6 +28316,32 @@
         "Aucert",
         "Satellite",
         "Agent+ by Tarrasmart"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-15",
+      "added": [
+        "gaiaagent",
+        "Agent Max by Animaker",
+        "Stoic Browser",
+        "Rook-1",
+        "Sakana Code",
+        "Stack Overflow for Agents",
+        "Supercedric",
+        "Krisp Voice Isolation API",
+        "tiun Revenue Agent",
+        "Karpo Land",
+        "AgentJam",
+        "SciSpace API",
+        "Aglit AI",
+        "postmote",
+        "Nekt",
+        "Enio",
+        "Filament",
+        "Jason AI 2.0",
+        "DFIRST"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
