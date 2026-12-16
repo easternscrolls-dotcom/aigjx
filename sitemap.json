@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:38:29.439Z",
+  "generatedAt": "2026-12-16T08:17:56.211Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5931,6 +5931,41 @@
       "url": "https://aiagent.72tool.com/tools/dfirst.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/cuadriverbench-agentenv.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/zots.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/crustdata.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/gleap-2.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/viewtower-ai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/aidesigner-desktop.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/kea-by-heard-labs.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5961,7 +5996,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1179,
+    "totalAgents": 1186,
     "byCategory": [
       {
         "id": "local",
@@ -5971,12 +6006,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 999
+        "count": 1005
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 94
+        "count": 95
       },
       {
         "id": "crossborder",
@@ -5989,6 +6024,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 836
+    "deadLinks": 842
   }
 }
