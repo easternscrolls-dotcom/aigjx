@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:17:56.211Z",
+  "generatedAt": "2026-12-16T23:39:16.390Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5966,6 +5966,21 @@
       "url": "https://aiagent.72tool.com/tools/kea-by-heard-labs.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/claude-code-best-practice.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/passenger.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/free-ai-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -5996,7 +6011,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1186,
+    "totalAgents": 1189,
     "byCategory": [
       {
         "id": "local",
@@ -6006,7 +6021,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1005
+        "count": 1008
       },
       {
         "id": "workflow",
