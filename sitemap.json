@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:39:16.390Z",
+  "generatedAt": "2026-12-17T21:38:38.789Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -5981,6 +5981,31 @@
       "url": "https://aiagent.72tool.com/tools/free-ai-agent.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/gemini-skills.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/ateve.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hermes-mobile.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/aina-ring.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/evalrouter-by-kimpton.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6011,7 +6036,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1189,
+    "totalAgents": 1194,
     "byCategory": [
       {
         "id": "local",
@@ -6021,12 +6046,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1008
+        "count": 1012
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 95
+        "count": 96
       },
       {
         "id": "crossborder",
@@ -6039,6 +6064,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 842
+    "deadLinks": 850
   }
 }

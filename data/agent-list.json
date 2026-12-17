@@ -1397,7 +1397,7 @@
       ],
       "tutorial": "## First_agent_template 使用教程\n\n1. 下载与安装\n   - 访问Hugging Face官网下载First_agent_template。\n   - 按照安装指南完成安装。\n\n2. 创建新项目\n   - 打开First_agent_template，创建一个新的项目。\n   - 选择合适的模板或从零开始。\n\n3. 编写自动化脚本\n   - 使用提供的API编写自动化脚本。\n   - 设置自动化任务，如数据采集或网页操作。\n\n4. 运行与测试\n   - 运行脚本并监控执行过程。\n   - 测试并调整脚本以满足需求。",
       "url": "https://huggingface.co/spaces/WedAteeq/First_agent_template",
-      "status": "active",
+      "status": "dead",
       "is_violation": false,
       "id": "first-agent-template",
       "added": "2026-08-17"
@@ -2084,7 +2084,7 @@
       ],
       "tutorial": "## 使用 Chat UI Agent 进行网页交互\n\n1. **安装 Agent**\n   - 下载并安装 Chat UI Agent。\n\n2. **配置网页元素**\n   - 在网页上定位目标元素，如按钮、输入框等。\n\n3. **编写交互脚本**\n   - 使用自然语言描述交互步骤，如点击按钮、输入文本等。\n\n4. **运行脚本**\n   - 运行脚本，观察 Agent 的交互过程。\n\n5. **结果验证**\n   - 验证交互结果是否符合预期。",
       "url": "https://huggingface.co/spaces/Mike0021/chat-ui-agent-demo",
-      "status": "active",
+      "status": "dead",
       "is_violation": false,
       "id": "chat-ui-agent-demo",
       "added": "2026-08-20"
@@ -2710,7 +2710,7 @@
       ],
       "tutorial": "## 使用教程\n\n### 1. 安装\n\n1. 下载voice-rag-agent。\n2. 解压文件到本地目录。\n3. 运行安装脚本。\n\n### 2. 配置\n\n1. 打开配置文件，设置API密钥。\n2. 配置目标网页的URL。\n3. 设置语音识别的触发条件。\n\n### 3. 运行\n\n1. 启动voice-rag-agent。\n2. 使用语音命令控制浏览器。\n3. 观察自动化操作结果。",
       "url": "https://huggingface.co/spaces/nikhiljih/voice-rag-agent",
-      "status": "active",
+      "status": "dead",
       "is_violation": false,
       "id": "voice-rag-agent",
       "added": "2026-08-22"
@@ -2978,7 +2978,7 @@
       ],
       "tutorial": "## 使用MedGemma-PCOS-Copilot教程\n1. 下载并安装MedGemma-PCOS-Copilot插件到您的浏览器。\n2. 打开浏览器并访问医学相关网站或文档。\n3. 使用鼠标选中需要自动完成的文本区域。\n4. 点击插件图标，选择自动完成功能。\n5. 插件将自动分析文本并提供可能的完成选项。\n6. 选择合适的选项并应用。",
       "url": "https://huggingface.co/spaces/embedologist/medgemma-pcos-copilot",
-      "status": "active",
+      "status": "dead",
       "is_violation": false,
       "id": "medgemma-pcos-copilot",
       "added": "2026-08-23"
@@ -26514,6 +26514,119 @@
       "is_violation": false,
       "id": "free-ai-agent",
       "added": "2026-12-17"
+    },
+    {
+      "name": "gemini-skills",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Gemini API技能库，简化SDK和模型交互",
+      "tags": [
+        "Gemini",
+        "API",
+        "SDK",
+        "技能库"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## Gemini Skills 使用教程\n\n### 1. 安装Gemini Skills\n\n首先，您需要在您的项目中安装Gemini Skills。可以通过以下命令进行安装：\n\n```bash\npip install gemini-skills\n```\n\n### 2. 初始化Gemini模型\n\n在您的代码中，您需要初始化Gemini模型，以便进行交互。以下是一个示例：\n\n```python\nfrom gemini_skills import GeminiModel\n\nmodel = GeminiModel()\n```\n\n### 3. 使用API进行交互\n\n使用初始化的模型，您可以调用API进行交互。以下是一个简单的API调用示例：\n\n```python\nresponse = model.call_api('path/to/api', params={'key': 'value'})\nprint(response)\n```\n\n### 4. 集成SDK\n\nGemini Skills还允许您集成SDK，以便更方便地使用模型。以下是如何集成SDK的示例：\n\n```python\nfrom gemini_skills import GeminiSDK\n\nsdk = GeminiSDK(model)\nresult = sdk.run('command', params={'key': 'value'})\nprint(result)\n```\n\n通过以上步骤，您就可以开始使用Gemini Skills进行API交互和SDK集成了。",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "status": "active",
+      "is_violation": false,
+      "id": "gemini-skills",
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Ateve",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理搜索引擎，成本远低于 Exa",
+      "tags": [
+        "AI搜索",
+        "代理",
+        "成本效益"
+      ],
+      "scenarios": [
+        "网页搜索",
+        "数据采集",
+        "自动化任务"
+      ],
+      "tutorial": "## Ateve 使用教程\n\n### 1. 安装与启动\n\n1. 访问 Ateve 官网下载最新版本。\n2. 安装完成后，运行 Ateve 应用。\n3. 确保网络连接正常。\n\n### 2. 搜索设置\n\n1. 在搜索框中输入关键词。\n2. 选择合适的搜索选项，如时间范围、网站类型等。\n3. 点击搜索按钮，查看搜索结果。\n\n### 3. 结果处理\n\n1. 浏览搜索结果，找到所需信息。\n2. 可将结果保存或导出。\n3. 如有需要，可进行二次搜索以获取更精确的信息。\n\n### 4. 高级功能\n\n1. 使用高级搜索选项，如搜索特定域名、文件类型等。\n2. 利用过滤器对搜索结果进行筛选。\n3. 查看搜索历史和收藏夹，方便后续查找。",
+      "url": "https://www.producthunt.com/products/ateve",
+      "status": "dead",
+      "is_violation": false,
+      "id": "ateve",
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Hermes Mobile",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "官方Hermes Agent移动端应用，支持iOS和Android。",
+      "tags": [
+        "移动端",
+        "自动化",
+        "iOS",
+        "Android"
+      ],
+      "scenarios": [
+        "移动设备自动化操作",
+        "数据采集",
+        "网页交互"
+      ],
+      "tutorial": "## Hermes Mobile使用教程\n\n1. 下载并安装Hermes Mobile应用\n\n2. 打开应用，创建一个新的任务或脚本\n\n3. 选择需要自动化的操作，如点击、滑动等\n\n4. 设置任务执行的条件和频率\n\n5. 保存并运行任务，监控执行情况",
+      "url": "https://www.producthunt.com/products/hermes-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hermes-mobile",
+      "added": "2026-12-18"
+    },
+    {
+      "name": "Aina Ring",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "智能戒指，控制应用、代理和Mac。",
+      "tags": [
+        "AI",
+        "戒指",
+        "控制",
+        "Mac"
+      ],
+      "scenarios": [
+        "智能家居控制",
+        "便捷操作设备",
+        "多平台交互"
+      ],
+      "tutorial": "## Aina Ring 使用教程\n\n1. 下载并安装 Aina Ring 应用\n\n2. 将戒指与您的Mac设备配对\n\n3. 在应用中设置您想要控制的app和代理\n\n4. 通过戒指上的按钮或手势来控制所选应用或代理的功能\n\n5. 调整戒指的设置以满足您的个性化需求",
+      "url": "https://www.producthunt.com/products/dune-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "aina-ring",
+      "added": "2026-12-18"
+    },
+    {
+      "name": "EvalRouter by Kimpton",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "AI评估自动化平台，运行、比较和自动化AI评估。",
+      "tags": [
+        "AI评估",
+        "自动化",
+        "平台"
+      ],
+      "scenarios": [
+        "AI模型评估",
+        "数据科学实验",
+        "模型比较"
+      ],
+      "tutorial": "## 使用EvalRouter by Kimpton进行AI评估\n\n1. 注册并登录\n\n   访问EvalRouter官网，注册账号并登录。\n\n2. 创建新项目\n\n   在控制台创建一个新的项目，为你的AI评估设置基础参数。\n\n3. 上传模型和数据\n\n   将你的AI模型和数据集上传到平台，平台将自动处理。\n\n4. 配置评估参数\n\n   根据需求配置评估参数，如评估指标、评估次数等。\n\n5. 运行评估\n\n   点击运行按钮，平台将自动进行AI评估，并生成评估报告。\n\n6. 分析报告\n\n   查看生成的评估报告，分析模型性能。",
+      "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "evalrouter-by-kimpton",
+      "added": "2026-12-18"
     }
   ],
   "changelog": [
@@ -28591,6 +28704,18 @@
         "free-ai-agent"
       ],
       "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-18",
+      "added": [
+        "gemini-skills",
+        "Ateve",
+        "Hermes Mobile",
+        "Aina Ring",
+        "EvalRouter by Kimpton"
+      ],
+      "invalidated": 4,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
     }
   ]
