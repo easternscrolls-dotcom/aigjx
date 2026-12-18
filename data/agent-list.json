@@ -26627,6 +26627,294 @@
       "is_violation": false,
       "id": "evalrouter-by-kimpton",
       "added": "2026-12-18"
+    },
+    {
+      "name": "cinetic",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "代码驱动的电影级启动影片和动态设计",
+      "tags": [
+        "视频制作",
+        "动态设计",
+        "代码生成"
+      ],
+      "scenarios": [
+        "网页动画",
+        "产品演示",
+        "品牌宣传"
+      ],
+      "tutorial": "## 使用Cinetic制作动态设计\n1. 下载并安装Cinetic。\n2. 打开Cinetic，创建一个新的项目。\n3. 在项目编辑器中，使用代码编写你的动态设计脚本。\n4. 调整参数和效果，预览你的设计。\n5. 保存并导出你的动态设计文件。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "status": "active",
+      "is_violation": false,
+      "id": "cinetic",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "hamdi-agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于 Hugging Face 的浏览器网页自动化工具",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "Hugging Face"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "RPA"
+      ],
+      "tutorial": "## 使用 Hamdi-Agent 进行网页自动化\n\n### 1. 安装与配置\n1. 下载并安装 Hamdi-Agent。\n2. 配置浏览器扩展，允许自动化操作。\n3. 确保已安装必要的 Hugging Face 库。\n\n### 2. 编写自动化脚本\n1. 使用 JavaScript 或 Python 编写自动化脚本。\n2. 脚本中调用 Hamdi-Agent API 进行网页操作。\n3. 测试脚本，确保功能正常。\n\n### 3. 运行与监控\n1. 运行自动化脚本。\n2. 监控脚本运行状态，确保无异常。\n3. 收集自动化操作结果。\n\n### 4. 优化与维护\n1. 根据需求优化脚本。\n2. 定期更新 Hamdi-Agent 和依赖库。\n3. 维护自动化流程，确保长期稳定运行。",
+      "url": "https://huggingface.co/spaces/Hjeker/hamdi-agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "hamdi-agent",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "B8Grid",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "并行AI编码代理的源代码管理",
+      "tags": [
+        "源代码管理",
+        "AI编码",
+        "并行处理"
+      ],
+      "scenarios": [
+        "团队协作",
+        "代码审查",
+        "版本控制"
+      ],
+      "tutorial": "## B8Grid使用教程\n\n### 1. 安装B8Grid\n\n- 访问B8Grid官网下载最新版本。\n- 根据操作系统选择合适的安装包进行安装。\n\n### 2. 创建项目\n\n- 打开B8Grid，点击创建新项目。\n- 输入项目名称和描述，选择合适的版本控制系统。\n\n### 3. 添加代理\n\n- 在项目中添加AI编码代理。\n- 配置代理的参数，如语言、环境等。\n\n### 4. 开始编码\n\n- 选择要编码的文件。\n- 使用B8Grid提供的编辑器进行编码。\n\n### 5. 提交代码\n\n- 完成编码后，提交代码到版本控制系统。\n- 进行代码审查和版本控制。",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "status": "dead",
+      "is_violation": false,
+      "id": "b8grid",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Termexo Server",
+      "category": "browser",
+      "type": "local-offline",
+      "summary": "服务器端手机终端，适用于无法访问npm的环境",
+      "tags": [
+        "终端",
+        "服务器",
+        "本地化"
+      ],
+      "scenarios": [
+        "服务器管理",
+        "远程访问",
+        "本地开发"
+      ],
+      "tutorial": "## Termexo Server 使用教程\n\n### 1. 安装Termexo Server\n\n1. 下载Termexo Server安装包。\n2. 解压安装包到服务器上。\n3. 运行安装脚本进行安装。\n\n### 2. 配置Termexo Server\n\n1. 打开Termexo Server配置文件。\n2. 根据需要修改配置参数，如端口、用户名等。\n3. 保存并关闭配置文件。\n\n### 3. 启动Termexo Server\n\n1. 在命令行中运行Termexo Server启动命令。\n2. 检查Termexo Server是否正常运行。\n\n### 4. 连接到Termexo Server\n\n1. 在手机上下载并安装Termexo客户端。\n2. 输入Termexo Server的IP地址和端口。\n3. 连接到Termexo Server。",
+      "url": "https://www.producthunt.com/products/termexo",
+      "status": "dead",
+      "is_violation": false,
+      "id": "termexo-server",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Agentcall",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "跨语言会议助手，自动参与会议并支持90+种语言",
+      "tags": [
+        "会议助手",
+        "多语言",
+        "AI代理"
+      ],
+      "scenarios": [
+        "国际会议支持",
+        "多语言客服",
+        "跨文化沟通"
+      ],
+      "tutorial": "## Agentcall 使用教程\n\n### 1. 创建账户\n\n1. 访问 [Agentcall官网](https://www.agentcall.com/) 并注册账户。\n2. 完成注册后，登录您的账户。\n\n### 2. 创建会议代理\n\n1. 在控制面板中，点击“创建代理”按钮。\n2. 输入会议的详细信息，如会议ID、密码等。\n3. 选择需要使用的语言。\n\n### 3. 设置代理行为\n\n1. 在代理设置中，您可以配置代理的参与方式，如自动加入、自动发言等。\n2. 设置代理的响应规则，如自动回答常见问题。\n\n### 4. 开始会议\n\n1. 确保您的会议代理已设置好。\n2. 在会议开始前，启动代理。\n3. 代理将自动参与会议，并根据您的设置进行交互。",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agentcall",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Sprocket",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI硬件产品构建代理",
+      "tags": [
+        "AI",
+        "硬件",
+        "产品构建"
+      ],
+      "scenarios": [
+        "硬件设计",
+        "产品原型",
+        "研发流程"
+      ],
+      "tutorial": "## Sprocket 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Sprocket 官网，点击注册按钮，填写相关信息完成注册。\n2. 使用注册的邮箱和密码登录 Sprocket 平台。\n\n### 2. 创建项目\n\n1. 登录后，点击创建新项目按钮。\n2. 输入项目名称和描述，选择项目类型和目标硬件平台。\n3. 点击创建项目，进入项目编辑界面。\n\n### 3. 添加组件\n\n1. 在项目编辑界面，选择左侧的组件库。\n2. 拖拽所需组件到项目画布上。\n3. 配置组件参数，如输入输出、连接方式等。\n\n### 4. 预览与测试\n\n1. 完成组件配置后，点击预览按钮查看项目效果。\n2. 如有需要，可进行测试调整，确保项目功能正常。\n\n### 5. 生成代码\n\n1. 预览无误后，点击生成代码按钮。\n2. 下载生成的代码，用于实际硬件产品的开发。",
+      "url": "https://www.producthunt.com/products/sprocket-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "sprocket",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Tandem for Mac",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Mac上开源的Skydive替代品：语音助手",
+      "tags": [
+        "语音助手",
+        "Mac",
+        "开源",
+        "自动化"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "日常任务管理",
+        "语音控制"
+      ],
+      "tutorial": "## Tandem for Mac 使用教程\n\n### 1. 安装Tandem\n\n1. 访问Tandem官网下载最新版本。\n2. 双击下载的安装包，按照提示完成安装。\n3. 打开Tandem，进行账户注册或登录。\n\n### 2. 配置语音助手\n\n1. 在Tandem设置中，选择“语音助手”选项卡。\n2. 选择你想要的语音助手，如Siri、Google Assistant等。\n3. 按照提示完成语音助手的配置。\n\n### 3. 使用语音助手\n\n1. 打开Tandem，点击“语音助手”按钮。\n2. 使用语音命令进行操作，如“打开网页”、“发送邮件”等。\n3. 观察Tandem的响应，确保语音助手功能正常。",
+      "url": "https://www.producthunt.com/products/tandem-for-mac",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tandem-for-mac",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "NanoCorp",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "构建、启动和运行在线业务的AI代理",
+      "tags": [
+        "AI代理",
+        "在线业务",
+        "自动化"
+      ],
+      "scenarios": [
+        "电商运营",
+        "网站管理",
+        "客户服务"
+      ],
+      "tutorial": "## 使用NanoCorp构建在线业务\n1. 注册并登录NanoCorp平台。\n2. 选择合适的业务模板或从零开始创建。\n3. 使用可视化编辑器配置业务流程，包括产品展示、订单处理和客户服务。\n4. 集成第三方服务如支付网关和物流系统。\n5. 测试并部署你的在线业务。\n6. 监控业务表现并优化。",
+      "url": "https://www.producthunt.com/products/nanocorp",
+      "status": "dead",
+      "is_violation": false,
+      "id": "nanocorp",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "FeatureTape",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "自动化产品视频制作，一键生成视频内容",
+      "tags": [
+        "视频制作",
+        "自动化",
+        "AI生成"
+      ],
+      "scenarios": [
+        "产品展示",
+        "营销宣传",
+        "内容创作"
+      ],
+      "tutorial": "## FeatureTape 使用教程\n\n1. 注册并登录FeatureTape平台。\n2. 创建一个新的视频项目，输入产品描述和关键词。\n3. 选择视频模板和风格，调整视频长度和播放速度。\n4. 使用AI智能生成视频内容，包括动画、特效和旁白。\n5. 预览视频效果，如有需要可进行编辑和调整。\n6. 下载或分享生成的视频。",
+      "url": "https://www.producthunt.com/products/featuretape",
+      "status": "dead",
+      "is_violation": false,
+      "id": "featuretape",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "tinytoken",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "追踪AI代理使用情况，从Mac菜单栏恢复聊天",
+      "tags": [
+        "AI代理",
+        "聊天追踪",
+        "Mac菜单栏"
+      ],
+      "scenarios": [
+        "AI代理管理",
+        "聊天记录恢复",
+        "Mac用户"
+      ],
+      "tutorial": "## tinytoken 使用教程\n\n### 1. 安装与启动\n\n1. 访问 [tinytoken官网](https://www.producthunt.com/products/tinytoken) 下载并安装tinytoken。\n2. 打开应用，允许必要的权限请求。\n3. 点击菜单栏图标启动应用。\n\n### 2. 跟踪AI代理使用\n\n1. 在应用界面，选择要跟踪的AI代理。\n2. 点击“开始跟踪”按钮。\n3. 应用将自动记录AI代理的使用情况。\n\n### 3. 恢复聊天\n\n1. 在应用界面，选择要恢复的聊天记录。\n2. 点击“恢复聊天”按钮。\n3. 聊天记录将显示在应用界面。\n\n### 4. 设置与配置\n\n1. 点击菜单栏图标，选择“设置”进行个性化配置。\n2. 根据需要调整跟踪选项和恢复设置。",
+      "url": "https://www.producthunt.com/products/tinytoken",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tinytoken",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Radiq",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "重复工作自动化助手",
+      "tags": [
+        "自动化",
+        "工作流",
+        "重复任务"
+      ],
+      "scenarios": [
+        "企业内部流程自动化",
+        "日常任务自动化",
+        "跨平台工作流"
+      ],
+      "tutorial": "## 使用Radiq进行自动化\n\n1. **识别重复任务**\n   - 打开Radiq，选择需要自动化的任务。\n   - Radiq会自动识别任务的重复模式。\n\n2. **创建自动化流程**\n   - 根据识别出的模式，Radiq会自动生成自动化流程。\n   - 你可以自定义流程的细节。\n\n3. **测试和部署**\n   - 在部署前，先在测试环境中运行自动化流程。\n   - 确保一切按预期工作。\n\n4. **监控和优化**\n   - 部署后，Radiq会持续监控自动化流程。\n   - 根据反馈进行优化。",
+      "url": "https://www.producthunt.com/products/radiq",
+      "status": "dead",
+      "is_violation": false,
+      "id": "radiq",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "TinySearch",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "专为Agent构建的Web搜索API",
+      "tags": [
+        "搜索",
+        "API",
+        "自动化",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "网页内容搜索",
+        "数据采集",
+        "自动化任务"
+      ],
+      "tutorial": "## 使用TinySearch进行网页搜索\n1. 在浏览器中安装TinySearch插件。\n2. 打开需要搜索的网页，点击插件图标。\n3. 在搜索框中输入关键词，点击搜索。\n4. 查看搜索结果，选择所需信息。\n## 高级搜索技巧\n1. 使用引号进行精确搜索。\n2. 使用AND、OR等逻辑运算符进行组合搜索。\n3. 使用排除关键词进行搜索过滤。",
+      "url": "https://www.producthunt.com/products/tinysearch",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tinysearch",
+      "added": "2026-12-19"
+    },
+    {
+      "name": "Swytchcode Agent Policies",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI代理API访问与执行控制",
+      "tags": [
+        "AI代理",
+        "API管理",
+        "自动化"
+      ],
+      "scenarios": [
+        "API调用管理",
+        "自动化测试",
+        "AI应用开发"
+      ],
+      "tutorial": "## Swytchcode Agent Policies 使用教程\n\n### 1. 安装与配置\n\n1. 访问 Swytchcode 官网下载并安装 Agent Policies。\n2. 配置您的 API 密钥和代理设置。\n3. 启动 Agent Policies 服务。\n\n### 2. 创建策略\n\n1. 在 Agent Policies 中创建新的策略。\n2. 设置访问权限和执行条件。\n3. 指定允许的 API 调用。\n\n### 3. 测试与监控\n\n1. 使用测试代理验证策略。\n2. 监控代理的 API 访问行为。\n3. 根据需要调整策略设置。\n\n### 4. 集成与扩展\n\n1. 将 Agent Policies 集成到您的应用程序中。\n2. 扩展策略以支持更多 API。\n3. 使用 API 网关进行统一管理。",
+      "url": "https://www.producthunt.com/products/swytchcode",
+      "status": "dead",
+      "is_violation": false,
+      "id": "swytchcode-agent-policies",
+      "added": "2026-12-19"
     }
   ],
   "changelog": [
@@ -28716,6 +29004,26 @@
         "EvalRouter by Kimpton"
       ],
       "invalidated": 4,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-19",
+      "added": [
+        "cinetic",
+        "hamdi-agent",
+        "B8Grid",
+        "Termexo Server",
+        "Agentcall",
+        "Sprocket",
+        "Tandem for Mac",
+        "NanoCorp",
+        "FeatureTape",
+        "tinytoken",
+        "Radiq",
+        "TinySearch",
+        "Swytchcode Agent Policies"
+      ],
+      "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
     }
   ]

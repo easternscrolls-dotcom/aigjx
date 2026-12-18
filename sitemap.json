@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:38:38.789Z",
+  "generatedAt": "2026-12-18T21:28:24.454Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6006,6 +6006,71 @@
       "url": "https://aiagent.72tool.com/tools/evalrouter-by-kimpton.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/cinetic.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hamdi-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/b8grid.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/termexo-server.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agentcall.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/sprocket.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tandem-for-mac.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/nanocorp.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/featuretape.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tinytoken.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/radiq.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tinysearch.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/swytchcode-agent-policies.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6036,7 +6101,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1194,
+    "totalAgents": 1207,
     "byCategory": [
       {
         "id": "local",
@@ -6046,12 +6111,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1012
+        "count": 1023
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 96
+        "count": 98
       },
       {
         "id": "crossborder",
@@ -6064,6 +6129,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 850
+    "deadLinks": 861
   }
 }
