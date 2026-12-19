@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:28:24.454Z",
+  "generatedAt": "2026-12-19T20:44:07.780Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6071,6 +6071,46 @@
       "url": "https://aiagent.72tool.com/tools/swytchcode-agent-policies.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agentic-awesome-skills.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/knolo-core.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hexstrike-ai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/vibe-trading.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/multimodal-gemini-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/ai-agent2.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/botato.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agentrail.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6101,17 +6141,17 @@
     }
   ],
   "stats": {
-    "totalAgents": 1207,
+    "totalAgents": 1215,
     "byCategory": [
       {
         "id": "local",
         "name": "本地开源 Agent 框架",
-        "count": 43
+        "count": 44
       },
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1023
+        "count": 1030
       },
       {
         "id": "workflow",
@@ -6129,6 +6169,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 861
+    "deadLinks": 863
   }
 }

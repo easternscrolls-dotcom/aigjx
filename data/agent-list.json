@@ -26915,6 +26915,185 @@
       "is_violation": false,
       "id": "swytchcode-agent-policies",
       "added": "2026-12-19"
+    },
+    {
+      "name": "agentic-awesome-skills",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "提供丰富的AI技能库，支持多种AI模型。",
+      "tags": [
+        "AI技能",
+        "模型集成",
+        "自动化"
+      ],
+      "scenarios": [
+        "AI模型集成",
+        "自动化任务",
+        "数据增强"
+      ],
+      "tutorial": "## 使用Agentic Awesome Skills\n\n1. 下载并安装Agentic Awesome Skills插件。\n2. 在你的AI模型中启用该插件。\n3. 选择你需要的AI技能，如图像识别、文本生成等。\n4. 在模型中使用这些技能，实现自动化任务。\n5. 预览并调整技能参数，以获得最佳效果。",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "status": "active",
+      "is_violation": false,
+      "id": "agentic-awesome-skills",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "knolo-core",
+      "category": "local",
+      "type": "open-source",
+      "summary": "本地知识共享框架，构建可验证的知识镜像",
+      "tags": [
+        "知识共享",
+        "本地化",
+        "AI代理"
+      ],
+      "scenarios": [
+        "知识库构建",
+        "知识验证",
+        "AI协作"
+      ],
+      "tutorial": "## Knolo-Core 使用教程\n\n### 1. 知识打包\n1. 将知识内容整理成结构化数据。\n2. 使用 Knolo-Core 的打包工具将数据转换为知识镜像。\n3. 生成知识镜像的摘要（Digest）。\n\n### 2. 知识挂载\n1. 在本地环境中启动 Knolo-Core 服务。\n2. 使用摘要将知识镜像挂载到 Knolo-Core 服务上。\n3. 确认知识镜像已成功挂载。\n\n### 3. 知识验证\n1. 通过 Knolo-Core 的验证工具对知识镜像进行验证。\n2. 确认知识镜像的完整性和准确性。\n3. 生成验证报告。\n\n### 4. 知识使用\n1. 在 Knolo-Core 环境中使用知识镜像。\n2. 通过查询和检索获取所需知识。\n3. 确保知识的使用符合预期。",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "status": "active",
+      "is_violation": false,
+      "id": "knolo-core",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "hexstrike-ai",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI驱动的网络安全自动化工具平台",
+      "tags": [
+        "AI",
+        "网络安全",
+        "自动化测试",
+        "漏洞发现"
+      ],
+      "scenarios": [
+        "网络安全测试",
+        "漏洞扫描",
+        "自动化渗透测试"
+      ],
+      "tutorial": "## HexStrike AI 使用教程\n\n1. 下载并安装 HexStrike AI\n   - 访问 HexStrike AI 官网下载最新版本。\n   - 按照安装向导完成安装。\n\n2. 配置 AI 代理\n   - 打开 HexStrike AI，进入设置界面。\n   - 选择 AI 代理，添加 Claude、GPT 或 Copilot 等代理。\n\n3. 创建自动化测试任务\n   - 在 HexStrike AI 中创建新的测试任务。\n   - 选择需要运行的网络安全工具。\n   - 设置测试参数和目标。\n\n4. 运行测试任务\n   - 点击运行按钮，HexStrike AI 将自动执行测试任务。\n   - 查看测试结果和漏洞报告。",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "status": "active",
+      "is_violation": false,
+      "id": "hexstrike-ai",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "Vibe-Trading",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "您的个人交易代理，自动化交易操作",
+      "tags": [
+        "交易自动化",
+        "金融科技",
+        "在线交易"
+      ],
+      "scenarios": [
+        "股票交易",
+        "外汇交易",
+        "加密货币交易"
+      ],
+      "tutorial": "## Vibe-Trading 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Vibe-Trading 官网并注册账户。\n2. 使用邮箱或社交媒体账号登录。\n3. 阅读并同意服务条款。\n\n### 2. 配置交易设置\n\n1. 进入交易设置页面。\n2. 选择您要交易的资产类型（股票、外汇、加密货币）。\n3. 设置交易参数，如交易金额、止损点等。\n\n### 3. 创建交易策略\n\n1. 使用可视化界面创建交易策略。\n2. 拖拽不同的交易组件，如趋势线、支撑/阻力位等。\n3. 保存并测试您的策略。\n\n### 4. 开始交易\n\n1. 确认您的交易设置和策略无误。\n2. 点击开始交易，Vibe-Trading 将自动执行您的交易策略。\n3. 监控交易进度，并根据市场情况调整策略。",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "status": "active",
+      "is_violation": false,
+      "id": "vibe-trading",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "multimodal_gemini_agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "多模态Gemini浏览器网页Agent，自动操作网页，无需代码。",
+      "tags": [
+        "多模态",
+        "网页自动化",
+        "RPA",
+        "Hugging Face"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "在线服务交互"
+      ],
+      "tutorial": "## 使用Multimodal Gemini Agent进行网页自动化\n\n1. **安装Gemini Agent**\n   - 访问Hugging Face官网，下载并安装Gemini Agent。\n\n2. **配置Gemini Agent**\n   - 打开Gemini Agent，配置代理设置，确保网络连接。\n\n3. **编写自动化脚本**\n   - 使用Python编写自动化脚本，调用Gemini Agent API进行网页操作。\n\n4. **运行脚本**\n   - 运行脚本，观察Gemini Agent自动执行网页操作，如点击、填写表单等。\n\n5. **调试与优化**\n   - 根据需要调试脚本，优化自动化流程。",
+      "url": "https://huggingface.co/spaces/Raheel31/multimodal_gemini_agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "multimodal-gemini-agent",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "Ai-agent2",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于Hugging Face的浏览器网页自动化工具",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据抓取",
+        "自动化测试",
+        "在线服务自动化"
+      ],
+      "tutorial": "## 使用Ai-agent2进行网页自动化\n\n### 1. 安装与配置\n1. 下载并安装Ai-agent2。\n2. 配置浏览器扩展，允许自动化操作。\n3. 在扩展设置中配置目标网站和所需操作。\n\n### 2. 编写自动化脚本\n1. 打开扩展控制台，编写JavaScript脚本。\n2. 使用提供的API进行页面操作，如点击、输入等。\n3. 设置条件判断和循环，实现复杂逻辑。\n\n### 3. 运行与调试\n1. 在扩展控制台中运行脚本。\n2. 观察日志输出，检查操作是否按预期执行。\n3. 根据日志反馈调整脚本，直至满足需求。",
+      "url": "https://huggingface.co/spaces/hjvjjuyygugv/Ai-agent2",
+      "status": "active",
+      "is_violation": false,
+      "id": "ai-agent2",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "Botato",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "将AI代理带入会议",
+      "tags": [
+        "AI代理",
+        "会议",
+        "自动化"
+      ],
+      "scenarios": [
+        "在线会议",
+        "团队协作",
+        "演示文稿"
+      ],
+      "tutorial": "## Botato 使用教程\n\n### 1. 安装 Botato\n\n前往 [Botato 官网](https://www.producthunt.com/products/botato-2) 下载并安装 Botato 软件。\n\n### 2. 创建 AI 代理\n\n在 Botato 中创建一个新的 AI 代理，选择你想要使用的 AI 模型，如 Instinct 或 Hermes。\n\n### 3. 配置代理行为\n\n设置代理的行为，例如自动参加会议、记录关键信息或生成演示文稿。\n\n### 4. 开始使用\n\n启动 Botato，让 AI 代理自动执行你设定的任务。",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "botato",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "Agentrail",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理用户分析、评估与网关工具",
+      "tags": [
+        "AI分析",
+        "代理评估",
+        "网关服务"
+      ],
+      "scenarios": [
+        "数据采集",
+        "自动化测试",
+        "用户行为分析"
+      ],
+      "tutorial": "## Agentrail 使用教程\n\n### 1. 安装 Agentrail\n\n- 访问 Agentrail 官网下载最新版本。\n- 根据操作系统选择合适的安装包。\n- 运行安装包完成安装。\n\n### 2. 配置代理\n\n- 打开 Agentrail，进入配置界面。\n- 在代理设置中填写代理地址和端口。\n- 点击保存配置。\n\n### 3. 创建分析任务\n\n- 在任务管理界面，点击创建新任务。\n- 选择分析类型，如网页抓取、API 调用等。\n- 设置任务参数，如目标网址、数据格式等。\n\n### 4. 运行和分析\n\n- 点击运行任务，Agentrail 将开始执行分析。\n- 任务完成后，查看分析结果。\n\n### 5. 导出数据\n\n- 将分析结果导出为 CSV 或 JSON 格式。\n- 可用于进一步的数据处理和分析。",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agentrail",
+      "added": "2026-12-20"
     }
   ],
   "changelog": [
@@ -29022,6 +29201,21 @@
         "Radiq",
         "TinySearch",
         "Swytchcode Agent Policies"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-20",
+      "added": [
+        "agentic-awesome-skills",
+        "knolo-core",
+        "hexstrike-ai",
+        "Vibe-Trading",
+        "multimodal_gemini_agent",
+        "Ai-agent2",
+        "Botato",
+        "Agentrail"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
