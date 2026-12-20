@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:44:07.780Z",
+  "generatedAt": "2026-12-20T20:56:18.329Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6111,6 +6111,41 @@
       "url": "https://aiagent.72tool.com/tools/agentrail.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/jcode.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/abnorouzi-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hue.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/zizkadb.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/perch.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/notchone.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/helmo.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6141,7 +6176,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1215,
+    "totalAgents": 1222,
     "byCategory": [
       {
         "id": "local",
@@ -6151,7 +6186,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1030
+        "count": 1037
       },
       {
         "id": "workflow",
@@ -6169,6 +6204,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 863
+    "deadLinks": 868
   }
 }

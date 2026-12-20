@@ -27094,6 +27094,162 @@
       "is_violation": false,
       "id": "agentrail",
       "added": "2026-12-20"
+    },
+    {
+      "name": "jcode",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "高性能 Rust 编码代理，适用于复杂多代理开发工作流",
+      "tags": [
+        "Rust",
+        "编码代理",
+        "多代理开发"
+      ],
+      "scenarios": [
+        "自动化网页操作",
+        "代码生成",
+        "开发效率提升"
+      ],
+      "tutorial": "## 使用 jcode 进行编码代理操作\n\n1. 安装 jcode\n   - 使用 Rust 包管理器 Cargo 安装 jcode。\n\n2. 创建代理任务\n   - 定义任务脚本，描述需要自动化的操作。\n\n3. 运行代理\n   - 执行任务脚本，观察代理执行结果。\n\n4. 调试与优化\n   - 根据执行结果调整任务脚本，优化代理行为。",
+      "url": "https://github.com/1jehuang/jcode",
+      "status": "active",
+      "is_violation": false,
+      "id": "jcode",
+      "added": "2026-12-21"
+    },
+    {
+      "name": "abnorouzi_agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动操作网页的浏览器网页Agent",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "在线表单填写"
+      ],
+      "tutorial": "## 使用教程\n\n### 1. 安装Agent\n从[Hugging Face](https://huggingface.co/)下载abnorouzi_agent，解压到本地。\n\n### 2. 配置环境\n确保您的浏览器已安装相应的扩展或插件，以支持自动化操作。\n\n### 3. 编写脚本\n使用JavaScript或Python编写脚本，定义自动化任务的具体步骤。\n\n### 4. 运行Agent\n启动Agent，执行您编写的脚本，实现自动化操作。",
+      "url": "https://huggingface.co/spaces/ab-norouzi/abnorouzi_agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "abnorouzi-agent",
+      "added": "2026-12-21"
+    },
+    {
+      "name": "Hue",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "模拟环境测试AI代理",
+      "tags": [
+        "AI代理",
+        "模拟环境",
+        "邮件",
+        "Slack"
+      ],
+      "scenarios": [
+        "AI代理开发",
+        "邮件自动化",
+        "Slack自动化"
+      ],
+      "tutorial": "## 使用Hue进行AI代理测试\n\n1. 访问Hue官网并注册账户。\n2. 创建一个新的代理项目，选择需要测试的平台（如Gmail或Slack）。\n3. 在模拟环境中配置代理的行为和逻辑。\n4. 运行测试，观察代理在模拟环境中的表现。\n5. 根据测试结果调整代理配置，重复步骤3-4直到满意。",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hue",
+      "added": "2026-12-21"
+    },
+    {
+      "name": "ZizkaDB",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "开源合规数据库，支持AI代理",
+      "tags": [
+        "数据库",
+        "AI代理",
+        "开源"
+      ],
+      "scenarios": [
+        "AI数据管理",
+        "合规性检查",
+        "数据存储"
+      ],
+      "tutorial": "## ZizkaDB 使用教程\n\n1. 下载与安装\n   - 访问 ZizkaDB 官网下载最新版本。\n   - 按照安装向导完成安装。\n\n2. 创建数据库\n   - 打开 ZizkaDB，选择创建新数据库。\n   - 输入数据库名称，选择存储位置。\n\n3. 导入数据\n   - 选择数据源，可以是CSV文件、数据库链接等。\n   - 点击导入，等待数据加载完成。\n\n4. 数据查询\n   - 使用 SQL 语句进行数据查询。\n   - 查看查询结果，进行数据分析和处理。",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "zizkadb",
+      "added": "2026-12-21"
+    },
+    {
+      "name": "Perch",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Mac 系统下的 AI 编码助手",
+      "tags": [
+        "AI 编码",
+        "Mac",
+        "自动化"
+      ],
+      "scenarios": [
+        "代码生成",
+        "自动化测试",
+        "开发辅助"
+      ],
+      "tutorial": "## Perch 使用教程\n\n### 1. 安装 Perch\n\n1. 访问 Perch 官网下载最新版本。\n2. 按照提示完成安装。\n\n### 2. 创建新项目\n\n1. 打开 Perch，点击 '新建项目'。\n2. 输入项目名称，选择项目类型。\n3. 点击 '创建'。\n\n### 3. 编写代码\n\n1. 在代码编辑器中输入代码。\n2. Perch 会根据代码自动生成相应的操作。\n3. 保存并运行代码。\n\n### 4. 查看结果\n\n1. 运行代码后，查看结果。\n2. 如有需要，可以修改代码并重新运行。",
+      "url": "https://www.producthunt.com/products/perch-15",
+      "status": "dead",
+      "is_violation": false,
+      "id": "perch",
+      "added": "2026-12-21"
+    },
+    {
+      "name": "NotchOne",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Mac刘海区域专属工具，为开发者提供便捷",
+      "tags": [
+        "Mac",
+        "工具",
+        "开发",
+        "界面"
+      ],
+      "scenarios": [
+        "Mac开发者工具",
+        "日常使用"
+      ],
+      "tutorial": "## NotchOne 使用教程\n\n1. 下载并安装 NotchOne\n\n2. 打开 NotchOne 应用，选择所需功能\n\n3. 根据提示进行操作，如调整刘海区域显示内容\n\n4. 保存设置并退出应用",
+      "url": "https://www.producthunt.com/products/notchone",
+      "status": "dead",
+      "is_violation": false,
+      "id": "notchone",
+      "added": "2026-12-21"
+    },
+    {
+      "name": "Helmo",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "MacBook notch 中的编码代理",
+      "tags": [
+        "自动化",
+        "编码",
+        "MacBook"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "代码生成",
+        "开发辅助"
+      ],
+      "tutorial": "## 使用 Helmo 进行网页自动化\n\n### 1. 安装 Helmo\n\n从 [官方网站](https://www.producthunt.com/products/helmo) 下载并安装 Helmo。\n\n### 2. 创建新项目\n\n打开 Helmo，点击 'New Project' 创建一个新的自动化项目。\n\n### 3. 编写自动化脚本\n\n在项目中，使用 Helmo 提供的 API 编写自动化脚本，实现网页操作。\n\n### 4. 运行脚本\n\n保存脚本后，点击 'Run' 按钮运行自动化任务。\n\n### 5. 查看结果\n\n脚本运行完成后，查看结果并调整脚本以满足需求。",
+      "url": "https://www.producthunt.com/products/helmo",
+      "status": "dead",
+      "is_violation": false,
+      "id": "helmo",
+      "added": "2026-12-21"
     }
   ],
   "changelog": [
@@ -29216,6 +29372,20 @@
         "Ai-agent2",
         "Botato",
         "Agentrail"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-21",
+      "added": [
+        "jcode",
+        "abnorouzi_agent",
+        "Hue",
+        "ZizkaDB",
+        "Perch",
+        "NotchOne",
+        "Helmo"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
