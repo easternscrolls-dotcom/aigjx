@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:56:18.329Z",
+  "generatedAt": "2026-12-21T23:56:29.159Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6146,6 +6146,56 @@
       "url": "https://aiagent.72tool.com/tools/helmo.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/myfirstagent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/jinxai-nc5-ue-pro-agent-studio.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agents-course-research-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/raycast-agents.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/elyx.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/cape.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agentweb.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/whatsup.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/lomra.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/foremerge.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6176,22 +6226,22 @@
     }
   ],
   "stats": {
-    "totalAgents": 1222,
+    "totalAgents": 1232,
     "byCategory": [
       {
         "id": "local",
         "name": "本地开源 Agent 框架",
-        "count": 44
+        "count": 45
       },
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1037
+        "count": 1045
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 98
+        "count": 99
       },
       {
         "id": "crossborder",
@@ -6204,6 +6254,6 @@
         "count": 28
       }
     ],
-    "deadLinks": 868
+    "deadLinks": 875
   }
 }

@@ -27250,6 +27250,231 @@
       "is_violation": false,
       "id": "helmo",
       "added": "2026-12-21"
+    },
+    {
+      "name": "MyFirstAgent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，无需代码。",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "数据采集"
+      ],
+      "scenarios": [
+        "网页数据抓取",
+        "自动化测试",
+        "RPA"
+      ],
+      "tutorial": "## MyFirstAgent 使用教程\n\n### 1. 安装与启动\n\n1. 下载并安装 MyFirstAgent。\n2. 打开应用程序，启动浏览器。\n3. 输入目标网页地址，点击“打开”按钮。\n\n### 2. 添加操作步骤\n\n1. 在左侧步骤栏中，选择需要的操作类型，如点击、输入等。\n2. 将操作拖拽到右侧的网页上，设置操作参数。\n3. 重复添加操作步骤，构建自动化流程。\n\n### 3. 运行与保存\n\n1. 点击“运行”按钮，开始执行自动化任务。\n2. 观察操作执行结果，如有问题可返回步骤2进行调整。\n3. 任务完成后，点击“保存”按钮，保存自动化脚本。\n\n### 4. 调试与优化\n\n1. 如遇到错误，可点击“调试”按钮，查看错误信息。\n2. 根据错误信息，调整操作步骤或参数。\n3. 重复运行和调试，直至任务正常运行。",
+      "url": "https://huggingface.co/spaces/jobjebaraj/MyFirstAgent",
+      "status": "active",
+      "is_violation": false,
+      "id": "myfirstagent",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "jinxai-nc5-ue-pro-agent-studio",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "浏览器网页自动化工具，支持复杂网页操作",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "RPA",
+        "Hugging Face"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "业务流程自动化"
+      ],
+      "tutorial": "## 使用教程\n\n### 1. 安装与启动\n\n1. 访问 [JinxAI 官网](https://www.jinxai.com/) 下载并安装 JinxAI-NC5-UE-Pro-Agent-Studio。\n2. 启动软件，创建一个新的项目。\n\n### 2. 创建任务\n\n1. 在左侧菜单中选择 '任务'，点击 '新建任务'。\n2. 选择要自动化的网页和操作类型。\n3. 设置任务参数，如等待时间、点击元素等。\n\n### 3. 运行与调试\n\n1. 点击 '运行' 按钮开始执行任务。\n2. 观察任务执行过程，如有错误可进行调试。\n3. 任务完成后，可导出结果数据。\n\n### 4. 保存与分享\n\n1. 完成任务后，保存项目。\n2. 可将项目分享给其他用户或团队。",
+      "url": "https://huggingface.co/spaces/AEUPH/jinxai-nc5-ue-pro-agent-studio",
+      "status": "active",
+      "is_violation": false,
+      "id": "jinxai-nc5-ue-pro-agent-studio",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "agents-course-research-agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化研究助手",
+      "tags": [
+        "自动化",
+        "研究",
+        "数据采集",
+        "网页操作"
+      ],
+      "scenarios": [
+        "学术研究",
+        "数据分析",
+        "网页自动化测试"
+      ],
+      "tutorial": "## 使用教程\n\n### 1. 安装与配置\n1. 下载并安装 Agents-Course-Research-Agent。\n2. 配置浏览器插件，确保插件已启用。\n3. 在目标网页上点击插件图标，开始自动化操作。\n\n### 2. 创建任务\n1. 在插件界面中创建新的任务。\n2. 选择需要自动化的网页元素和操作类型。\n3. 设置任务参数，如延迟时间、循环次数等。\n\n### 3. 运行与监控\n1. 点击运行按钮开始执行任务。\n2. 在监控界面查看任务执行状态和结果。\n3. 根据需要调整任务设置或停止任务。\n\n### 4. 数据导出\n1. 任务完成后，导出采集到的数据。\n2. 数据可以导出为CSV、JSON等格式，方便后续分析。",
+      "url": "https://huggingface.co/spaces/yosef23424/agents-course-research-agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "agents-course-research-agent",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Raycast Agents",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Mac应用中运行Claude Code和Codex",
+      "tags": [
+        "Mac",
+        "代码",
+        "AI"
+      ],
+      "scenarios": [
+        "代码开发",
+        "AI应用",
+        "Mac工具"
+      ],
+      "tutorial": "## Raycast Agents 使用教程\n\n### 1. 安装Raycast\n\n1. 访问Raycast官网下载并安装Raycast应用。\n2. 打开应用，按照提示完成设置。\n\n### 2. 安装Claude Code和Codex插件\n\n1. 在Raycast中点击左侧的 '+' 号，搜索并安装Claude Code和Codex插件。\n2. 安装完成后，插件将出现在Raycast的插件列表中。\n\n### 3. 使用插件\n\n1. 打开Raycast应用，点击插件图标。\n2. 选择Claude Code或Codex插件。\n3. 根据插件提示输入代码或问题，即可获得结果。\n\n### 4. 高级功能\n\n1. 可以通过插件设置自定义快捷键，方便快速调用。\n2. 支持多种编程语言和AI模型，满足不同需求。",
+      "url": "https://www.producthunt.com/products/raycast",
+      "status": "dead",
+      "is_violation": false,
+      "id": "raycast-agents",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Elyx",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "手绘或AI辅助设计，浏览器内操作",
+      "tags": [
+        "设计",
+        "AI辅助",
+        "浏览器应用"
+      ],
+      "scenarios": [
+        "网页设计",
+        "创意制作",
+        "UI/UX设计"
+      ],
+      "tutorial": "## Elyx 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [Elyx 官网](https://www.producthunt.com/products/elyx-2) 并注册账号。\n2. 使用邮箱或社交媒体账号登录。\n\n### 2. 创建新项目\n\n1. 登录后，点击 'Create New Project' 创建新项目。\n2. 输入项目名称和描述，选择合适的模板。\n\n### 3. 开始设计\n\n1. 在画布上使用手绘工具或AI辅助工具进行设计。\n2. 使用提供的工具栏进行颜色、形状、图层等调整。\n\n### 4. 导出与分享\n\n1. 完成设计后，点击 'Export' 导出设计文件。\n2. 可以选择多种格式，如PNG、SVG等。\n3. 可以通过链接或社交媒体分享你的设计作品。",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "elyx",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Cape",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "协作式工作流设计平台",
+      "tags": [
+        "协作",
+        "工作流",
+        "设计",
+        "可视化"
+      ],
+      "scenarios": [
+        "团队协作",
+        "业务流程设计",
+        "项目管理"
+      ],
+      "tutorial": "## Cape 使用教程\n\n### 1. 创建新项目\n\n1. 打开 Cape，点击 '创建新项目'。\n2. 输入项目名称，选择项目模板。\n3. 点击 '创建'。\n\n### 2. 设计工作流\n\n1. 在左侧菜单中选择组件，拖拽到画布上。\n2. 双击组件进行配置。\n3. 使用连接线连接组件，定义流程。\n\n### 3. 预览和测试\n\n1. 点击右上角的 '预览' 按钮，查看工作流效果。\n2. 点击 '测试' 按钮，运行工作流进行测试。\n\n### 4. 部署和分享\n\n1. 点击 '部署' 按钮，将工作流部署到生产环境。\n2. 点击 '分享' 按钮，将工作流分享给团队成员。",
+      "url": "https://www.producthunt.com/products/cape-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "cape",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "AgentWeb",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "跨登录网页的动作层",
+      "tags": [
+        "网页自动化",
+        "RPA",
+        "无代码"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "网页内容管理"
+      ],
+      "tutorial": "## AgentWeb 使用教程\n\n### 1. 安装 AgentWeb\n\n首先，您需要在您的项目中添加 AgentWeb 的依赖。如果您使用的是 Android 开发，可以通过以下命令添加：\n\n```gradle\nimplementation 'com.github.yalantis:AgentWeb:2.0.0'\n```\n\n### 2. 初始化 AgentWeb\n\n在您的 Activity 或 Fragment 中，初始化 AgentWeb 对象：\n\n```java\nAgentWeb mAgentWeb = AgentWeb.with(this)\n    .setAgentWebParent(mAgentWebParent, new FrameLayout.LayoutParams(-1, -1))\n    .createAgentWeb()\n    .ready()\n    .go(\"http://www.example.com\");\n```\n\n### 3. 使用 AgentWeb\n\n通过 AgentWeb 对象，您可以控制网页的加载、前进、后退等操作：\n\n```java\nmAgentWeb.getWebLifeCycle().onLoadFinished();\n\nmAgentWeb.getWebLifeCycle().goBack();\n\nmAgentWeb.getWebLifeCycle().goForward();\n```\n\n### 4. 事件监听\n\n您可以通过监听 AgentWeb 的事件来处理网页的交互：\n\n```java\nmAgentWeb.getWebLif",
+      "url": "https://www.producthunt.com/products/agentweb-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "agentweb",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "WhatsUp",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "检测 Mac 热度高的 AI 代理",
+      "tags": [
+        "Mac",
+        "性能检测",
+        "AI 代理",
+        "系统监控"
+      ],
+      "scenarios": [
+        "系统优化",
+        "故障排查",
+        "性能监控"
+      ],
+      "tutorial": "## 使用 WhatsUp 检测 Mac 热度高的 AI 代理\n\n1. 下载并安装 WhatsUp。\n2. 打开应用，它会自动开始监控你的 Mac 系统性能。\n3. 如果发现某个 AI 代理导致系统过热，应用会显示该代理的详细信息。\n4. 点击代理信息旁的 'X' 标记来关闭该代理，以降低系统温度。\n5. 定期检查系统，确保没有不必要的 AI 代理在运行。",
+      "url": "https://www.producthunt.com/products/whatsup",
+      "status": "dead",
+      "is_violation": false,
+      "id": "whatsup",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Lomra",
+      "category": "local",
+      "type": "open-source",
+      "summary": "本地AI画布，支持图像、视频和3D工作流",
+      "tags": [
+        "AI",
+        "图像处理",
+        "视频编辑",
+        "3D建模"
+      ],
+      "scenarios": [
+        "图像编辑",
+        "视频制作",
+        "3D设计"
+      ],
+      "tutorial": "## Lomra使用教程\n\n### 1. 安装Lomra\n\n- 访问Lomra官网下载最新版本。\n- 根据操作系统选择合适的安装包。\n- 运行安装程序并完成安装。\n\n### 2. 创建新项目\n\n- 打开Lomra软件。\n- 点击'新建项目'按钮。\n- 选择项目类型（图像、视频或3D）。\n\n### 3. 编辑内容\n\n- 在编辑器中导入图像、视频或3D模型。\n- 使用编辑工具进行修改和调整。\n- 保存编辑后的内容。\n\n### 4. 导出作品\n\n- 点击'导出'按钮。\n- 选择导出格式和保存路径。\n- 完成导出。",
+      "url": "https://www.producthunt.com/products/lomra",
+      "status": "dead",
+      "is_violation": false,
+      "id": "lomra",
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Foremerge",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "代码冲突预防工具，类似 Git",
+      "tags": [
+        "代码管理",
+        "版本控制",
+        "冲突解决"
+      ],
+      "scenarios": [
+        "团队协作",
+        "代码审查",
+        "持续集成"
+      ],
+      "tutorial": "## 使用Foremerge进行代码冲突预防\n1. 下载并安装Foremerge。\n2. 在代码提交前，使用Foremerge进行预览，检查潜在冲突。\n3. 根据预览结果，调整代码或进行合并操作。\n4. 提交代码，确保没有冲突发生。",
+      "url": "https://www.producthunt.com/products/foremerge",
+      "status": "dead",
+      "is_violation": false,
+      "id": "foremerge",
+      "added": "2026-12-22"
     }
   ],
   "changelog": [
@@ -29386,6 +29611,23 @@
         "Perch",
         "NotchOne",
         "Helmo"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-22",
+      "added": [
+        "MyFirstAgent",
+        "jinxai-nc5-ue-pro-agent-studio",
+        "agents-course-research-agent",
+        "Raycast Agents",
+        "Elyx",
+        "Cape",
+        "AgentWeb",
+        "WhatsUp",
+        "Lomra",
+        "Foremerge"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
