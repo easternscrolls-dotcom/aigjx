@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:56:29.159Z",
+  "generatedAt": "2026-12-22T22:39:49.965Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6196,6 +6196,66 @@
       "url": "https://aiagent.72tool.com/tools/foremerge.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/noca.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/transitions-dev.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/motionuikit.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/string.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tastelab.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/flytrap.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/soterai.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/muse-network-by-meta.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/t3-air.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/ample-computer.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/gainflow.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/abralo.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6226,7 +6286,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1232,
+    "totalAgents": 1244,
     "byCategory": [
       {
         "id": "local",
@@ -6236,12 +6296,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1045
+        "count": 1054
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 99
+        "count": 100
       },
       {
         "id": "crossborder",
@@ -6251,9 +6311,9 @@
       {
         "id": "tools",
         "name": "Agent 配套辅助工具",
-        "count": 28
+        "count": 30
       }
     ],
-    "deadLinks": 875
+    "deadLinks": 885
   }
 }

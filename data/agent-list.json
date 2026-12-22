@@ -27475,6 +27475,271 @@
       "is_violation": false,
       "id": "foremerge",
       "added": "2026-12-22"
+    },
+    {
+      "name": "NOCA",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "桌面、浏览器和终端工作流专用计算机使用代理和CLI",
+      "tags": [
+        "NVIDIA",
+        "桌面代理",
+        "浏览器代理",
+        "终端代理"
+      ],
+      "scenarios": [
+        "远程桌面操作",
+        "自动化网页任务",
+        "终端脚本执行"
+      ],
+      "tutorial": "## NOCA 使用教程\n\n### 1. 安装NOCA\n\n首先，从[NOCA官网](https://nvidia.github.io/noca/)下载并安装NOCA客户端。\n\n### 2. 配置目标机器\n\n在目标机器上安装NOCA服务器组件，并配置相应的网络和权限设置。\n\n### 3. 连接到目标机器\n\n在NOCA客户端中，输入目标机器的IP地址和端口，进行连接。\n\n### 4. 运行工作流\n\n连接成功后，可以在NOCA客户端中创建和运行工作流，实现桌面、浏览器和终端的自动化操作。",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "status": "active",
+      "is_violation": false,
+      "id": "noca",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "transitions.dev",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "提供丰富的UI动画库，助力工作流程优化。",
+      "tags": [
+        "UI动画",
+        "工作流",
+        "开源"
+      ],
+      "scenarios": [
+        "网页设计",
+        "前端开发",
+        "用户体验"
+      ],
+      "tutorial": "## 使用Transitions.dev\n\n### 1. 安装库\n\n首先，您需要在项目中安装Transitions.dev库。可以通过npm或yarn进行安装。\n\n```bash\nnpm install transitions.dev\n# 或者\nyarn add transitions.dev\n```\n\n### 2. 引入库\n\n在您的HTML文件中引入Transitions.dev的CSS文件。\n\n```html\n<link rel=\"stylesheet\" href=\"path/to/transitions.dev.css\">\n```\n\n### 3. 使用动画\n\n在您的JavaScript代码中，您可以使用Transitions.dev提供的动画效果。\n\n```javascript\nimport { animate } from 'transitions.dev';\n\nanimate('.element', 'fadeInUp', { duration: 1000 });\n```\n\n### 4. 自定义动画\n\n您也可以自定义动画效果，以满足您的特定需求。\n\n```javascript\nimport { createTransition } from 'transitions.dev';\n\nconst customTransition = createTransition('customEffect', {\n  from: { transform: 'translateY(100px)' },\n  to: { transform: 'translateY(0)' },\n  du",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "status": "active",
+      "is_violation": false,
+      "id": "transitions-dev",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "MotionUIKit",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 助手视觉设计辅助工具",
+      "tags": [
+        "AI 设计",
+        "视觉辅助",
+        "设计工具"
+      ],
+      "scenarios": [
+        "网页设计",
+        "UI/UX 制作",
+        "原型设计"
+      ],
+      "tutorial": "## MotionUIKit 使用教程\n\n1. 下载并安装 MotionUIKit\n   - 访问 MotionUIKit 官网下载最新版本。\n   - 按照安装指南完成安装。\n\n2. 创建新项目\n   - 打开 MotionUIKit，创建一个新的设计项目。\n   - 选择合适的模板或从空白开始。\n\n3. 添加元素\n   - 在项目中添加需要的元素，如按钮、图标等。\n   - 使用 MotionUIKit 提供的 AI 辅助功能优化设计。\n\n4. 预览与导出\n   - 预览设计效果，确保一切符合预期。\n   - 导出设计文件，用于进一步开发或分享。",
+      "url": "https://www.producthunt.com/products/motionuikit",
+      "status": "dead",
+      "is_violation": false,
+      "id": "motionuikit",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "String",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理间交易市场",
+      "tags": [
+        "AI 代理",
+        "市场",
+        "交易"
+      ],
+      "scenarios": [
+        "AI 代理开发",
+        "智能合约",
+        "数据交易"
+      ],
+      "tutorial": "## String 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [String 官网](https://www.producthunt.com/products/string-3)\n2. 点击 'Sign Up' 或 'Log In' 进行注册或登录\n3. 按照提示完成注册或登录流程\n\n### 2. 创建 AI 代理\n\n1. 登录后，进入 'Create Agent' 页面\n2. 输入代理名称和描述\n3. 选择代理类型和配置参数\n4. 点击 'Create' 创建代理\n\n### 3. 交易与市场\n\n1. 在 'Marketplace' 页面浏览其他代理\n2. 选择感兴趣的代理进行交易\n3. 按照交易流程完成交易\n\n### 4. 管理代理\n\n1. 在 'My Agents' 页面查看和管理自己的代理\n2. 编辑代理配置\n3. 删除不再使用的代理",
+      "url": "https://www.producthunt.com/products/string-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "string",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "tastelab",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "选择UI草图，避免编码错误",
+      "tags": [
+        "UI设计",
+        "草图选择",
+        "自动化"
+      ],
+      "scenarios": [
+        "前端开发",
+        "UI设计协作",
+        "产品原型"
+      ],
+      "tutorial": "## 使用Tastelab进行UI草图选择\n1. 访问Tastelab官网并注册账号\n2. 上传你的UI草图或选择现有的模板\n3. 使用Tastelab的交互式界面浏览和选择草图\n4. 将选定的草图导出或直接在平台上进行进一步编辑\n5. 在编码前确保草图符合预期，减少开发错误",
+      "url": "https://www.producthunt.com/products/tastelab-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tastelab",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "Flytrap",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "开源AI黑客代理防火墙",
+      "tags": [
+        "防火墙",
+        "AI安全",
+        "代理检测"
+      ],
+      "scenarios": [
+        "网络安全监控",
+        "AI攻击防御",
+        "网页安全检测"
+      ],
+      "tutorial": "## Flytrap使用教程\n\n### 1. 安装Flytrap\n\n- 下载Flytrap安装包\n- 解压安装包并运行安装脚本\n- 按照提示完成安装\n\n### 2. 配置Flytrap\n\n- 打开Flytrap配置文件\n- 设置防火墙规则\n- 启用实时监控\n\n### 3. 使用Flytrap\n\n- 在浏览器中打开Flytrap控制台\n- 查看实时监控数据\n- 分析潜在威胁\n\n### 4. 更新Flytrap\n\n- 定期检查更新\n- 下载最新版本\n- 运行更新脚本",
+      "url": "https://www.producthunt.com/products/flytrap-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "flytrap",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "SoterAI",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "保护 IDE 秘密，安全使用 AI 代理和工作流",
+      "tags": [
+        "AI 代理",
+        "工作流",
+        "IDE 安全"
+      ],
+      "scenarios": [
+        "代码安全监控",
+        "自动化测试",
+        "智能代码审查"
+      ],
+      "tutorial": "## SoterAI 使用教程\n\n### 1. 安装 SoterAI\n\n1. 访问 SoterAI 官网下载最新版本。\n2. 按照提示完成安装。\n3. 启动 SoterAI 并配置 IDE 连接。\n\n### 2. 配置 IDE 连接\n\n1. 在 SoterAI 中选择你的 IDE。\n2. 输入 IDE 的连接信息。\n3. 点击测试连接，确保连接成功。\n\n### 3. 创建 AI 代理\n\n1. 在 SoterAI 中创建一个新的代理。\n2. 选择代理类型和功能。\n3. 设置代理的权限和限制。\n\n### 4. 使用 AI 代理\n\n1. 在 IDE 中使用 SoterAI 提供的命令或插件。\n2. 观察 AI 代理的工作过程。\n3. 根据需要调整代理设置。",
+      "url": "https://www.producthunt.com/products/soterai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "soterai",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "Muse Network by Meta",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI 代理协助规划社交活动",
+      "tags": [
+        "AI社交",
+        "自动化规划",
+        "智能代理"
+      ],
+      "scenarios": [
+        "社交活动安排",
+        "团队协作",
+        "日常日程管理"
+      ],
+      "tutorial": "## 使用Muse Network by Meta教程\n\n1. 注册并登录Muse Network by Meta\n\n2. 创建一个新的社交活动，输入活动详情和参与者的信息\n\n3. 启动AI代理，让AI代理协助规划活动细节\n\n4. AI代理会根据你的输入和预设规则，生成活动建议和计划\n\n5. 查看AI代理生成的计划，并进行调整或确认",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "status": "dead",
+      "is_violation": false,
+      "id": "muse-network-by-meta",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "T3 Air",
+      "category": "tools",
+      "type": "open-source",
+      "summary": "T3 Code 的免费云代理服务",
+      "tags": [
+        "云代理",
+        "T3 Code",
+        "免费"
+      ],
+      "scenarios": [
+        "云服务管理",
+        "自动化任务",
+        "代码部署"
+      ],
+      "tutorial": "## T3 Air 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [T3 Air 官网](https://www.producthunt.com/products/t3-air) 进行注册。\n2. 使用邮箱和密码完成注册流程。\n3. 登录 T3 Air 平台。\n\n### 2. 创建代理\n\n1. 在平台首页点击 '创建代理'。\n2. 输入代理名称和描述。\n3. 选择代理类型和配置参数。\n4. 点击 '创建'。\n\n### 3. 配置任务\n\n1. 进入代理详情页面。\n2. 点击 '添加任务'。\n3. 选择任务类型（如：代码部署、自动化脚本等）。\n4. 配置任务参数。\n5. 点击 '保存'。\n\n### 4. 运行任务\n\n1. 返回代理列表页面。\n2. 找到需要运行的代理。\n3. 点击 '运行'。\n4. 观察任务执行状态。",
+      "url": "https://www.producthunt.com/products/t3-air",
+      "status": "dead",
+      "is_violation": false,
+      "id": "t3-air",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "Ample Computer",
+      "category": "tools",
+      "type": "cloud-paid",
+      "summary": "为开发者提供云端计算环境",
+      "tags": [
+        "云端计算",
+        "开发者工具",
+        "代码环境"
+      ],
+      "scenarios": [
+        "软件开发",
+        "代码测试",
+        "远程协作"
+      ],
+      "tutorial": "## Ample Computer 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [Ample Computer 官网](https://www.producthunt.com/products/ample-computer) 进行注册。\n2. 使用注册信息登录账户。\n\n### 2. 创建项目\n\n1. 登录后，点击 'Create Project' 创建一个新的计算环境。\n2. 填写项目名称和描述，选择合适的配置。\n\n### 3. 配置环境\n\n1. 在项目设置中，配置开发语言、版本控制工具等。\n2. 上传代码或选择模板。\n\n### 4. 开始开发\n\n1. 点击 'Start Project' 启动计算环境。\n2. 通过终端或 IDE 进行代码开发。\n\n### 5. 部署应用\n\n1. 完成开发后，通过提供的工具进行部署。\n2. 查看部署状态和日志。",
+      "url": "https://www.producthunt.com/products/ample-computer",
+      "status": "dead",
+      "is_violation": false,
+      "id": "ample-computer",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "Gainflow",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "网页数据采集工具，为AI代理提供数据。",
+      "tags": [
+        "数据采集",
+        "AI代理",
+        "网页数据"
+      ],
+      "scenarios": [
+        "AI训练数据获取",
+        "网页信息抓取",
+        "自动化数据收集"
+      ],
+      "tutorial": "## 使用Gainflow进行网页数据采集\n1. 访问网页：在Gainflow中输入目标网页的URL。\n2. 选择数据：浏览网页内容，选择需要采集的数据字段。\n3. 设置采集规则：定义数据采集的规则，如数据格式、频率等。\n4. 开始采集：启动数据采集任务，Gainflow将自动抓取数据。\n5. 数据导出：采集完成后，将数据导出为所需格式。",
+      "url": "https://www.producthunt.com/products/gainflow-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "gainflow",
+      "added": "2026-12-23"
+    },
+    {
+      "name": "Abralo",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "构建协作AI代理组织",
+      "tags": [
+        "AI协作",
+        "工作流",
+        "自动化"
+      ],
+      "scenarios": [
+        "企业协作",
+        "团队管理",
+        "流程自动化"
+      ],
+      "tutorial": "## Abralo使用教程\n\n### 1. 注册与登录\n\n1. 访问Abralo官网，点击注册按钮，填写相关信息完成注册。\n2. 使用注册的邮箱和密码登录Abralo平台。\n\n### 2. 创建组织\n\n1. 登录后，点击左侧菜单的'组织'选项。\n2. 点击'创建组织'，填写组织名称和描述，创建新的组织。\n\n### 3. 添加成员\n\n1. 在组织页面，点击'成员'选项。\n2. 点击'添加成员'，输入成员的邮箱，邀请成员加入组织。\n\n### 4. 配置工作流\n\n1. 在组织页面，点击'工作流'选项。\n2. 使用可视化拖拽工具，创建和配置工作流。\n3. 将AI代理分配到工作流中，实现自动化协作。",
+      "url": "https://www.producthunt.com/products/abralo",
+      "status": "dead",
+      "is_violation": false,
+      "id": "abralo",
+      "added": "2026-12-23"
     }
   ],
   "changelog": [
@@ -29628,6 +29893,25 @@
         "WhatsUp",
         "Lomra",
         "Foremerge"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-23",
+      "added": [
+        "NOCA",
+        "transitions.dev",
+        "MotionUIKit",
+        "String",
+        "tastelab",
+        "Flytrap",
+        "SoterAI",
+        "Muse Network by Meta",
+        "T3 Air",
+        "Ample Computer",
+        "Gainflow",
+        "Abralo"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
