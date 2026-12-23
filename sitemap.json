@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:39:49.965Z",
+  "generatedAt": "2026-12-23T22:26:10.212Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6256,6 +6256,46 @@
       "url": "https://aiagent.72tool.com/tools/abralo.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/lelu.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/edie.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/bob.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/devin-for-iphone-and-ipad.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/osaurus-for-iphone-and-ipad.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/axiom-mcp.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/browser-use-permission-layer-for-agents.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/musicxml-singer.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6286,7 +6326,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1244,
+    "totalAgents": 1252,
     "byCategory": [
       {
         "id": "local",
@@ -6296,7 +6336,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1054
+        "count": 1062
       },
       {
         "id": "workflow",
@@ -6314,6 +6354,6 @@
         "count": 30
       }
     ],
-    "deadLinks": 885
+    "deadLinks": 893
   }
 }

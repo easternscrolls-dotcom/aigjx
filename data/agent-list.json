@@ -27740,6 +27740,184 @@
       "is_violation": false,
       "id": "abralo",
       "added": "2026-12-23"
+    },
+    {
+      "name": "Lelu",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Claude代码、Codex和AI代理的防护栏",
+      "tags": [
+        "AI代理",
+        "代码安全",
+        "自动化"
+      ],
+      "scenarios": [
+        "代码审查",
+        "自动化测试",
+        "AI安全监控"
+      ],
+      "tutorial": "## Lelu 使用教程\n\n### 1. 安装 Lelu\n\n首先，访问 [Lelu 官网](https://www.producthunt.com/products/lelu-ai) 下载并安装 Lelu。\n\n### 2. 配置 Claude 和 Codex\n\n在 Lelu 中配置 Claude 和 Codex，确保它们可以与 Lelu 正确通信。\n\n### 3. 设置监控规则\n\n根据需要设置监控规则，例如检测代码中的潜在风险或异常行为。\n\n### 4. 运行监控\n\n启动监控任务，Lelu 将自动监控 Claude 和 Codex 的行为，并在检测到问题时发出警报。\n\n### 5. 分析报告\n\n定期查看监控报告，了解 Claude 和 Codex 的运行状况，及时调整监控规则。",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "status": "dead",
+      "is_violation": false,
+      "id": "lelu",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "edie",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "描述编辑视频，无需代码",
+      "tags": [
+        "视频编辑",
+        "AI编辑",
+        "描述式编辑"
+      ],
+      "scenarios": [
+        "视频制作",
+        "内容创作",
+        "视频剪辑"
+      ],
+      "tutorial": "## 使用Edie编辑视频\n1. 上传视频：选择您想要编辑的视频文件并上传。\n2. 描述编辑：使用自然语言描述您想要进行的编辑操作，例如“添加特效”、“调整亮度”等。\n3. 查看结果：Edie会根据您的描述自动编辑视频，您可以实时查看编辑效果。\n4. 下载视频：编辑完成后，下载编辑好的视频文件。",
+      "url": "https://www.producthunt.com/products/edie",
+      "status": "dead",
+      "is_violation": false,
+      "id": "edie",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "Bob",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "开源3D引擎，AI代理可驱动",
+      "tags": [
+        "3D引擎",
+        "AI驱动",
+        "开源"
+      ],
+      "scenarios": [
+        "网页游戏开发",
+        "虚拟现实应用",
+        "3D模型展示"
+      ],
+      "tutorial": "## Bob使用教程\n\n1. 下载与安装\n   - 访问Bob官网下载最新版本。\n   - 按照安装向导完成安装。\n\n2. 创建新项目\n   - 打开Bob，选择创建新项目。\n   - 输入项目名称，选择项目类型。\n\n3. 添加3D模型\n   - 在项目中，点击添加模型。\n   - 选择要添加的3D模型文件。\n\n4. 配置场景\n   - 在场景编辑器中，调整模型位置、大小和旋转。\n   - 添加灯光、相机等元素。\n\n5. 运行项目\n   - 点击运行按钮，查看3D模型效果。\n   - 可在浏览器中查看或导出为其他格式。",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "status": "dead",
+      "is_violation": false,
+      "id": "bob",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "Devin for iPhone and iPad",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "手机端启动、操控和合并代码代理工作",
+      "tags": [
+        "手机应用",
+        "代码代理",
+        "远程操作"
+      ],
+      "scenarios": [
+        "远程代码管理",
+        "移动办公",
+        "团队协作"
+      ],
+      "tutorial": "## 使用Devin for iPhone and iPad教程\n\n1. 下载并安装Devin应用\n\n2. 创建或加入一个项目\n\n3. 通过手机远程启动和操控代码代理\n\n4. 合并代码代理工作，实时查看进度",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "status": "dead",
+      "is_violation": false,
+      "id": "devin-for-iphone-and-ipad",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "Osaurus for iPhone and iPad",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "本地调用代理，实现双向通话",
+      "tags": [
+        "通话",
+        "代理",
+        "iPhone",
+        "iPad"
+      ],
+      "scenarios": [
+        "远程协作",
+        "客户服务",
+        "团队沟通"
+      ],
+      "tutorial": "## Osaurus for iPhone and iPad 使用教程\n\n### 1. 安装应用\n\n1. 在 App Store 搜索并下载 Osaurus 应用。\n2. 安装完成后，打开应用。\n\n### 2. 注册账户\n\n1. 点击 '注册'，使用邮箱或手机号创建账户。\n2. 阅读并同意服务条款，完成注册。\n\n### 3. 添加代理\n\n1. 进入 '我的代理' 页面。\n2. 点击 '+ 添加代理'。\n3. 输入代理的联系方式，如电话号码。\n4. 点击 '添加'。\n\n### 4. 进行通话\n\n1. 进入 '通话' 页面。\n2. 选择要拨打的代理。\n3. 点击 '拨打电话'。\n4. 等待代理接听，即可进行通话。\n\n### 5. 结束通话\n\n1. 通话结束后，点击 '结束'。\n\n注意：通话过程中，确保网络连接稳定。",
+      "url": "https://www.producthunt.com/products/osaurus",
+      "status": "dead",
+      "is_violation": false,
+      "id": "osaurus-for-iphone-and-ipad",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "Axiom MCP",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "机器数据可观察性，网页自动化工具",
+      "tags": [
+        "数据观察",
+        "机器数据",
+        "网页自动化"
+      ],
+      "scenarios": [
+        "数据监控",
+        "日志分析",
+        "自动化测试"
+      ],
+      "tutorial": "## Axiom MCP 使用教程\n\n### 1. 安装与配置\n1. 访问 [Axiom MCP 官网](https://www.producthunt.com/products/axiomhq) 下载并安装 Axiom MCP。\n2. 根据提示完成配置，包括设置数据源和监控目标。\n\n### 2. 创建监控任务\n1. 在 Axiom MCP 中创建新的监控任务。\n2. 选择要监控的机器数据类型和指标。\n3. 设置监控频率和报警条件。\n\n### 3. 查看监控结果\n1. 在监控任务列表中查看实时监控结果。\n2. 分析监控数据，发现潜在问题。\n3. 根据需要调整监控设置。",
+      "url": "https://www.producthunt.com/products/axiomhq",
+      "status": "dead",
+      "is_violation": false,
+      "id": "axiom-mcp",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "Browser use Permission Layer for agents",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "为代理浏览器使用提供风险控制",
+      "tags": [
+        "浏览器安全",
+        "代理管理",
+        "风险控制"
+      ],
+      "scenarios": [
+        "自动化测试",
+        "数据采集",
+        "网页自动化"
+      ],
+      "tutorial": "## 使用教程\n\n1. 下载并安装 Browser use Permission Layer for agents。\n2. 配置代理权限，设置允许或禁止的浏览器操作。\n3. 创建代理任务，指定需要执行的浏览器操作。\n4. 监控代理任务执行情况，确保浏览器使用安全。\n5. 定期更新权限设置，以适应新的安全需求。",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "status": "dead",
+      "is_violation": false,
+      "id": "browser-use-permission-layer-for-agents",
+      "added": "2026-12-24"
+    },
+    {
+      "name": "MusicXML Singer",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "AI合唱伙伴，体验不同声部演唱",
+      "tags": [
+        "音乐",
+        "AI",
+        "合唱",
+        "声部"
+      ],
+      "scenarios": [
+        "音乐学习",
+        "音乐创作",
+        "音乐欣赏"
+      ],
+      "tutorial": "## 使用MusicXML Singer\n\n1. 下载并安装MusicXML Singer。\n2. 打开软件，导入你想要演唱的MusicXML文件。\n3. 选择你想要AI演唱的声部。\n4. 点击播放，享受AI带来的合唱体验。\n5. 你也可以自己演唱，与AI互动。",
+      "url": "https://www.producthunt.com/products/musicxml-singer",
+      "status": "dead",
+      "is_violation": false,
+      "id": "musicxml-singer",
+      "added": "2026-12-24"
     }
   ],
   "changelog": [
@@ -29912,6 +30090,21 @@
         "Ample Computer",
         "Gainflow",
         "Abralo"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-24",
+      "added": [
+        "Lelu",
+        "edie",
+        "Bob",
+        "Devin for iPhone and iPad",
+        "Osaurus for iPhone and iPad",
+        "Axiom MCP",
+        "Browser use Permission Layer for agents",
+        "MusicXML Singer"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
