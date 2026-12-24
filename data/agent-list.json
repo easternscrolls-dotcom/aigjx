@@ -27918,6 +27918,74 @@
       "is_violation": false,
       "id": "musicxml-singer",
       "added": "2026-12-24"
+    },
+    {
+      "name": "memory-agent-leaderboard",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于 Hugging Face 的浏览器网页 Agent，自动操作网页，无需代码。",
+      "tags": [
+        "Hugging Face",
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "网页内容分析"
+      ],
+      "tutorial": "## 使用 Memory-Agent-Leaderboard 进行网页自动化\n\n1. **安装 Memory-Agent-Leaderboard**\n   - 下载并安装 Memory-Agent-Leaderboard 的浏览器插件。\n\n2. **配置目标网页**\n   - 打开目标网页，使用 Memory-Agent-Leaderboard 插件进行配置，包括选择需要操作的区域和动作。\n\n3. **编写自动化脚本**\n   - 在插件中编写自动化脚本，定义操作步骤，如点击、填写表单等。\n\n4. **运行自动化任务**\n   - 运行脚本，Memory-Agent-Leaderboard 将自动执行所有操作。\n\n5. **结果分析**\n   - 检查自动化任务的结果，确保网页操作符合预期。",
+      "url": "https://huggingface.co/spaces/NeoMemory/memory-agent-leaderboard",
+      "status": "active",
+      "is_violation": false,
+      "id": "memory-agent-leaderboard",
+      "added": "2026-12-25"
+    },
+    {
+      "name": "21st",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "设计工程师的NPM，教AI你的设计品味",
+      "tags": [
+        "设计",
+        "AI",
+        "编码",
+        "NPM"
+      ],
+      "scenarios": [
+        "网页设计",
+        "UI/UX开发",
+        "产品原型制作"
+      ],
+      "tutorial": "## 使用21st进行设计编码\n\n### 1. 注册与登录\n\n1. 访问21st官网，注册账号并登录。\n2. 首次登录后，系统会引导你创建一个项目。\n3. 输入项目名称，选择合适的模板开始。\n\n### 2. 创建设计元素\n\n1. 在项目界面，点击创建新的设计元素。\n2. 选择元素类型，如按钮、图标、布局等。\n3. 使用拖拽和编辑工具调整元素样式。\n\n### 3. 编写代码\n\n1. 在设计元素旁边，切换到代码视图。\n2. 使用提供的代码模板编写代码。\n3. 保存并预览设计效果。\n\n### 4. 导出与分享\n\n1. 完成设计后，导出为可用的格式，如SVG、PNG等。\n2. 将设计分享到社交媒体或项目仓库。\n\n## 注意事项\n\n- 确保你的设计元素符合设计规范和标准。\n- 在编写代码时，注意代码的可读性和可维护性。\n- 定期备份你的项目，以防数据丢失。",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "status": "dead",
+      "is_violation": false,
+      "id": "21st",
+      "added": "2026-12-25"
+    },
+    {
+      "name": "Railway Express",
+      "category": "tools",
+      "type": "open-source",
+      "summary": "为每个编码代理提供云堆栈副本",
+      "tags": [
+        "云服务",
+        "开发环境",
+        "自动化"
+      ],
+      "scenarios": [
+        "软件开发",
+        "云平台搭建",
+        "团队协作"
+      ],
+      "tutorial": "## Railway Express 使用教程\n\n1. 注册并登录 Railway Express\n\n   访问 [Railway Express 官网](https://www.producthunt.com/products/railway-2) 进行注册，并登录您的账户。\n\n2. 创建新项目\n\n   在控制台中，点击 'Create New Project' 按钮，填写项目名称和描述，然后点击 'Create'。\n\n3. 配置环境\n\n   在项目设置中，配置您的云环境，包括选择云提供商、设置资源类型和数量等。\n\n4. 部署应用\n\n   将您的代码上传到项目，然后点击 'Deploy' 按钮进行部署。\n\n5. 访问应用\n\n   部署完成后，您可以通过提供的 URL 访问您的应用。\n\n6. 管理项目\n\n   在控制台中，您可以查看项目状态、日志和配置，并进行相应的管理操作。",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "railway-express",
+      "added": "2026-12-25"
     }
   ],
   "changelog": [
@@ -30105,6 +30173,16 @@
         "Axiom MCP",
         "Browser use Permission Layer for agents",
         "MusicXML Singer"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-25",
+      "added": [
+        "memory-agent-leaderboard",
+        "21st",
+        "Railway Express"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
