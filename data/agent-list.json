@@ -27986,6 +27986,138 @@
       "is_violation": false,
       "id": "railway-express",
       "added": "2026-12-25"
+    },
+    {
+      "name": "dsh-Go",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "手机端运行，遥控电脑的浏览器网页Agent",
+      "tags": [
+        "远程控制",
+        "浏览器扩展",
+        "手机应用"
+      ],
+      "scenarios": [
+        "远程办公",
+        "个人娱乐",
+        "远程教学"
+      ],
+      "tutorial": "## dsh-Go 使用教程\n\n### 1. 安装dsh-Go\n\n1. 访问dsh-Go的GitHub页面：[dsh-go](https://github.com/your-repo/dsh-go)\n2. 下载并安装dsh-Go应用至您的手机。\n3. 打开应用，按照提示完成安装。\n\n### 2. 配置电脑端\n\n1. 在电脑上下载并安装dsh-Go的桌面客户端。\n2. 运行客户端，并按照提示进行配置。\n3. 确保电脑端和手机端在同一网络下。\n\n### 3. 遥控电脑\n\n1. 在手机端打开dsh-Go应用。\n2. 输入电脑端的IP地址和端口。\n3. 点击连接，即可开始遥控电脑。\n\n### 4. 使用功能\n\n1. 使用手机操作电脑，如鼠标、键盘等。\n2. 遥控电脑进行文件传输、应用操作等。\n3. 支持语音控制电脑功能。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "status": "active",
+      "is_violation": false,
+      "id": "dsh-go",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "mlflow",
+      "category": "workflow",
+      "type": "open-source",
+      "summary": "开源AI工程平台，支持模型生命周期管理",
+      "tags": [
+        "机器学习",
+        "模型管理",
+        "AI工程"
+      ],
+      "scenarios": [
+        "模型部署",
+        "模型监控",
+        "模型评估"
+      ],
+      "tutorial": "## MLflow 使用教程\n\n### 1. 安装 MLflow\n\n安装 MLflow 的最新版本，可以通过以下命令进行：\n\n```bash\npip install mlflow\n```\n\n### 2. 创建一个新项目\n\n在您的项目中创建一个新的 MLflow 实例：\n\n```python\nimport mlflow\nmlflow.set_tracking_uri('http://localhost:5000')\nmlflow.start_run()\n```\n\n### 3. 记录模型\n\n在训练模型时，使用 MLflow 记录关键指标和参数：\n\n```python\nmlflow.log_param('learning_rate', 0.01)\nmlflow.log_metric('accuracy', 0.95)\n```\n\n### 4. 查看模型\n\n在 MLflow UI 中查看模型和实验：\n\n```bash\nmlflow ui\n```\n\n这将启动一个 Web 服务器，您可以在浏览器中访问 http://localhost:5000/ 来查看模型和实验记录。",
+      "url": "https://github.com/mlflow/mlflow",
+      "status": "active",
+      "is_violation": false,
+      "id": "mlflow",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "agent-sprite-forge",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "将请求转换为2D游戏艺术品的Agent技能",
+      "tags": [
+        "游戏开发",
+        "网页游戏",
+        "2D艺术"
+      ],
+      "scenarios": [
+        "游戏设计",
+        "网页互动",
+        "教育娱乐"
+      ],
+      "tutorial": "## 使用Agent Sprite Forge教程\n\n1. 下载并安装Agent Sprite Forge：\n   - 访问[Agent Sprite Forge官网](https://www.agentspriteforge.com)下载最新版本。\n   - 按照安装向导完成安装。\n\n2. 创建新项目：\n   - 打开Agent Sprite Forge，点击'新建项目'。\n   - 输入项目名称，选择项目类型，点击'创建'。\n\n3. 设计游戏元素：\n   - 在项目面板中，选择'角色'，点击'添加角色'。\n   - 使用绘图工具设计角色形象。\n   - 选择'动作'，为角色添加动作序列。\n\n4. 创建游戏地图：\n   - 在项目面板中，选择'地图'，点击'添加地图'。\n   - 使用绘图工具设计地图。\n\n5. 预览并发布游戏：\n   - 点击'预览'，检查游戏效果。\n   - 如果满意，点击'发布'，将游戏上传到网页。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "status": "active",
+      "is_violation": false,
+      "id": "agent-sprite-forge",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "LangChain raven-1",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "评估与证据关联的智能体轨迹",
+      "tags": [
+        "智能体评估",
+        "证据关联",
+        "轨迹分析"
+      ],
+      "scenarios": [
+        "智能体性能监控",
+        "数据分析",
+        "决策支持"
+      ],
+      "tutorial": "## LangChain raven-1 使用教程\n\n1. 安装LangChain库\n\n   - 使用pip安装LangChain库：\n     ```bash\n     pip install langchain\n     ```\n\n2. 导入LangChain raven-1\n\n   - 在Python代码中导入LangChain raven-1模块：\n     ```python\n     from langchain.raven import Raven\n     ```\n\n3. 创建Raven实例\n\n   - 创建一个Raven实例，用于评估智能体轨迹：\n     ```python\n     raven = Raven()\n     ```\n\n4. 评估智能体轨迹\n\n   - 使用Raven实例评估智能体轨迹，并获取评估结果：\n     ```python\n     trajectory = [...]  # 智能体轨迹数据\n     result = raven.evaluate(trajectory)\n     ```\n\n5. 分析评估结果\n\n   - 分析评估结果，了解智能体轨迹的性能和效果：\n     ```python\n     print(result)\n     ```\n\n注意：确保您有合适的智能体轨迹数据，以便进行有效的评估。",
+      "url": "https://www.producthunt.com/products/langchain",
+      "status": "dead",
+      "is_violation": false,
+      "id": "langchain-raven-1",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "Airgen",
+      "category": "tools",
+      "type": "open-source",
+      "summary": "自云部署的AI智能代理团队",
+      "tags": [
+        "AI代理",
+        "云服务",
+        "自动化"
+      ],
+      "scenarios": [
+        "企业自动化",
+        "数据管理",
+        "智能服务"
+      ],
+      "tutorial": "## 使用Airgen进行AI代理团队部署\n1. 注册并登录Airgen平台\n2. 创建一个新的AI代理项目，配置所需参数\n3. 上传或导入数据，进行模型训练\n4. 部署训练好的模型，创建代理团队\n5. 监控代理团队运行状态，进行优化调整",
+      "url": "https://www.producthunt.com/products/airgen",
+      "status": "dead",
+      "is_violation": false,
+      "id": "airgen",
+      "added": "2026-12-26"
+    },
+    {
+      "name": "Vercel Drives",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "AI 代理的持久化文件存储，无需沙盒",
+      "tags": [
+        "AI 存储",
+        "文件管理",
+        "沙盒替代"
+      ],
+      "scenarios": [
+        "AI 代理开发",
+        "网页自动化",
+        "数据存储"
+      ],
+      "tutorial": "## Vercel Drives 使用教程\n\n1. 注册并登录 Vercel Drives\n\n   访问 [Vercel Drives 官网](https://vercel.com/drives) 注册账号并登录。\n\n2. 创建存储空间\n\n   登录后，点击创建存储空间，填写相关信息并确认。\n\n3. 上传文件\n\n   在存储空间中，点击上传按钮，选择需要存储的文件并上传。\n\n4. 访问文件\n\n   上传完成后，可以通过 URL 访问文件，或将其嵌入到 AI 代理的工作流程中。\n\n5. 管理文件\n\n   在存储空间中，可以查看、编辑、删除文件，以及设置文件权限。",
+      "url": "https://www.producthunt.com/products/vercel",
+      "status": "dead",
+      "is_violation": false,
+      "id": "vercel-drives",
+      "added": "2026-12-26"
     }
   ],
   "changelog": [
@@ -30183,6 +30315,19 @@
         "memory-agent-leaderboard",
         "21st",
         "Railway Express"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-26",
+      "added": [
+        "dsh-Go",
+        "mlflow",
+        "agent-sprite-forge",
+        "LangChain raven-1",
+        "Airgen",
+        "Vercel Drives"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:20:52.151Z",
+  "generatedAt": "2026-12-25T22:19:11.716Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6311,6 +6311,36 @@
       "url": "https://aiagent.72tool.com/tools/railway-express.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/dsh-go.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/mlflow.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agent-sprite-forge.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/langchain-raven-1.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/airgen.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/vercel-drives.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6341,7 +6371,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1255,
+    "totalAgents": 1261,
     "byCategory": [
       {
         "id": "local",
@@ -6351,12 +6381,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1064
+        "count": 1068
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 100
+        "count": 101
       },
       {
         "id": "crossborder",
@@ -6366,9 +6396,9 @@
       {
         "id": "tools",
         "name": "Agent 配套辅助工具",
-        "count": 31
+        "count": 32
       }
     ],
-    "deadLinks": 895
+    "deadLinks": 898
   }
 }
