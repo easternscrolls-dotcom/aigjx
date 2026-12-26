@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:19:11.716Z",
+  "generatedAt": "2026-12-26T21:14:38.231Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6341,6 +6341,51 @@
       "url": "https://aiagent.72tool.com/tools/vercel-drives.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/future-agi.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/mineru.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/pi-web.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/smart-delivery-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agentic-routing.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/google-flow-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/google-stitch-skills.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/thinkrail.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/solidcraft.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6371,7 +6416,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1261,
+    "totalAgents": 1270,
     "byCategory": [
       {
         "id": "local",
@@ -6381,7 +6426,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1068
+        "count": 1077
       },
       {
         "id": "workflow",
@@ -6399,6 +6444,6 @@
         "count": 32
       }
     ],
-    "deadLinks": 898
+    "deadLinks": 902
   }
 }
