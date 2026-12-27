@@ -28318,6 +28318,117 @@
       "is_violation": false,
       "id": "solidcraft",
       "added": "2026-12-27"
+    },
+    {
+      "name": "Moltskin-Browser",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "开源防检测指纹浏览器，基于修复版Chromium",
+      "tags": [
+        "浏览器",
+        "防检测",
+        "AI代理"
+      ],
+      "scenarios": [
+        "AI代理开发",
+        "数据采集",
+        "自动化测试"
+      ],
+      "tutorial": "## Moltskin-Browser 使用教程\n\n### 1. 安装与启动\n\n1. 下载 Moltskin-Browser 安装包。\n2. 双击安装包进行安装。\n3. 安装完成后，运行 Moltskin-Browser。\n\n### 2. 创建隔离配置\n\n1. 在 Moltskin-Browser 中，点击 '配置' 菜单。\n2. 选择 '创建新配置'。\n3. 输入配置名称，设置代理，点击 '确定'。\n\n### 3. 使用代理\n\n1. 在 Moltskin-Browser 中，点击 '代理' 菜单。\n2. 选择已创建的代理配置。\n3. 启动代理。\n\n### 4. 运行 AI 代理\n\n1. 在 Moltskin-Browser 中，点击 'AI代理' 菜单。\n2. 选择 AI 代理类型（如 Claude, GPT/Codex 等）。\n3. 设置参数，点击 '运行'。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "status": "active",
+      "is_violation": false,
+      "id": "moltskin-browser",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "lusor",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "云端部署真实移动设备，实现移动端自动化。",
+      "tags": [
+        "移动自动化",
+        "云端设备",
+        "iPhone",
+        "Android"
+      ],
+      "scenarios": [
+        "移动应用测试",
+        "移动端数据采集",
+        "移动端RPA"
+      ],
+      "tutorial": "## Lusor 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Lusor 官网并注册账号。\n2. 使用邮箱验证并登录。\n\n### 2. 创建项目\n\n1. 在控制台创建一个新的项目。\n2. 选择所需的设备和操作系统。\n\n### 3. 编写脚本\n\n1. 使用 Lusor 提供的脚本编辑器编写自动化脚本。\n2. 支持多种编程语言，如 JavaScript 和 Python。\n\n### 4. 部署与运行\n\n1. 将脚本部署到云端设备。\n2. 观察运行状态，确保自动化任务按预期执行。\n\n### 5. 监控与报告\n\n1. 查看运行日志和报告。\n2. 分析结果并进行必要的调整。",
+      "url": "https://github.com/lusor-ai/lusor",
+      "status": "active",
+      "is_violation": false,
+      "id": "lusor",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "autonomous-ai-server",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "云端AI浏览器自动化工具",
+      "tags": [
+        "AI",
+        "自动化",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化测试",
+        "RPA"
+      ],
+      "tutorial": "## 安装与配置\n1. 访问 [Autonomous AI Server 官网](https://www.autonomousaiserver.com) 并注册账号。\n2. 下载并安装浏览器扩展插件。\n3. 登录插件，配置API密钥。\n\n## 创建任务\n1. 在插件中创建新任务，选择目标网页。\n2. 设置自动化流程，如点击、填写表单等。\n3. 保存并运行任务。\n\n## 监控与维护\n1. 查看任务运行日志，确保任务按预期执行。\n2. 根据需要调整任务设置或创建新任务。",
+      "url": "https://huggingface.co/spaces/tobikolempakany/autonomous-ai-server",
+      "status": "active",
+      "is_violation": false,
+      "id": "autonomous-ai-server",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "GAIA-Research-Agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于Hugging Face的浏览器网页自动化工具",
+      "tags": [
+        "网页自动化",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据抓取",
+        "自动化测试",
+        "业务流程自动化"
+      ],
+      "tutorial": "## GAIA-Research-Agent 使用教程\n\n### 1. 安装与配置\n\n1. 下载并安装 GAIA-Research-Agent。\n2. 配置浏览器插件，确保插件已激活。\n3. 在插件设置中配置目标网站和所需采集的数据类型。\n\n### 2. 编写自动化脚本\n\n1. 打开插件编辑器，编写自动化脚本。\n2. 使用内置函数进行网页操作，如点击、填写表单等。\n3. 设置数据采集规则，如提取文本、图片等。\n\n### 3. 运行与调试\n\n1. 运行自动化脚本，观察执行结果。\n2. 如有错误，进行调试，修改脚本逻辑。\n3. 保存并导出采集到的数据。\n\n### 4. 高级功能\n\n1. 支持多线程运行，提高采集效率。\n2. 支持自定义数据存储格式，如CSV、JSON等。\n3. 支持定时任务，实现自动化采集。",
+      "url": "https://huggingface.co/spaces/Rudramani031/GAIA-Research-Agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "gaia-research-agent",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "T3 Code v0.1.18",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "一站式开源代码运行平台，自动化网页代码执行。",
+      "tags": [
+        "代码运行",
+        "自动化",
+        "开源"
+      ],
+      "scenarios": [
+        "网页开发",
+        "代码测试",
+        "自动化测试"
+      ],
+      "tutorial": "## 使用T3 Code运行代码\n\n1. 下载并安装T3 Code应用。\n2. 打开应用，创建一个新的代码运行环境。\n3. 在代码编辑器中编写你的代码。\n4. 点击运行按钮，T3 Code将自动执行你的代码。\n5. 查看运行结果。",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "status": "dead",
+      "is_violation": false,
+      "id": "t3-code-v0-1-18",
+      "added": "2026-12-28"
     }
   ],
   "changelog": [
@@ -30544,6 +30655,18 @@
         "Google Stitch Skills",
         "ThinkRail",
         "SolidCraft"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-28",
+      "added": [
+        "Moltskin-Browser",
+        "lusor",
+        "autonomous-ai-server",
+        "GAIA-Research-Agent",
+        "T3 Code v0.1.18"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

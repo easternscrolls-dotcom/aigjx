@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:14:38.231Z",
+  "generatedAt": "2026-12-27T21:42:12.922Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6386,6 +6386,31 @@
       "url": "https://aiagent.72tool.com/tools/solidcraft.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/moltskin-browser.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/lusor.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/autonomous-ai-server.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/gaia-research-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/t3-code-v0-1-18.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6416,7 +6441,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1270,
+    "totalAgents": 1275,
     "byCategory": [
       {
         "id": "local",
@@ -6426,7 +6451,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1077
+        "count": 1082
       },
       {
         "id": "workflow",
@@ -6444,6 +6469,6 @@
         "count": 32
       }
     ],
-    "deadLinks": 902
+    "deadLinks": 903
   }
 }
