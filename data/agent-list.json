@@ -28429,6 +28429,74 @@
       "is_violation": false,
       "id": "t3-code-v0-1-18",
       "added": "2026-12-28"
+    },
+    {
+      "name": "agent-wechat",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "开源微信客户端，支持桌面、命令行、API和AI代理。",
+      "tags": [
+        "微信",
+        "开源",
+        "客户端",
+        "API"
+      ],
+      "scenarios": [
+        "微信自动化操作",
+        "消息管理",
+        "数据采集"
+      ],
+      "tutorial": "## 使用AgentWeChat进行微信自动化操作\n\n### 1. 安装AgentWeChat\n从GitHub下载AgentWeChat源码，或使用pip安装。\n\n### 2. 配置环境\n确保你的开发环境已安装Python和必要的库，如requests。\n\n### 3. 编写脚本\n使用Python编写脚本，调用AgentWeChat的API进行微信操作，如发送消息、获取联系人列表等。\n\n### 4. 运行脚本\n执行脚本，观察微信操作是否按预期执行。",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "status": "active",
+      "is_violation": false,
+      "id": "agent-wechat",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "World Model for Agentic Commerce",
+      "category": "crossborder",
+      "type": "cloud-paid",
+      "summary": "AI 模拟测试店铺结账流程，保障跨境电商购物体验",
+      "tags": [
+        "AI 测试",
+        "购物体验",
+        "跨境电商",
+        "结账流程"
+      ],
+      "scenarios": [
+        "跨境电商店铺测试",
+        "购物流程优化",
+        "用户体验提升"
+      ],
+      "tutorial": "## 使用 World Model for Agentic Commerce 进行结账流程测试\n\n1. 注册并登录 World Model for Agentic Commerce 平台。\n2. 创建一个新的测试项目，输入店铺的结账页面链接。\n3. 选择合适的 AI 模型进行模拟测试，设置测试参数。\n4. 启动测试，观察 AI 模拟用户在结账流程中的行为。\n5. 分析测试结果，根据反馈调整结账流程设计。",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "status": "dead",
+      "is_violation": false,
+      "id": "world-model-for-agentic-commerce",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "visiongrep",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "图像搜索工具，适用于AI代理",
+      "tags": [
+        "图像搜索",
+        "AI代理",
+        "数据采集"
+      ],
+      "scenarios": [
+        "图像识别",
+        "内容审核",
+        "数据挖掘"
+      ],
+      "tutorial": "## 使用VisionGrep进行图像搜索\n\n1. 下载并安装VisionGrep\n\n   访问VisionGrep的官方网站，下载并按照指示安装软件。\n\n2. 打开VisionGrep并配置\n\n   打开VisionGrep后，根据需要配置搜索参数，如搜索类型、搜索范围等。\n\n3. 进行图像搜索\n\n   在VisionGrep中上传图像或输入图像URL，开始搜索相关图像。\n\n4. 查看搜索结果\n\n   VisionGrep会显示搜索到的图像列表，您可以查看并选择需要的图像。\n\n5. 保存或导出图像\n\n   选择需要的图像后，可以将其保存到本地或导出为其他格式。",
+      "url": "https://www.producthunt.com/products/visiongrep",
+      "status": "dead",
+      "is_violation": false,
+      "id": "visiongrep",
+      "added": "2026-12-29"
     }
   ],
   "changelog": [
@@ -30667,6 +30735,16 @@
         "autonomous-ai-server",
         "GAIA-Research-Agent",
         "T3 Code v0.1.18"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-29",
+      "added": [
+        "agent-wechat",
+        "World Model for Agentic Commerce",
+        "visiongrep"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"

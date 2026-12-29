@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:42:12.922Z",
+  "generatedAt": "2026-12-29T01:22:29.024Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6411,6 +6411,21 @@
       "url": "https://aiagent.72tool.com/tools/t3-code-v0-1-18.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/agent-wechat.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/world-model-for-agentic-commerce.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/visiongrep.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6441,7 +6456,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1275,
+    "totalAgents": 1278,
     "byCategory": [
       {
         "id": "local",
@@ -6451,7 +6466,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1082
+        "count": 1084
       },
       {
         "id": "workflow",
@@ -6461,7 +6476,7 @@
       {
         "id": "crossborder",
         "name": "跨境商用 Agent",
-        "count": 15
+        "count": 16
       },
       {
         "id": "tools",
@@ -6469,6 +6484,6 @@
         "count": 32
       }
     ],
-    "deadLinks": 903
+    "deadLinks": 905
   }
 }
