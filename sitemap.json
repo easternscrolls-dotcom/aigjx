@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:22:29.024Z",
+  "generatedAt": "2026-12-29T22:57:08.612Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6426,6 +6426,26 @@
       "url": "https://aiagent.72tool.com/tools/visiongrep.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/neuralis.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/stint-browser.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/roque.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/poolside-desktop-assistant.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6456,7 +6476,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1278,
+    "totalAgents": 1282,
     "byCategory": [
       {
         "id": "local",
@@ -6466,7 +6486,7 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1084
+        "count": 1088
       },
       {
         "id": "workflow",
@@ -6484,6 +6504,6 @@
         "count": 32
       }
     ],
-    "deadLinks": 905
+    "deadLinks": 909
   }
 }

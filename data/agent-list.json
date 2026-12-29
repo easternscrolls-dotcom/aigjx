@@ -28497,6 +28497,87 @@
       "is_violation": false,
       "id": "visiongrep",
       "added": "2026-12-29"
+    },
+    {
+      "name": "Neuralis",
+      "category": "browser",
+      "type": "local-offline",
+      "summary": "自托管AI操作系统，适用于团队和代理",
+      "tags": [
+        "AI",
+        "自托管",
+        "操作系统",
+        "团队协作"
+      ],
+      "scenarios": [
+        "团队协作",
+        "自动化任务",
+        "AI模型训练"
+      ],
+      "tutorial": "## 使用Neuralis进行AI模型训练\n\n1. 准备工作\n   - 确保你的计算机已安装Neuralis操作系统。\n   - 准备好你的训练数据集。\n\n2. 数据导入\n   - 在Neuralis中，选择数据导入功能。\n   - 上传你的数据集。\n   - 配置数据集格式和预处理选项。\n\n3. 模型配置\n   - 选择或创建一个新的模型架构。\n   - 配置模型参数，如学习率、批次大小等。\n\n4. 训练模型\n   - 启动训练过程。\n   - 观察训练进度和性能指标。\n\n5. 模型评估\n   - 训练完成后，评估模型性能。\n   - 调整模型参数以优化性能。",
+      "url": "https://www.producthunt.com/products/neuralis",
+      "status": "dead",
+      "is_violation": false,
+      "id": "neuralis",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "Stint Browser",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "<p>\n            A headless browser in Rust for scripts, craw",
+      "tags": [],
+      "scenarios": [],
+      "tutorial": "## 快速上手\n1. 访问官网了解功能与定价。\n2. 按官方文档完成注册与基础配置。\n3. 接入你的数据与场景，跑通第一个自动化任务。",
+      "url": "https://www.producthunt.com/products/stint",
+      "status": "dead",
+      "is_violation": false,
+      "id": "stint-browser",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "Roque",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "AI代理共享工作空间与内存",
+      "tags": [
+        "AI代理",
+        "共享工作空间",
+        "内存管理"
+      ],
+      "scenarios": [
+        "跨平台协作",
+        "自动化任务管理",
+        "团队协作"
+      ],
+      "tutorial": "## Roque 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [Roque官网](https://www.roque.com/) 进行注册。\n2. 使用邮箱和密码完成注册流程。\n3. 登录Roque平台。\n\n### 2. 创建代理\n\n1. 在Roque平台中，点击创建新的AI代理。\n2. 输入代理名称和描述。\n3. 选择代理类型和配置参数。\n4. 点击创建。\n\n### 3. 配置共享内存\n\n1. 在代理设置中，找到共享内存配置项。\n2. 设置共享内存的大小和访问权限。\n3. 保存配置。\n\n### 4. 使用代理\n\n1. 在Roque平台中，选择需要使用的代理。\n2. 通过可视化界面进行任务编排。\n3. 触发代理执行任务。\n4. 查看任务执行结果。",
+      "url": "https://www.producthunt.com/products/roque",
+      "status": "dead",
+      "is_violation": false,
+      "id": "roque",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "Poolside Desktop Assistant",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "多编码代理在 macOS 上运行",
+      "tags": [
+        "编码",
+        "代理",
+        "macOS"
+      ],
+      "scenarios": [
+        "自动化编码任务",
+        "多任务处理",
+        "开发辅助"
+      ],
+      "tutorial": "## Poolside Desktop Assistant 使用教程\n\n### 1. 安装与启动\n1. 访问 [Poolside 官网](https://www.producthunt.com/products/poolside) 下载最新版本。\n2. 双击安装包进行安装。\n3. 打开 Poolside 应用程序。\n\n### 2. 创建代理\n1. 在 Poolside 中点击 '+' 创建新代理。\n2. 选择代理类型，如 Git、API 等。\n3. 配置代理参数，如 URL、认证信息等。\n\n### 3. 运行代理\n1. 点击代理旁边的 '运行' 按钮。\n2. 观察代理状态，确保其正常运行。\n\n### 4. 监控与日志\n1. 在 Poolside 中查看代理的运行日志。\n2. 监控代理的运行状态，确保其稳定运行。",
+      "url": "https://www.producthunt.com/products/poolside",
+      "status": "dead",
+      "is_violation": false,
+      "id": "poolside-desktop-assistant",
+      "added": "2026-12-30"
     }
   ],
   "changelog": [
@@ -30745,6 +30826,17 @@
         "agent-wechat",
         "World Model for Agentic Commerce",
         "visiongrep"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-30",
+      "added": [
+        "Neuralis",
+        "Stint Browser",
+        "Roque",
+        "Poolside Desktop Assistant"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
