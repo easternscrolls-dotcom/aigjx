@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:57:08.612Z",
+  "generatedAt": "2026-12-30T23:56:17.605Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6446,6 +6446,51 @@
       "url": "https://aiagent.72tool.com/tools/poolside-desktop-assistant.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/left-on-readme.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/github-copilot-automations-for-jetbrains.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/anvil.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/remote-for-aware-sessions.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/cpm-o-desktop.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tencent-hy-hypa.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/tesser.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/ai-usb-hub.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/ideogram-canvas.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6476,22 +6521,22 @@
     }
   ],
   "stats": {
-    "totalAgents": 1282,
+    "totalAgents": 1291,
     "byCategory": [
       {
         "id": "local",
         "name": "本地开源 Agent 框架",
-        "count": 45
+        "count": 46
       },
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1088
+        "count": 1094
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 101
+        "count": 102
       },
       {
         "id": "crossborder",
@@ -6501,9 +6546,9 @@
       {
         "id": "tools",
         "name": "Agent 配套辅助工具",
-        "count": 32
+        "count": 33
       }
     ],
-    "deadLinks": 909
+    "deadLinks": 918
   }
 }

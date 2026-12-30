@@ -28578,6 +28578,200 @@
       "is_violation": false,
       "id": "poolside-desktop-assistant",
       "added": "2026-12-30"
+    },
+    {
+      "name": "Left on README",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "监测代码代理使用情况及成本",
+      "tags": [
+        "代码监控",
+        "成本分析",
+        "代理管理"
+      ],
+      "scenarios": [
+        "代码审查",
+        "成本控制",
+        "团队协作"
+      ],
+      "tutorial": "## Left on README 使用教程\n\n1. 访问 [Left on README](https://www.producthunt.com/products/left-on-readme)\n2. 注册账号并登录\n3. 配置你的代码仓库\n4. Left on README 会自动分析代码代理的使用情况\n5. 查看成本报告和优化建议",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "status": "dead",
+      "is_violation": false,
+      "id": "left-on-readme",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "GitHub Copilot Automations for JetBrains",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "在 JetBrains IDE 中安排重复的 AI 编码任务",
+      "tags": [
+        "AI 编码",
+        "自动化",
+        "JetBrains",
+        "代码助手"
+      ],
+      "scenarios": [
+        "代码自动化",
+        "开发效率提升",
+        "团队协作"
+      ],
+      "tutorial": "## 使用 GitHub Copilot Automations for JetBrains 的步骤\n\n1. 安装插件\n   - 打开 JetBrains IDE，访问插件市场。\n   - 搜索 'GitHub Copilot Automations' 并安装。\n\n2. 配置自动化任务\n   - 安装插件后，在 IDE 中找到 GitHub Copilot Automations 的设置选项。\n   - 创建新的自动化任务，设置任务触发条件（如定时、特定事件等）。\n\n3. 选择 AI 编码任务\n   - 在设置中，选择要自动化的 AI 编码任务类型（如代码补全、代码生成等）。\n   - 配置任务参数，如代码片段、语言等。\n\n4. 运行和监控\n   - 启动自动化任务，IDE 将自动执行所选的 AI 编码任务。\n   - 监控任务执行情况，确保代码质量。",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "status": "dead",
+      "is_violation": false,
+      "id": "github-copilot-automations-for-jetbrains",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Anvil",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "训练并使用 Claude Code, Codex 或其他代理的开放模型",
+      "tags": [
+        "模型训练",
+        "代理集成",
+        "代码生成"
+      ],
+      "scenarios": [
+        "代码开发",
+        "自动化脚本",
+        "AI 模型应用"
+      ],
+      "tutorial": "## Anvil 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Anvil 官网并注册账号。\n2. 使用邮箱验证并登录。\n\n### 2. 创建新项目\n\n1. 在首页点击 'Create Project'。\n2. 输入项目名称并选择模板。\n3. 点击 'Create' 创建项目。\n\n### 3. 添加模型\n\n1. 在项目设置中找到 'Agents'。\n2. 点击 'Add Agent' 并选择 Claude Code 或 Codex。\n3. 按照提示完成模型配置。\n\n### 4. 编写代码\n\n1. 在代码编辑器中编写代码。\n2. 使用 Anvil 提供的 API 调用模型。\n3. 运行代码并查看结果。\n\n### 5. 部署应用\n\n1. 在项目设置中找到 'Deploy'。\n2. 选择部署平台并配置环境变量。\n3. 点击 'Deploy' 部署应用。",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "status": "dead",
+      "is_violation": false,
+      "id": "anvil",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Remote for Aware Sessions",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "分享实时编码会话链接",
+      "tags": [
+        "实时编码",
+        "会话分享",
+        "链接",
+        "浏览器扩展"
+      ],
+      "scenarios": [
+        "在线教育",
+        "远程协作",
+        "技术交流"
+      ],
+      "tutorial": "## 使用 Remote for Aware Sessions\n\n1. 安装扩展\n   在浏览器扩展商店搜索并安装 Remote for Aware Sessions 扩展。\n\n2. 配置会话\n   打开扩展设置，配置你的会话设置，包括会话名称、共享链接等。\n\n3. 开始会话\n   点击扩展图标，开始实时编码会话，并分享给他人。\n\n4. 接收会话\n   通过分享的链接加入会话，实时观看和参与编码过程。",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "status": "dead",
+      "is_violation": false,
+      "id": "remote-for-aware-sessions",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "CPM-o Desktop",
+      "category": "tools",
+      "type": "cloud-paid",
+      "summary": "<p>\n            Talk to your AI agent while it works\n       ",
+      "tags": [],
+      "scenarios": [],
+      "tutorial": "## 快速上手\n1. 访问官网了解功能与定价。\n2. 按官方文档完成注册与基础配置。\n3. 接入你的数据与场景，跑通第一个自动化任务。",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "status": "dead",
+      "is_violation": false,
+      "id": "cpm-o-desktop",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Tencent Hy Hypa",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "机器人控制代理，适用于网页自动化操作",
+      "tags": [
+        "机器人",
+        "自动化",
+        "网页操作"
+      ],
+      "scenarios": [
+        "网页自动化测试",
+        "数据采集",
+        "RPA"
+      ],
+      "tutorial": "## 使用Tencent Hy Hypa进行网页自动化\n\n1. 下载并安装Tencent Hy Hypa。\n2. 打开Tencent Hy Hypa，选择要控制的机器人。\n3. 在网页上设置自动化任务，如点击、输入等。\n4. 运行自动化任务，观察机器人操作。\n5. 保存自动化脚本，以便以后重复使用。",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tencent-hy-hypa",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Tesser",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "云端编程机器，适用于所有编码代理和工作树",
+      "tags": [
+        "云端编程",
+        "自动化",
+        "工作流"
+      ],
+      "scenarios": [
+        "网页自动化",
+        "数据采集",
+        "代码协作"
+      ],
+      "tutorial": "## Tesser 使用教程\n\n### 1. 注册与登录\n\n1. 访问 [Tesser 官网](https://www.producthunt.com/products/tesser-2) 进行注册。\n2. 使用邮箱验证并登录。\n\n### 2. 创建项目\n\n1. 登录后，点击创建新项目。\n2. 输入项目名称和描述，选择合适的模板。\n\n### 3. 编写代码\n\n1. 在代码编辑器中编写你的代码。\n2. 使用 Tesser 提供的 API 和工具库。\n\n### 4. 运行与测试\n\n1. 点击运行按钮，查看代码执行结果。\n2. 对代码进行调试和优化。\n\n### 5. 分享与协作\n\n1. 将项目分享给团队成员。\n2. 使用 Tesser 的协作功能进行代码审查和讨论。",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "tesser",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "AI USB Hub",
+      "category": "local",
+      "type": "open-source",
+      "summary": "AI USB 设备重启工具，支持逐个重启USB设备",
+      "tags": [
+        "AI",
+        "USB",
+        "设备管理",
+        "自动化"
+      ],
+      "scenarios": [
+        "设备维护",
+        "自动化测试",
+        "实验室管理"
+      ],
+      "tutorial": "## AI USB Hub 使用教程\n\n### 1. 安装AI USB Hub\n\n从[Product Hunt](https://www.producthunt.com/products/ai-usb-hub)下载AI USB Hub软件，并按照提示完成安装。\n\n### 2. 连接USB设备\n\n确保所有需要重启的USB设备都已连接到计算机。\n\n### 3. 选择重启设备\n\n打开AI USB Hub软件，选择需要重启的USB设备。\n\n### 4. 重启设备\n\n点击“重启”按钮，AI USB Hub将逐个重启选定的USB设备。\n\n### 5. 检查设备状态\n\n重启完成后，检查设备是否正常工作。",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "status": "dead",
+      "is_violation": false,
+      "id": "ai-usb-hub",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Ideogram Canvas",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "构建可重复使用的AI工作流",
+      "tags": [
+        "AI工作流",
+        "图像处理",
+        "视频处理",
+        "3D处理"
+      ],
+      "scenarios": [
+        "图像编辑",
+        "视频制作",
+        "3D建模"
+      ],
+      "tutorial": "## 使用Ideogram Canvas构建AI工作流\n1. 注册并登录Ideogram Canvas平台。\n2. 选择或创建一个新的工作流项目。\n3. 使用拖拽方式添加图像、视频和3D处理模块。\n4. 配置模块参数，如分辨率、效果等。\n5. 将模块连接起来，形成完整的工作流。\n6. 运行工作流，查看处理结果。\n7. 保存并分享你的工作流。",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "status": "dead",
+      "is_violation": false,
+      "id": "ideogram-canvas",
+      "added": "2026-12-31"
     }
   ],
   "changelog": [
@@ -30837,6 +31031,22 @@
         "Stint Browser",
         "Roque",
         "Poolside Desktop Assistant"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2026-12-31",
+      "added": [
+        "Left on README",
+        "GitHub Copilot Automations for JetBrains",
+        "Anvil",
+        "Remote for Aware Sessions",
+        "CPM-o Desktop",
+        "Tencent Hy Hypa",
+        "Tesser",
+        "AI USB Hub",
+        "Ideogram Canvas"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
