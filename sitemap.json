@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:56:17.605Z",
+  "generatedAt": "2026-12-31T22:57:50.192Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6491,6 +6491,21 @@
       "url": "https://aiagent.72tool.com/tools/ideogram-canvas.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hatchet.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/bielik-agent-7b-v2-traces.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/0security.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6521,7 +6536,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1291,
+    "totalAgents": 1294,
     "byCategory": [
       {
         "id": "local",
@@ -6531,12 +6546,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1094
+        "count": 1096
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 102
+        "count": 103
       },
       {
         "id": "crossborder",
@@ -6549,6 +6564,6 @@
         "count": 33
       }
     ],
-    "deadLinks": 918
+    "deadLinks": 919
   }
 }
