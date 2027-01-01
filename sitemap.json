@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:57:50.192Z",
+  "generatedAt": "2027-01-01T23:01:44.073Z",
   "baseUrl": "https://aiagent.72tool.com",
   "pages": [
     {
@@ -6506,6 +6506,71 @@
       "url": "https://aiagent.72tool.com/tools/0security.html",
       "priority": "0.7",
       "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/speech-to-speech.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/react-bits.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/kotha-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/gala-agent.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/sturdy.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/skope.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/hum.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/mindmirror.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/starvessel.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/graphify.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/grumbo.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/lucebox.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
+    },
+    {
+      "url": "https://aiagent.72tool.com/tools/metal.html",
+      "priority": "0.7",
+      "changefreq": "weekly"
     }
   ],
   "categories": [
@@ -6536,7 +6601,7 @@
     }
   ],
   "stats": {
-    "totalAgents": 1294,
+    "totalAgents": 1307,
     "byCategory": [
       {
         "id": "local",
@@ -6546,12 +6611,12 @@
       {
         "id": "browser",
         "name": "浏览器网页 Agent",
-        "count": 1096
+        "count": 1108
       },
       {
         "id": "workflow",
         "name": "低代码工作流 Agent",
-        "count": 103
+        "count": 104
       },
       {
         "id": "crossborder",
@@ -6564,6 +6629,6 @@
         "count": 33
       }
     ],
-    "deadLinks": 919
+    "deadLinks": 928
   }
 }

@@ -28839,6 +28839,296 @@
       "is_violation": false,
       "id": "0security",
       "added": "2027-01-01"
+    },
+    {
+      "name": "speech-to-speech",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "构建语音代理的开放源代码模型",
+      "tags": [
+        "语音识别",
+        "语音合成",
+        "自动化"
+      ],
+      "scenarios": [
+        "客服自动化",
+        "语音助手",
+        "多语言交流"
+      ],
+      "tutorial": "## 使用教程\n\n1. 下载并安装\n   - 访问 [GitHub](https://github.com/)，搜索 'speech-to-speech' 并下载。\n   - 按照官方文档进行安装配置。\n\n2. 配置模型\n   - 在配置文件中指定所需的语音识别和合成模型。\n   - 可以选择不同的语言和方言。\n\n3. 集成到应用\n   - 将模型集成到你的应用中，通过API进行语音交互。\n   - 可以实现自动语音识别和语音合成功能。\n\n4. 测试与优化\n   - 进行测试以确保模型能够正确工作。\n   - 根据测试结果调整模型参数，优化性能。",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "status": "active",
+      "is_violation": false,
+      "id": "speech-to-speech",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "react-bits",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "提供丰富的动画和交互式React组件",
+      "tags": [
+        "React",
+        "Next.js",
+        "组件库",
+        "动画"
+      ],
+      "scenarios": [
+        "网页开发",
+        "产品原型设计",
+        "用户体验优化"
+      ],
+      "tutorial": "## 使用react-bits构建动画组件\n1. 引入react-bits库\n2. 在组件中导入所需动画组件\n3. 使用props配置动画参数\n4. 将动画组件添加到页面中\n\n## 小节标题\n1. 安装react-bits\n   - 使用npm或yarn安装react-bits库：\n     ```bash\n     npm install react-bits\n     ```\n\n2. 创建动画组件\n   - 在React组件中导入动画组件：\n     ```jsx\n     import { AnimatedBox } from 'react-bits';\n     ```\n\n3. 配置动画参数\n   - 使用props配置动画的样式和参数：\n     ```jsx\n     <AnimatedBox\n       width='100px'\n       height='100px'\n       backgroundColor='blue'\n       animationType='bounce'\n     />\n     ```\n\n4. 添加到页面\n   - 将配置好的动画组件添加到页面中：\n     ```jsx\n     function App() {\n       return <div>\n         <AnimatedBox\n           width='100px'\n           height='100px'\n           backgroundColor='blue'\n           animationType='bou",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "status": "active",
+      "is_violation": false,
+      "id": "react-bits",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "kotha_agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "基于Hugging Face的浏览器网页自动化工具",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "数据采集",
+        "RPA"
+      ],
+      "scenarios": [
+        "网页数据采集",
+        "自动化表单填写",
+        "网页测试"
+      ],
+      "tutorial": "## Kotha Agent 使用教程\n\n### 1. 安装与启动\n\n1. 下载并安装Kotha Agent。\n2. 打开Kotha Agent应用。\n3. 点击启动按钮，开始运行。\n\n### 2. 配置代理\n\n1. 在设置中找到代理配置选项。\n2. 输入代理服务器地址和端口。\n3. 保存设置并重启应用。\n\n### 3. 编写自动化脚本\n\n1. 在脚本编辑器中编写自动化脚本。\n2. 使用Kotha Agent提供的API进行网页操作。\n3. 保存脚本并运行。\n\n### 4. 监控与调试\n\n1. 在监控面板中查看自动化任务执行情况。\n2. 如有错误，查看日志文件进行调试。",
+      "url": "https://huggingface.co/spaces/RachanaV/kotha_agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "kotha-agent",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Gala_Agent",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "浏览器网页自动化工具，无需代码实现网页操作",
+      "tags": [
+        "自动化",
+        "网页操作",
+        "RPA"
+      ],
+      "scenarios": [
+        "数据采集",
+        "表单填写",
+        "自动化测试"
+      ],
+      "tutorial": "## Gala_Agent 使用教程\n\n### 1. 安装与启动\n\n1. 下载 Gala_Agent 安装包。\n2. 解压安装包并运行 Gala_Agent。\n3. 打开浏览器，访问目标网页。\n\n### 2. 创建任务\n\n1. 在 Gala_Agent 中点击 '新建任务'。\n2. 选择目标网页，设置操作步骤（如点击、输入等）。\n3. 保存任务。\n\n### 3. 运行任务\n\n1. 点击 '运行' 按钮开始执行任务。\n2. 观察任务执行情况，确保操作正确。\n3. 任务完成后，可导出结果数据。",
+      "url": "https://huggingface.co/spaces/xeladomains/Gala_Agent",
+      "status": "active",
+      "is_violation": false,
+      "id": "gala-agent",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Sturdy",
+      "category": "workflow",
+      "type": "cloud-paid",
+      "summary": "稳定的生产级工作流自动化工具",
+      "tags": [
+        "自动化",
+        "工作流",
+        "稳定",
+        "生产"
+      ],
+      "scenarios": [
+        "企业内部流程自动化",
+        "跨部门协作",
+        "业务流程优化"
+      ],
+      "tutorial": "## Sturdy 使用教程\n\n### 1. 创建工作流\n\n1. 登录 Sturdy 平台，点击 '创建工作流'。\n2. 选择合适的模板或从零开始设计。\n3. 使用可视化拖拽工具添加步骤和条件。\n\n### 2. 配置参数\n\n1. 在每个步骤中配置参数，如 API 密钥、数据库连接等。\n2. 确保所有参数正确无误。\n3. 保存配置。\n\n### 3. 测试工作流\n\n1. 在测试环境中运行工作流，确保流程按预期执行。\n2. 检查输出结果和日志，确保没有错误。\n3. 优化工作流直至满意。\n\n### 4. 部署工作流\n\n1. 将工作流部署到生产环境。\n2. 监控工作流运行状态，确保稳定运行。\n3. 根据需要调整和优化工作流。",
+      "url": "https://www.producthunt.com/products/sturdy-2",
+      "status": "dead",
+      "is_violation": false,
+      "id": "sturdy",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Skope",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "赋予AI代理设计品味",
+      "tags": [
+        "AI设计",
+        "网页代理",
+        "自动化"
+      ],
+      "scenarios": [
+        "网页设计优化",
+        "用户体验提升",
+        "自动化测试"
+      ],
+      "tutorial": "## 使用Skope教程\n\n1. 注册并登录Skope\n\n   访问Skope官网，注册账号并登录。\n\n2. 创建新项目\n\n   在Skope中创建一个新项目，为你的AI代理指定设计品味。\n\n3. 配置代理行为\n\n   根据你的需求配置代理的行为，如自动浏览网页、点击元素等。\n\n4. 运行代理\n\n   启动代理，Skope将根据你的配置自动执行任务，并记录设计品味。\n\n5. 分析结果\n\n   查看代理执行后的结果，分析设计品味，优化网页设计。",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "skope",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Hum",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "让代理之间进行对话",
+      "tags": [
+        "聊天",
+        "代理",
+        "交互"
+      ],
+      "scenarios": [
+        "聊天机器人",
+        "客服系统",
+        "在线社区"
+      ],
+      "tutorial": "## 使用 Hum 进行代理交互\n1. 注册并登录 Hum 平台\n2. 创建一个新的代理对话项目\n3. 配置代理之间的交互规则\n4. 添加代理到项目中并开始对话\n5. 监控对话并分析数据",
+      "url": "https://www.producthunt.com/products/hum-9",
+      "status": "dead",
+      "is_violation": false,
+      "id": "hum",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "mindmirror",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "Mac笔记应用，智能助手在笔记中回应",
+      "tags": [
+        "笔记应用",
+        "智能助手",
+        "Mac"
+      ],
+      "scenarios": [
+        "个人笔记管理",
+        "团队协作",
+        "创意灵感"
+      ],
+      "tutorial": "## 使用MindMirror\n1. 下载并安装MindMirror应用。\n2. 打开应用，创建一个新的笔记。\n3. 在笔记中输入问题或想法，MindMirror的智能助手会自动回应。\n4. 可以通过拖拽的方式添加图片、链接等元素，丰富笔记内容。\n5. 保存并分享你的笔记，与他人交流想法。",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "mindmirror",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "StarVessel",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "模型请求追踪的编码代理",
+      "tags": [
+        "模型追踪",
+        "代码代理",
+        "开发工具"
+      ],
+      "scenarios": [
+        "代码开发",
+        "模型调试",
+        "性能分析"
+      ],
+      "tutorial": "## StarVessel 使用教程\n\n### 1. 安装 StarVessel\n\n- 访问 [StarVessel 官网](https://www.producthunt.com/products/starvessel) 下载最新版本。\n- 根据操作系统选择合适的安装包，进行安装。\n\n### 2. 配置 StarVessel\n\n- 打开 StarVessel，进行账户注册或登录。\n- 配置模型请求追踪的相关参数，如请求类型、数据格式等。\n\n### 3. 追踪模型请求\n\n- 在代码中调用模型请求时，StarVessel 将自动记录请求信息。\n- 查看请求详情，包括请求时间、数据内容、响应结果等。\n\n### 4. 分析模型性能\n\n- 通过 StarVessel 提供的分析工具，对模型请求进行性能分析。\n- 优化模型请求，提高代码运行效率。",
+      "url": "https://www.producthunt.com/products/starvessel",
+      "status": "dead",
+      "is_violation": false,
+      "id": "starvessel",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Graphify",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "团队共享的AI编码上下文",
+      "tags": [
+        "AI编码",
+        "团队协作",
+        "上下文管理"
+      ],
+      "scenarios": [
+        "代码审查",
+        "团队协作",
+        "AI辅助开发"
+      ],
+      "tutorial": "## Graphify 使用教程\n\n### 1. 注册与登录\n\n1. 访问 Graphify 官网，点击注册按钮创建账号。\n2. 使用邮箱或社交媒体账号登录。\n\n### 2. 创建项目\n\n1. 登录后，点击创建新项目。\n2. 输入项目名称和描述，选择合适的权限设置。\n\n### 3. 添加代码\n\n1. 在项目页面，点击添加代码按钮。\n2. 选择代码类型（如 Python、JavaScript 等），粘贴或上传代码。\n\n### 4. 与AI协作\n\n1. 在代码旁边，点击 AI 协助按钮。\n2. 选择需要AI帮助的任务，如代码审查、优化建议等。\n\n### 5. 团队协作\n\n1. 邀请团队成员加入项目。\n2. 观看团队成员的代码审查和评论。",
+      "url": "https://www.producthunt.com/products/graphify-4",
+      "status": "dead",
+      "is_violation": false,
+      "id": "graphify",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Grumbo",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "自动回归工作，代理任务完成后提醒",
+      "tags": [
+        "生产力",
+        "提醒",
+        "自动化"
+      ],
+      "scenarios": [
+        "日常办公",
+        "项目管理",
+        "远程工作"
+      ],
+      "tutorial": "## 使用 Grumbo 进行自动化工作流程\n\n1. 安装 Grumbo\n   - 访问 Grumbo 官网下载安装包。\n   - 按照提示完成安装。\n\n2. 配置代理任务\n   - 打开 Grumbo，创建一个新的代理任务。\n   - 设置任务触发条件，例如代理任务完成。\n   - 添加任务动作，如发送提醒邮件或弹窗。\n\n3. 启动 Grumbo\n   - 确保所有任务配置正确。\n   - 启动 Grumbo，开始自动执行任务。\n\n4. 检查工作流程\n   - 定期检查 Grumbo 的运行状态。\n   - 确保所有任务按预期执行。",
+      "url": "https://www.producthunt.com/products/grumbo",
+      "status": "dead",
+      "is_violation": false,
+      "id": "grumbo",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Lucebox",
+      "category": "browser",
+      "type": "cloud-paid",
+      "summary": "桌面下的编码代理运行环境",
+      "tags": [
+        "编码",
+        "代理",
+        "桌面应用"
+      ],
+      "scenarios": [
+        "自动化测试",
+        "代码审查",
+        "开发辅助"
+      ],
+      "tutorial": "## Lucebox 使用教程\n\n### 1. 安装 Lucebox\n\n- 访问 [Lucebox 官网](https://www.producthunt.com/products/lucebox) 下载最新版本。\n- 按照提示完成安装。\n\n### 2. 创建代理\n\n- 打开 Lucebox，点击 '创建代理'。\n- 输入代理名称，选择代理类型，配置相关参数。\n\n### 3. 运行代理\n\n- 在代理列表中找到刚刚创建的代理。\n- 点击 '运行' 按钮，开始执行代理任务。\n\n### 4. 监控与调试\n\n- 查看代理运行日志，监控任务执行情况。\n- 如有错误，根据日志信息进行调试。",
+      "url": "https://www.producthunt.com/products/lucebox",
+      "status": "dead",
+      "is_violation": false,
+      "id": "lucebox",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Metal",
+      "category": "browser",
+      "type": "open-source",
+      "summary": "并行运行编码代理，提升Mac运行效率",
+      "tags": [
+        "并行计算",
+        "Mac",
+        "代理",
+        "开发"
+      ],
+      "scenarios": [
+        "多任务处理",
+        "开发效率提升",
+        "自动化测试"
+      ],
+      "tutorial": "## 使用Metal进行并行编码代理\n1. 下载并安装Metal应用\n2. 打开Metal，创建一个新的代理项目\n3. 编写你的代码，并配置并行执行参数\n4. 运行代理，观察并行执行效果\n5. 根据需要调整配置，优化执行效率",
+      "url": "https://www.producthunt.com/products/metal-3",
+      "status": "dead",
+      "is_violation": false,
+      "id": "metal",
+      "added": "2027-01-02"
     }
   ],
   "changelog": [
@@ -31124,6 +31414,26 @@
         "hatchet",
         "Bielik-Agent-7B-v2-Traces",
         "0security"
+      ],
+      "invalidated": 0,
+      "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
+    },
+    {
+      "date": "2027-01-02",
+      "added": [
+        "speech-to-speech",
+        "react-bits",
+        "kotha_agent",
+        "Gala_Agent",
+        "Sturdy",
+        "Skope",
+        "Hum",
+        "mindmirror",
+        "StarVessel",
+        "Graphify",
+        "Grumbo",
+        "Lucebox",
+        "Metal"
       ],
       "invalidated": 0,
       "note": "每日自动爬取：GitHub Trending + Hugging Face + ProductHunt RSS + Firecrawl 多源采集；智谱 GLM-4-Flash 分类 + 4 大分类差异化文案生成 + 灰色/翻墙内容 AI 违规检测；新增工具链接校验 + 每日旋转复检失效标记"
